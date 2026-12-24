@@ -9,13 +9,22 @@ interface SmartImageProps {
   compact?: boolean;
 }
 
+function resolveAssetSrc(src: string): string {
+  if (!src) return '';
+  if (/^https?:\/\//i.test(src) || src.startsWith('data:')) return src;
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  const normalizedPath = src.startsWith('/') ? src.slice(1) : src;
+  return `${normalizedBase}${normalizedPath}`;
+}
+
 export const SmartImage: React.FC<SmartImageProps> = ({
   image,
   onOpenLightbox,
   className = '',
   compact = false,
 }) => {
-  const primarySrc = image.localSrc || image.remoteSrc;
+  const primarySrc = resolveAssetSrc(image.localSrc) || image.remoteSrc;
   const [currentSrc, setCurrentSrc] = useState<string>(primarySrc);
   const [failed, setFailed] = useState<boolean>(false);
 
