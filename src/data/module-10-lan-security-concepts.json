@@ -1,0 +1,1318 @@
+{
+  "id": "mod-10",
+  "slug": "mod10",
+  "category": "module",
+  "order": 17,
+  "moduleRange": "Module 10 • 10.6.2",
+  "title": "LAN Security Concepts",
+  "sourceUrl": "https://itexamanswers.net/10-6-2-module-quiz-lan-security-concepts-answers.html",
+  "questionCount": 31,
+  "questions": [
+    {
+      "id": "mod10-q1",
+      "checkpointId": "mod-10",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What two protocols are supported on Cisco devices for AAA communications? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "RADIUS"
+        },
+        {
+          "id": "opt-1",
+          "text": "LLDP"
+        },
+        {
+          "id": "opt-2",
+          "text": "HSRP"
+        },
+        {
+          "id": "opt-3",
+          "text": "VTP"
+        },
+        {
+          "id": "opt-4",
+          "text": "TACACS+"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.3\n\nTwo AAA protocols are supported on Cisco devices, TACACS+ and RADIUS. Hot Standby Router Protocol (HSRP) is used on Cisco routers to allow for gateway redundancy. Link Layer Discovery Protocol (LLDP) is a protocol for neighbor discovery. VLAN trunking protocol (VTP) is used on Cisco switches to manage VLANs on a VTP-enabled server switch.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q2",
+      "checkpointId": "mod-10",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which service is enabled on a Cisco router by default that can reveal significant information about the router and potentially make it more vulnerable to attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "HTTP"
+        },
+        {
+          "id": "opt-1",
+          "text": "LLDP"
+        },
+        {
+          "id": "opt-2",
+          "text": "CDP"
+        },
+        {
+          "id": "opt-3",
+          "text": "FTP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.10\n\nCDP is a Cisco proprietary protocol that gathers information from other connected Cisco devices, and is enabled by default on Cisco devices. LLDP is an open standard protocol which provides the same service. It can be enabled on a Cisco router. HTTP and FTP are Application Layer protocols that do not collect information about network devices.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q3",
+      "checkpointId": "mod-10",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When security is a concern, which OSI Layer is considered to be the weakest link in a network system?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Layer 4"
+        },
+        {
+          "id": "opt-1",
+          "text": "Layer 7"
+        },
+        {
+          "id": "opt-2",
+          "text": "Layer 2"
+        },
+        {
+          "id": "opt-3",
+          "text": "Layer 3"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.3.2\n\nSecurity is only as strong as the weakest link in the system, and Layer 2 is considered to be that weakest link. In addition to protecting Layer 3 to Layer 7, network security professionals must also mitigate attacks to the Layer 2 LAN infrastructure.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q4",
+      "checkpointId": "mod-10",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which Layer 2 attack will result in a switch flooding incoming frames to all ports?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "MAC address overflow"
+        },
+        {
+          "id": "opt-1",
+          "text": "Spanning Tree Protocol manipulation"
+        },
+        {
+          "id": "opt-2",
+          "text": "IP address spoofing"
+        },
+        {
+          "id": "opt-3",
+          "text": "ARP poisoning"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.4.2\n\nWhen an attacker rapidly sends frames with spoofed MAC addresses to a switch, the MAC address table of the switch becomes full. Once the MAC address table of the switch is full, the switch will flood all new incoming frames to all ports.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q5",
+      "checkpointId": "mod-10",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Why is authentication with AAA preferred over a local database method?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It specifies a different password for each line or port."
+        },
+        {
+          "id": "opt-1",
+          "text": "It requires a login and password combination on the console, vty lines, and aux ports."
+        },
+        {
+          "id": "opt-2",
+          "text": "It provides a fallback authentication method if the administrator forgets the username or password."
+        },
+        {
+          "id": "opt-3",
+          "text": "It uses less network bandwidth."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.1\n\nThe local database method of authentication does not provide a fallback authentication method if an administrator forgets the username or password. Password recovery will be the only option. When authentication with AAA is used, a fallback method can be configured to allow an administrator to use one of many possible backup authentication methods.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q6",
+      "checkpointId": "mod-10",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "In a server-based AAA implementation, which protocol will allow the router to successfully communicate with the AAA server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "SSH"
+        },
+        {
+          "id": "opt-1",
+          "text": "802.1x"
+        },
+        {
+          "id": "opt-2",
+          "text": "RADIUS"
+        },
+        {
+          "id": "opt-3",
+          "text": "TACACS"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.3\n\nWith a server-based method, the router accesses a central AAA server using either the Remote Authentication Dial-In User (RADIUS) or Terminal Access Controller Access Control System (TACACS+) protocol. SSH is a protocol used for remote login. 802.1x is a protocol used in port-based authentication. TACACS is a legacy protocol and is no longer used.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q7",
+      "checkpointId": "mod-10",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which Cisco solution helps prevent MAC and IP address spoofing attacks?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Dynamic ARP Inspection"
+        },
+        {
+          "id": "opt-1",
+          "text": "IP Source Guard"
+        },
+        {
+          "id": "opt-2",
+          "text": "Port Security"
+        },
+        {
+          "id": "opt-3",
+          "text": "DHCP Snooping"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 10.3.3\n\nCisco provides solutions to help mitigate Layer 2 attacks including:",
+        "bullets": [
+          "IP Source Guard (IPSG) - prevents MAC and IP address spoofing attacks",
+          "Dynamic ARP Inspection (DAI) - prevents ARP spoofing and ARP poisoning attacks",
+          "DHCP Snooping - prevents DHCP starvation and SHCP spoofing attacks",
+          "Port Security - prevents many types of attacks including MAC table overflow attacks and DHCP starvation attacks"
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q8",
+      "checkpointId": "mod-10",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the purpose of AAA accounting?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "to determine which resources the user can access"
+        },
+        {
+          "id": "opt-1",
+          "text": "to collect and report application usage"
+        },
+        {
+          "id": "opt-2",
+          "text": "to prove users are who they say they are"
+        },
+        {
+          "id": "opt-3",
+          "text": "to determine which operations the user can perform"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.5\n\nAAA accounting collects and reports application usage data. This data can be used for such purposes as auditing or billing. AAA authentication is the process of verifying users are who they say they are. AAA authorization is what the users can and cannot do on the network after they are authenticated.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q9",
+      "checkpointId": "mod-10",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which Layer 2 attack will result in legitimate users not getting valid IP addresses?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ARP spoofing"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCP starvation"
+        },
+        {
+          "id": "opt-2",
+          "text": "IP address spoofing"
+        },
+        {
+          "id": "opt-3",
+          "text": "MAC address flooding"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.5\n\nThe DHCP starvation attack causes the exhaustion of the IP address pool of a DHCP server before legitimate users can obtain valid IP addresses.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q10",
+      "checkpointId": "mod-10",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three Cisco products focus on endpoint security solutions? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "NAC Appliance"
+        },
+        {
+          "id": "opt-1",
+          "text": "Adaptive Security Appliance"
+        },
+        {
+          "id": "opt-2",
+          "text": "SSL/IPsec VPN Appliance"
+        },
+        {
+          "id": "opt-3",
+          "text": "IPS Sensor Appliance"
+        },
+        {
+          "id": "opt-4",
+          "text": "Web Security Appliance"
+        },
+        {
+          "id": "opt-5",
+          "text": "Email Security Appliance"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-4",
+        "opt-5"
+      ],
+      "explanation": {
+        "text": "Topic 10.1.3\n\nThe primary components of endpoint security solutions are Cisco Email and Web Security appliances, and Cisco NAC appliance. ASA, SSL/IPsec VPN, and IPS sensor appliances all provide security solutions that focus on the enterprise network, not on endpoint devices.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q11",
+      "checkpointId": "mod-10",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "True or False?\n\nIn the 802.1X standard, the client attempting to access the network is referred to as the supplicant.",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "false"
+        },
+        {
+          "id": "opt-1",
+          "text": "true"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.6\n\nIn 802.1X terminology the client workstation is known as the supplicant.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q12",
+      "checkpointId": "mod-10",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is involved in an IP address spoofing attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Bogus DHCPDISCOVER messages are sent to consume all the available addresses on a DHCP server."
+        },
+        {
+          "id": "opt-1",
+          "text": "A rogue DHCP server provides false IP configuration parameters to legitimate DHCP clients."
+        },
+        {
+          "id": "opt-2",
+          "text": "A rogue node replies to an ARP request with its own MAC address indicated for the target IP address."
+        },
+        {
+          "id": "opt-3",
+          "text": "A legitimate network IP address is hijacked by a rogue node."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.8\n\nIn an IP address spoofing attack, the IP address of a legitimate network host is hijacked and used by a rogue node. This allows the rogue node to pose as a valid node on the network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q13",
+      "checkpointId": "mod-10",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "What three services are provided by the AAA framework? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "authentication"
+        },
+        {
+          "id": "opt-1",
+          "text": "authorization"
+        },
+        {
+          "id": "opt-2",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-3",
+          "text": "autoconfiguration"
+        },
+        {
+          "id": "opt-4",
+          "text": "automation"
+        },
+        {
+          "id": "opt-5",
+          "text": "autobalancing"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.2\n\nThe authentication, authorization, and accounting (AAA) framework provides services to help secure access to network devices.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q14",
+      "checkpointId": "mod-10",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Because of implemented security controls, a user can only access a server with FTP. Which AAA component accomplishes this?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "authorization"
+        },
+        {
+          "id": "opt-1",
+          "text": "authentication"
+        },
+        {
+          "id": "opt-2",
+          "text": "accessibility"
+        },
+        {
+          "id": "opt-3",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-4",
+          "text": "auditing"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.4\n\nOne of the components in AAA is authorization. After a user is authenticated through AAA, authorization services determine which resources the user can access and which operations the user is allowed to perform.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q15",
+      "checkpointId": "mod-10",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What mitigation plan is best for thwarting a DoS attack that is creating a MAC address table overflow?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Enable port security."
+        },
+        {
+          "id": "opt-1",
+          "text": "Disable DTP."
+        },
+        {
+          "id": "opt-2",
+          "text": "Disable STP."
+        },
+        {
+          "id": "opt-3",
+          "text": "Place unused ports in an unused VLAN."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.4.3\n\nA MAC address (CAM) table overflow attack, buffer overflow, and MAC address spoofing can all be mitigated by configuring port security. A network administrator would typically not want to disable STP because it prevents Layer 2 loops. DTP is disabled to prevent VLAN hopping. Placing unused ports in an unused VLAN prevents unauthorized wired connectivity.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q16",
+      "checkpointId": "mod-10",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which of the following encrypts the data on end-devices, which can be decrypted only if a payment is made?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DDoS"
+        },
+        {
+          "id": "opt-1",
+          "text": "Ransomware"
+        },
+        {
+          "id": "opt-2",
+          "text": "Virus"
+        },
+        {
+          "id": "opt-3",
+          "text": "Worm"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 10.1.1\n\nRansomware encrypts the data on a host and locks access to it until a ransom is paid.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q17",
+      "checkpointId": "mod-10",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which network security device monitors and encrypts SMTP traffic to block threats and prevent data loss?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ESA"
+        },
+        {
+          "id": "opt-1",
+          "text": "NAC"
+        },
+        {
+          "id": "opt-2",
+          "text": "NGFW"
+        },
+        {
+          "id": "opt-3",
+          "text": "WSA"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.1.4\n\nAn ESA is a network security device that is specifically designed to monitor and secure SMTP traffic.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q18",
+      "checkpointId": "mod-10",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which AAA component is responsible for determining what access is permitted?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Accounting"
+        },
+        {
+          "id": "opt-1",
+          "text": "Administration"
+        },
+        {
+          "id": "opt-2",
+          "text": "Authentication"
+        },
+        {
+          "id": "opt-3",
+          "text": "Authorization"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.4\n\nAuthorization determines which resources the user can access and which operations the user is allowed to perform.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q19",
+      "checkpointId": "mod-10",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which small network router authentication method authenticates device access by referring to local usernames and passwords?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Local AAA authentication"
+        },
+        {
+          "id": "opt-1",
+          "text": "Local AAA over RADIUS or TACACS+"
+        },
+        {
+          "id": "opt-2",
+          "text": "Server-based AAA"
+        },
+        {
+          "id": "opt-3",
+          "text": "Server-based AAA over RADIUS or TACACS+"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.3\n\nLocal AAA stores usernames and passwords locally in the Cisco router, and users authenticate against the local database. Local AAA is ideal for small networks.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q20",
+      "checkpointId": "mod-10",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which 802.1X term is used to describe the device that is responsible for relaying 802.1X responses?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Authenticator"
+        },
+        {
+          "id": "opt-1",
+          "text": "Authentication server"
+        },
+        {
+          "id": "opt-2",
+          "text": "Client"
+        },
+        {
+          "id": "opt-3",
+          "text": "Supplicant"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.6\n\nA switch or wireless access point are 802.1X authenticators in between the client and the authentication server. Authenticators request identifying information from the client, verify that information with the authentication server, and relay a response to the client.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q21",
+      "checkpointId": "mod-10",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which 802.1X term is used to describe the device that is requesting authentication?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Authenticator"
+        },
+        {
+          "id": "opt-1",
+          "text": "Authentication server"
+        },
+        {
+          "id": "opt-2",
+          "text": "Client"
+        },
+        {
+          "id": "opt-3",
+          "text": "Supplicant"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.6\n\nThe supplicant is the client that is requesting network access.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q22",
+      "checkpointId": "mod-10",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which mitigation technique prevents MAC address table overflow attacks?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DAI"
+        },
+        {
+          "id": "opt-1",
+          "text": "Firewalls"
+        },
+        {
+          "id": "opt-2",
+          "text": "Port security"
+        },
+        {
+          "id": "opt-3",
+          "text": "VPNs"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.4.3\n\nPort security prevents many types of attacks, including MAC address table overflow.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q23",
+      "checkpointId": "mod-10",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which mitigation technique prevents ARP spoofing and ARP poisoning attacks?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DAI"
+        },
+        {
+          "id": "opt-1",
+          "text": "Firewalls"
+        },
+        {
+          "id": "opt-2",
+          "text": "Port security"
+        },
+        {
+          "id": "opt-3",
+          "text": "VPNs"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.7\n\nDynamic ARP Inspection (DAI) prevents ARP spoofing and ARP poisoning attacks.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q24",
+      "checkpointId": "mod-10",
+      "originalNumber": 24,
+      "sequenceNumber": 24,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of attack does IPSG mitigate?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It prevents ARP spoofing and ARP poisoning attacks."
+        },
+        {
+          "id": "opt-1",
+          "text": "It prevents DHCP starvation and DHCP spoofing attacks."
+        },
+        {
+          "id": "opt-2",
+          "text": "It prevents MAC address table overflow attacks."
+        },
+        {
+          "id": "opt-3",
+          "text": "It prevents MAC and IP address spoofing."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.8\n\nIP Source Guard (IPSG) prevents MAC and IP address spoofing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q25",
+      "checkpointId": "mod-10",
+      "originalNumber": 25,
+      "sequenceNumber": 25,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What happens to a compromised switch during a MAC address table attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The switch interfaces will transition to error-disabled state."
+        },
+        {
+          "id": "opt-1",
+          "text": "The switch will drop all received frames."
+        },
+        {
+          "id": "opt-2",
+          "text": "The switch will flood all incoming frames to all other ports in the VLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "The switch will shut down."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.4.2\n\nA MAC address table attack will fill the MAC address table. When the MAC address table is full, the switch treats the frame as an unknown unicast and begins to flood all incoming traffic to all ports only within the local VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q26",
+      "checkpointId": "mod-10",
+      "originalNumber": 26,
+      "sequenceNumber": 26,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Why would a threat actor launch a MAC address overflow attack on a small network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "To capture frames destined for other LAN devices"
+        },
+        {
+          "id": "opt-1",
+          "text": "To ensure legitimate hosts cannot forward traffic"
+        },
+        {
+          "id": "opt-2",
+          "text": "To launch a DoS attack"
+        },
+        {
+          "id": "opt-3",
+          "text": "To overwhelm the switch and drop frames"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.4.2\n\nMAC address table attacks are conducted to overwhelm a switch to disregard the MAC address table entries and instead forward incoming traffic out all ports. Threat actors connected to the LAN can then capture traffic using a protocol analyzer such as Wireshark.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q27",
+      "checkpointId": "mod-10",
+      "originalNumber": 27,
+      "sequenceNumber": 27,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which is an example of a DHCP starvation attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A threat actor changes the MAC address of the threat actor's device to the MAC address of the default gateway."
+        },
+        {
+          "id": "opt-1",
+          "text": "A threat actor configures a host with the 802.1Q protocol and forms a trunk with the connected switch."
+        },
+        {
+          "id": "opt-2",
+          "text": "A threat actor discovers the IOS version and IP addresses of the local switch."
+        },
+        {
+          "id": "opt-3",
+          "text": "A threat actor leases all the available IP addresses on a subnet to deny legitimate clients DHCP resources."
+        },
+        {
+          "id": "opt-4",
+          "text": "A threat actor sends a BPDU message with priority 0."
+        },
+        {
+          "id": "opt-5",
+          "text": "A threat actor sends a message that causes all other devices to believe the MAC address of the threat actor’s device is the default gateway."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.5\n\nDHCP starvation attacks occur when a threat actor requests and receives all the available IP addresses for a subnet.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q28",
+      "checkpointId": "mod-10",
+      "originalNumber": 28,
+      "sequenceNumber": 28,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which is an example of an STP attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A threat actor changes the MAC address of the threat actor’s device to the MAC address of the default gateway."
+        },
+        {
+          "id": "opt-1",
+          "text": "A threat actor configures a host with the 802.1Q protocol and forms a trunk with the connected switch."
+        },
+        {
+          "id": "opt-2",
+          "text": "A threat actor discovers the IOS version and IP addresses of the local switch."
+        },
+        {
+          "id": "opt-3",
+          "text": "A threat actor leases all the available IP addresses on a subnet to deny legitimate clients DHCP resources."
+        },
+        {
+          "id": "opt-4",
+          "text": "A threat actor sends a BPDU message with priority 0."
+        },
+        {
+          "id": "opt-5",
+          "text": "A threat actor sends a message that causes all other devices to believe the MAC address of the threat actor’s device is the default gateway."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.9\n\nA threat actor sending BPDU messages with a priority of 0 is trying to become the root bridge in the STP topology.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q29",
+      "checkpointId": "mod-10",
+      "originalNumber": 29,
+      "sequenceNumber": 29,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which is an example of an address spoofing attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A threat actor changes the MAC address of the threat actor’s device to the MAC address of the default gateway."
+        },
+        {
+          "id": "opt-1",
+          "text": "A threat actor configures a host with the 802.1Q protocol and forms a trunk with the connected switch."
+        },
+        {
+          "id": "opt-2",
+          "text": "A threat actor discovers the IOS version and IP addresses of the local switch."
+        },
+        {
+          "id": "opt-3",
+          "text": "A threat actor leases all the available IP addresses on a subnet to deny legitimate clients DHCP resources."
+        },
+        {
+          "id": "opt-4",
+          "text": "A threat actor sends a BPDU message with priority 0."
+        },
+        {
+          "id": "opt-5",
+          "text": "A threat actor sends a message that causes all other devices to believe the MAC address of the threat actor’s device is the default gateway."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.8\n\nAddress spoofing attacks occur when the threat actor changes the MAC and/or IP address of the threat actor’s device to pose as another legitimate device, such as the default gateway.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q30",
+      "checkpointId": "mod-10",
+      "originalNumber": 30,
+      "sequenceNumber": 30,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which is an example of an ARP spoofing attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A threat actor changes the MAC address of the threat actor’s device to the MAC address of the default gateway."
+        },
+        {
+          "id": "opt-1",
+          "text": "A threat actor configures a host with the 802.1Q protocol and forms a trunk with the connected switch."
+        },
+        {
+          "id": "opt-2",
+          "text": "A threat actor discovers the IOS version and IP addresses of the local switch."
+        },
+        {
+          "id": "opt-3",
+          "text": "A threat actor leases all the available IP addresses on a subnet to deny legitimate clients DHCP resources."
+        },
+        {
+          "id": "opt-4",
+          "text": "A threat actor sends a BPDU message with priority 0."
+        },
+        {
+          "id": "opt-5",
+          "text": "A threat actor sends a message that causes all other devices to believe the MAC address of the threat actor’s device is the default gateway."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-5"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.7\n\nA threat actor can send a gratuitous ARP reply causing all devices to believe that the threat actor’s device is a legitimate device, such as the default gateway.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod10-q31",
+      "checkpointId": "mod-10",
+      "originalNumber": 31,
+      "sequenceNumber": 31,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which is an example of a CDP reconnaissance attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A threat actor changes the MAC address of the threat actor’s device to the MAC address of the default gateway."
+        },
+        {
+          "id": "opt-1",
+          "text": "A threat actor configures a host with the 802.1Q protocol and forms a trunk with the connected switch."
+        },
+        {
+          "id": "opt-2",
+          "text": "A threat actor discovers the IOS version and IP addresses of the local switch."
+        },
+        {
+          "id": "opt-3",
+          "text": "A threat actor leases all the available IP addresses on a subnet to deny legitimate clients DHCP resources."
+        },
+        {
+          "id": "opt-4",
+          "text": "A threat actor sends a BPDU message with priority 0."
+        },
+        {
+          "id": "opt-5",
+          "text": "A threat actor sends a message that causes all other devices to believe the MAC address of the threat actor’s device is the default gateway"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.10\n\nA threat actor can use packet sniffing software, such as Wireshark, to view the contents of CDP messages, which are sent unencrypted and include a variety of device information, including the IOS version and IP addresses. CDP and LLDP should not be enabled on edge devices and should be disabled globally or on a per-interface basis if not required.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

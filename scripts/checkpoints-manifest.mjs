@@ -1,0 +1,298 @@
+export const INDEX_URL =
+  'https://itexamanswers.net/ccna-2-v7-exam-answers-switching-routing-and-wireless-essentials-v7-0-srwe.html';
+
+export const CHECKPOINTS = [
+  // === 1. Checkpoint Exams (5 Module Group Exams) ===
+  {
+    id: 'cp1-modules-1-4',
+    slug: 'cp1',
+    category: 'checkpoint',
+    fileName: 'checkpoint-01-modules-1-4.json',
+    localHtmlHints: ['1-4', 'modules-1-4', 'cp1', 'checkpoint-1', 'switching-concepts'],
+    order: 1,
+    moduleRange: 'Modules 1 – 4',
+    title: 'Switching Concepts, VLANs, and InterVLAN Routing',
+    sourceUrl:
+      'https://itexamanswers.net/ccna-2-v7-modules-1-4-switching-concepts-vlans-and-intervlan-routing-exam-answers.html',
+  },
+  {
+    id: 'cp2-modules-5-6',
+    slug: 'cp2',
+    category: 'checkpoint',
+    fileName: 'checkpoint-02-modules-5-6.json',
+    localHtmlHints: ['5-6', 'modules-5-6', 'cp2', 'checkpoint-2', 'redundant-networks'],
+    order: 2,
+    moduleRange: 'Modules 5 – 6',
+    title: 'Redundant Networks',
+    sourceUrl:
+      'https://itexamanswers.net/ccna-2-v7-modules-5-6-redundant-networks-exam-answers.html',
+  },
+  {
+    id: 'cp3-modules-7-9',
+    slug: 'cp3',
+    category: 'checkpoint',
+    fileName: 'checkpoint-03-modules-7-9.json',
+    localHtmlHints: ['7-9', 'modules-7-9', 'cp3', 'checkpoint-3', 'available-and-reliable'],
+    order: 3,
+    moduleRange: 'Modules 7 – 9',
+    title: 'Available and Reliable Networks',
+    sourceUrl:
+      'https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html',
+  },
+  {
+    id: 'cp4-modules-10-13',
+    slug: 'cp4',
+    category: 'checkpoint',
+    fileName: 'checkpoint-04-modules-10-13.json',
+    localHtmlHints: ['10-13', 'modules-10-13', 'cp4', 'checkpoint-4', 'l2-security'],
+    order: 4,
+    moduleRange: 'Modules 10 – 13',
+    title: 'L2 Security and WLANs',
+    sourceUrl:
+      'https://itexamanswers.net/ccna-2-v7-modules-10-13-l2-security-and-wlans-exam-answers.html',
+  },
+  {
+    id: 'cp5-modules-14-16',
+    slug: 'cp5',
+    category: 'checkpoint',
+    fileName: 'checkpoint-05-modules-14-16.json',
+    localHtmlHints: ['14-16', 'modules-14-16', 'cp5', 'checkpoint-5', 'routing-concepts'],
+    order: 5,
+    moduleRange: 'Modules 14 – 16',
+    title: 'Routing Concepts and Configuration',
+    sourceUrl:
+      'https://itexamanswers.net/ccna-2-v7-modules-14-16-routing-concepts-and-configuration-exam-answers.html',
+  },
+
+  // === 2. Final Exams (2 Comprehensive Exams) ===
+  {
+    id: 'final-practice',
+    slug: 'final-practice',
+    category: 'final',
+    fileName: 'final-01-practice-final.json',
+    localHtmlHints: ['practice-final', 'final-practice'],
+    order: 6,
+    moduleRange: 'Practice Final',
+    title: 'CCNA 2 v7 – SRWEv7 Practice Final Exam',
+    sourceUrl:
+      'https://itexamanswers.net/ccna-2-version-7-00-srwe-practice-final-exam-answers.html',
+  },
+  {
+    id: 'final-course',
+    slug: 'final-course',
+    category: 'final',
+    fileName: 'final-02-course-final.json',
+    localHtmlHints: ['course-final', 'final-course', 'final-exam-answers-full'],
+    order: 7,
+    moduleRange: 'Course Final',
+    title: 'CCNA 2 v7 Course FINAL Exam (Full)',
+    sourceUrl:
+      'https://itexamanswers.net/ccna-2-v7-0-final-exam-answers-full-switching-routing-and-wireless-essentials.html',
+  },
+
+  // === 3. Module Quizzes (17 Individual Module Quizzes: Module 1 – 17) ===
+  {
+    id: 'mod-01',
+    slug: 'mod01',
+    category: 'module',
+    fileName: 'module-01-basic-device-configuration.json',
+    localHtmlHints: ['1-6-4', 'mod01', 'module-01', 'module-1-'],
+    order: 8,
+    moduleRange: 'Module 1 • 1.6.4',
+    title: 'Basic Device Configuration',
+    sourceUrl:
+      'https://itexamanswers.net/1-6-4-module-quiz-basic-device-configuration-answers.html',
+  },
+  {
+    id: 'mod-02',
+    slug: 'mod02',
+    category: 'module',
+    fileName: 'module-02-switching-concepts.json',
+    localHtmlHints: ['2-3-2', 'mod02', 'module-02', 'module-2-'],
+    order: 9,
+    moduleRange: 'Module 2 • 2.3.2',
+    title: 'Switching Concepts',
+    sourceUrl:
+      'https://itexamanswers.net/2-3-2-module-quiz-switching-concepts-answers.html',
+  },
+  {
+    id: 'mod-03',
+    slug: 'mod03',
+    category: 'module',
+    fileName: 'module-03-vlans.json',
+    localHtmlHints: ['3-6-4', 'mod03', 'module-03', 'module-3-'],
+    order: 10,
+    moduleRange: 'Module 3 • 3.6.4',
+    title: 'VLANs',
+    sourceUrl:
+      'https://itexamanswers.net/3-6-4-module-quiz-vlans-answers.html',
+  },
+  {
+    id: 'mod-04',
+    slug: 'mod04',
+    category: 'module',
+    fileName: 'module-04-inter-vlan-routing.json',
+    localHtmlHints: ['4-5-4', 'mod04', 'module-04', 'module-4-'],
+    order: 11,
+    moduleRange: 'Module 4 • 4.5.4',
+    title: 'Inter-VLAN Routing',
+    sourceUrl:
+      'https://itexamanswers.net/4-5-4-module-quiz-inter-vlan-routing-answers.html',
+  },
+  {
+    id: 'mod-05',
+    slug: 'mod05',
+    category: 'module',
+    fileName: 'module-05-stp-concepts.json',
+    localHtmlHints: ['5-4-2', 'mod05', 'module-05', 'module-5-'],
+    order: 12,
+    moduleRange: 'Module 5 • 5.4.2',
+    title: 'STP Concepts',
+    sourceUrl:
+      'https://itexamanswers.net/5-4-2-module-quiz-stp-answers.html',
+  },
+  {
+    id: 'mod-06',
+    slug: 'mod06',
+    category: 'module',
+    fileName: 'module-06-etherchannel.json',
+    localHtmlHints: ['6-4-4', 'mod06', 'module-06', 'module-6-'],
+    order: 13,
+    moduleRange: 'Module 6 • 6.4.4',
+    title: 'EtherChannel',
+    sourceUrl:
+      'https://itexamanswers.net/6-4-4-module-quiz-etherchannel-answers.html',
+  },
+  {
+    id: 'mod-07',
+    slug: 'mod07',
+    category: 'module',
+    fileName: 'module-07-dhcpv4.json',
+    localHtmlHints: ['7-4-4', 'mod07', 'module-07', 'module-7-'],
+    order: 14,
+    moduleRange: 'Module 7 • 7.4.4',
+    title: 'DHCPv4 Configuration',
+    sourceUrl:
+      'https://itexamanswers.net/7-4-4-module-quiz-dhcpv4-answers.html',
+  },
+  {
+    id: 'mod-08',
+    slug: 'mod08',
+    category: 'module',
+    fileName: 'module-08-slaac-and-dhcpv6.json',
+    localHtmlHints: ['8-5-3', 'mod08', 'module-08', 'module-8-'],
+    order: 15,
+    moduleRange: 'Module 8 • 8.5.3',
+    title: 'SLAAC and DHCPv6',
+    sourceUrl:
+      'https://itexamanswers.net/8-5-3-module-quiz-slaac-and-dhcpv6-answers.html',
+  },
+  {
+    id: 'mod-09',
+    slug: 'mod09',
+    category: 'module',
+    fileName: 'module-09-fhrp-concepts.json',
+    localHtmlHints: ['9-3-2', 'mod09', 'module-09', 'module-9-'],
+    order: 16,
+    moduleRange: 'Module 9 • 9.3.2',
+    title: 'FHRP Concepts',
+    sourceUrl:
+      'https://itexamanswers.net/9-3-2-module-quiz-fhrp-concepts-answers.html',
+  },
+  {
+    id: 'mod-10',
+    slug: 'mod10',
+    category: 'module',
+    fileName: 'module-10-lan-security-concepts.json',
+    localHtmlHints: ['10-6-2', 'mod10', 'module-10'],
+    order: 17,
+    moduleRange: 'Module 10 • 10.6.2',
+    title: 'LAN Security Concepts',
+    sourceUrl:
+      'https://itexamanswers.net/10-6-2-module-quiz-lan-security-concepts-answers.html',
+  },
+  {
+    id: 'mod-11',
+    slug: 'mod11',
+    category: 'module',
+    fileName: 'module-11-switch-security-configuration.json',
+    localHtmlHints: ['11-6-4', 'mod11', 'module-11'],
+    order: 18,
+    moduleRange: 'Module 11 • 11.6.4',
+    title: 'Switch Security Configuration',
+    sourceUrl:
+      'https://itexamanswers.net/11-6-4-module-quiz-switch-security-configuration-answers.html',
+  },
+  {
+    id: 'mod-12',
+    slug: 'mod12',
+    category: 'module',
+    fileName: 'module-12-wlan-concepts.json',
+    localHtmlHints: ['12-8-2', 'mod12', 'module-12'],
+    order: 19,
+    moduleRange: 'Module 12 • 12.8.2',
+    title: 'WLAN Concepts',
+    sourceUrl:
+      'https://itexamanswers.net/12-8-2-module-quiz-wlan-concepts-answers.html',
+  },
+  {
+    id: 'mod-13',
+    slug: 'mod13',
+    category: 'module',
+    fileName: 'module-13-wlan-configuration.json',
+    localHtmlHints: ['13-5-4', 'mod13', 'module-13'],
+    order: 20,
+    moduleRange: 'Module 13 • 13.5.4',
+    title: 'WLAN Configuration',
+    sourceUrl:
+      'https://itexamanswers.net/13-5-4-module-quiz-wlan-configuration-answers.html',
+  },
+  {
+    id: 'mod-14',
+    slug: 'mod14',
+    category: 'module',
+    fileName: 'module-14-routing-concepts.json',
+    localHtmlHints: ['14-6-2', 'mod14', 'module-14'],
+    order: 21,
+    moduleRange: 'Module 14 • 14.6.2',
+    title: 'Routing Concepts',
+    sourceUrl:
+      'https://itexamanswers.net/14-6-2-module-quiz-routing-concepts-answers.html',
+  },
+  {
+    id: 'mod-15',
+    slug: 'mod15',
+    category: 'module',
+    fileName: 'module-15-ip-static-routing.json',
+    localHtmlHints: ['15-6-4', 'mod15', 'module-15'],
+    order: 22,
+    moduleRange: 'Module 15 • 15.6.4',
+    title: 'IP Static Routing',
+    sourceUrl:
+      'https://itexamanswers.net/15-6-4-module-quiz-ip-static-routing-answers.html',
+  },
+  {
+    id: 'mod-16',
+    slug: 'mod16',
+    category: 'module',
+    fileName: 'module-16-troubleshoot-static-routes.json',
+    localHtmlHints: ['16-3-4', 'mod16', 'module-16'],
+    order: 23,
+    moduleRange: 'Module 16 • 16.3.4',
+    title: 'Troubleshoot Static and Default Routes',
+    sourceUrl:
+      'https://itexamanswers.net/16-3-4-module-quiz-troubleshoot-static-and-default-routes-answers.html',
+  },
+  {
+    id: 'mod-17',
+    slug: 'mod17',
+    category: 'module',
+    fileName: 'module-17-supplemental-module.json',
+    localHtmlHints: ['17-3-2', 'mod17', 'module-17'],
+    order: 24,
+    moduleRange: 'Module 17 • 17.3.2',
+    title: 'CCNA 200-301 Exam v1.1 Supplemental Module',
+    sourceUrl:
+      'https://itexamanswers.net/17-3-2-module-quiz-answers-ccna-200-301-exam-v1-1-supplemental-module.html',
+  },
+];

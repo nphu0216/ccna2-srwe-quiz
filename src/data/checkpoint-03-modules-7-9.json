@@ -1,0 +1,2870 @@
+{
+  "id": "cp3-modules-7-9",
+  "slug": "cp3",
+  "category": "checkpoint",
+  "order": 3,
+  "moduleRange": "Modules 7 – 9",
+  "title": "Available and Reliable Networks",
+  "sourceUrl": "https://itexamanswers.net/ccna-2-v7-modules-7-9-available-and-reliable-networks-exam-answers.html",
+  "questionCount": 69,
+  "questions": [
+    {
+      "id": "cp3-q1",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "A DHCP-enabled client PC has just booted. During which two steps will the client PC use broadcast messages when communicating with a DHCP server? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCPDISCOVER"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCPACK"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCPOFFER"
+        },
+        {
+          "id": "opt-3",
+          "text": "DHCPREQUEST"
+        },
+        {
+          "id": "opt-4",
+          "text": "DHCPNAK"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nAll DHCP messages between a DHCP-enabled client and a DHCP server are using broadcast messages until after the DHCPACK message. The DHCPDISCOVER and DHCPREQUEST messages are the only messages that are sent by a DHCP-enabled client. All DHCP messages between a DHCP-enabled client and a DHCP server use broadcast messages when the client is obtaining a lease for the first time.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q2",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An administrator issues the commands:\n\nWhat is the administrator trying to achieve?",
+      "promptCodeBlocks": [
+        "Router(config)# interface g0/1\nRouter(config-if)# ip address dhcp"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "configuring the router to act as a DHCPv4 server"
+        },
+        {
+          "id": "opt-1",
+          "text": "configuring the router to obtain IP parameters from a DHCPv4 server"
+        },
+        {
+          "id": "opt-2",
+          "text": "configuring the router to act as a relay agent"
+        },
+        {
+          "id": "opt-3",
+          "text": "configuring the router to resolve IP address conflicts"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.3.1",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q3",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When a client is requesting an initial address lease from a DHCP server, why is the DHCPREQUEST message sent as a broadcast?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The client does not yet know the IP address of the DHCP server that sent the offer."
+        },
+        {
+          "id": "opt-1",
+          "text": "The DHCP server may be on a different subnet, so the request must be sent as a broadcast."
+        },
+        {
+          "id": "opt-2",
+          "text": "The client does not have a MAC address assigned yet, so it cannot send a unicast message at Layer 2."
+        },
+        {
+          "id": "opt-3",
+          "text": "The client may have received offers from multiple servers, and the broadcast serves to implicitly decline those other offers."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nDuring the initial DHCP exchange between a client and server, the client broadcasts a DHCPDISCOVER message looking for DHCP servers. Multiple servers may be configured to respond to this request with DHCPOFFER messages. The client will choose the lease from one of the servers by sending a DHCPREQUEST message. It sends this message as a broadcast so that the other DHCP servers that sent offers will know that their offers were declined and the corresponding address can go back into the pool.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q4",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which DHCP IPv4 message contains the following information?\n\nDestination address: 255.255.255.255\n\nClient IPv4 address: 0.0.0.0\n\nDefault gateway address: 0.0.0.0\n\nSubnet mask: 0.0.0.0",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCPACK"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCPDISCOVER"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCPOFFER"
+        },
+        {
+          "id": "opt-3",
+          "text": "DHCPREQUEST"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q5",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Place the options in the following order:\n\n• a client initiating a message to find a DHCP server\n• a DHCP server responding to the initial request by a client\n• the client accepting the IP address provided by the DHCP server\n• the DHCP server confirming that the lease has been accepted",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 7.1.3",
+        "bullets": [
+          "1. a client initiating a message to find a DHCP server - DHCPDISCOVER",
+          "2. a DHCP server responding to the initial request by a client - DHCPOFFER",
+          "3. the client accepting the IP address provided by the DHCP server - DHCPREQUEST",
+          "4. the DHCP server confirming that the lease has been accepted - DHCPACK"
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q6",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which protocol automates assignment of IP addresses on a network, and which port number does it use? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCP"
+        },
+        {
+          "id": "opt-1",
+          "text": "DNS"
+        },
+        {
+          "id": "opt-2",
+          "text": "SMB"
+        },
+        {
+          "id": "opt-3",
+          "text": "53"
+        },
+        {
+          "id": "opt-4",
+          "text": "67"
+        },
+        {
+          "id": "opt-5",
+          "text": "80"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.1\n\nDNS uses port 53 and translates URLs to IP addresses. SMB provides shared access to files and printers and uses port 445. Port 80 is used by HTTP. HTTP is a protocol used to communicate between a web browser and a server.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q7",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. PC1 is configured to obtain a dynamic IP address from the DHCP server. PC1 has been shut down for two weeks. When PC1 boots and tries to request an available IP address, which destination IP address will PC1 place in the IP header?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q7-1-i207537v1n2_207537-d4ab4a.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i207537v1n2_207537.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "192.168.1.1"
+        },
+        {
+          "id": "opt-1",
+          "text": "192.168.1.255"
+        },
+        {
+          "id": "opt-2",
+          "text": "255.255.255.255"
+        },
+        {
+          "id": "opt-3",
+          "text": "192.168.1.8"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nWhen a host boots and has been configured for dynamic IP addressing, the device tries to obtain a valid IP address. It sends a DHCPDISCOVER message. This is a broadcast message because the DHCP server address is unknown (by design). The destination IP address in the IP header is 255.255.255.255 and the destination MAC address is FF:FF:FF:FF:FF:FF.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q8",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which message does an IPv4 host use to reply when it receives a DHCPOFFER message from a DHCP server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCPOFFER"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCPDISCOVER"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCPREQUEST"
+        },
+        {
+          "id": "opt-3",
+          "text": "DHCPACK"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nWhen the client receives the DHCPOFFER from the server, it sends back a DHCPREQUEST broadcast message. On receiving the DHCPREQUEST message, the server replies with a unicast DHCPACK message.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q9",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command, when issued in the interface configuration mode of a router, enables the interface to acquire an IPv4 address automatically from an ISP, when that link to the ISP is enabled?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "service dhcp"
+        },
+        {
+          "id": "opt-1",
+          "text": "ip address dhcp"
+        },
+        {
+          "id": "opt-2",
+          "text": "ip helper-address"
+        },
+        {
+          "id": "opt-3",
+          "text": "ip dhcp pool"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.3.1\n\nThe ip address dhcp interface configuration command configures an Ethernet interface as a DHCP client. The service dhcp global configuration command enables the DHCPv4 server process on the router. The ip helper-address command is issued to enable DHCP relay on the router. The ip dhcp pool command creates the name of a pool of addresses that the server can assign to hosts.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q10",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which kind of message is sent by a DHCP client when its IP address lease has expired?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a DHCPDISCOVER unicast message​"
+        },
+        {
+          "id": "opt-1",
+          "text": "a DHCPREQUEST broadcast message​"
+        },
+        {
+          "id": "opt-2",
+          "text": "a DHCPREQUEST unicast message​"
+        },
+        {
+          "id": "opt-3",
+          "text": "a DHCPDISCOVER broadcast message"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.4\n\nWhen the IP address lease time of the DHCP client expires, it sends a DHCPREQUEST unicast message directly to the DHCPv4 server that originally offered the IPv4 address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q11",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A host PC is attempting to lease an address through DHCP. What message is sent by the server to let the client know it is able to use the provided IP information?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCPDISCOVER"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCPOFFER"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCPREQUEST"
+        },
+        {
+          "id": "opt-3",
+          "text": "DHCPACK"
+        },
+        {
+          "id": "opt-4",
+          "text": "DHCPNACK"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nWhen a host uses DHCP to automatically configure an IP address, the typically sends two messages: the DHCPDISCOVER message and the DHCPREQUEST message. These two messages are usually sent as broadcasts to ensure that all DHCP servers receive them. The servers respond to these messages using DHCPOFFER, DHCPACK, and DHCPNACK messages, depending on the circumstance.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q12",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is one indication that a Windows computer did not receive an IPv4 address from a DHCP server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The computer cannot ping 127.0.0.1."
+        },
+        {
+          "id": "opt-1",
+          "text": "The computer receives an IP address that starts with 169.254."
+        },
+        {
+          "id": "opt-2",
+          "text": "Windows displays a DHCP timeout message."
+        },
+        {
+          "id": "opt-3",
+          "text": "The computer cannot ping other devices on the same network with IP addresses in the 169.254.0.0/16 range."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 8.1.2\n\nWhen a Windows PC cannot communicate with an IPv4 DHCP server, the computer automatically assigns an IP address in the 169.254.0.0/16 range. Any other device on the same network that receives an address in the same range is reachable.​",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q13",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which DHCPv4 message will a client send to accept an IPv4 address that is offered by a DHCP server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "broadcast DHCPACK"
+        },
+        {
+          "id": "opt-1",
+          "text": "broadcast DHCPREQUEST"
+        },
+        {
+          "id": "opt-2",
+          "text": "unicast DHCPACK"
+        },
+        {
+          "id": "opt-3",
+          "text": "unicast DHCPREQUEST"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nWhen a DHCP client receives DHCPOFFER messages, it will send a broadcast DHCPREQUEST message for two purposes. First, it indicates to the offering DHCP server that it would like to accept the offer and bind the IP address. Second, it notifies any other responding DHCP servers that their offers are declined.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q14",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A small coffee shop is offering free Wi-Fi to customers. The network includes a wireless router and a DSL modem that is connected to the local phone company. What method is typically used to configure the connection to the phone company?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Set the WAN connection in the wireless router as a DHCP client."
+        },
+        {
+          "id": "opt-1",
+          "text": "Set the connection between the wireless router and the DSL modem as a private IP network."
+        },
+        {
+          "id": "opt-2",
+          "text": "Set the DSL modem as a DHCP client to get a public IP address from the wireless router."
+        },
+        {
+          "id": "opt-3",
+          "text": "Set the DSL modem as a DHCP client to the phone company and a DHCP server for the internal connection."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 7.3.3\n\nIn a SOHO environment, a wireless router connects to an ISP via a DSL or cable modem. The IP address between the wireless router and ISP site is typically assigned by the ISP through DHCP. The DSL modem does not manage IP address allocation.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q15",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "A company uses DHCP to manage IP address deployment for employee workstations. The IT department deploys multiple DHCP servers in the data center and uses DHCP relay agents to facilitate the DHCP requests from workstations. Which two UDP ports are used to forward DHCP traffic? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "23"
+        },
+        {
+          "id": "opt-1",
+          "text": "53"
+        },
+        {
+          "id": "opt-2",
+          "text": "67"
+        },
+        {
+          "id": "opt-3",
+          "text": "68"
+        },
+        {
+          "id": "opt-4",
+          "text": "80"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.9\n\nThe DHCP protocol operates with 2 UDP ports. UDP port 67 is the destination port for DHCP servers, and DHCP clients use UDP port 68.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q16",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A client device on an Ethernet segment needs an IP address in order to communicate on the network. A DHCP server with IP address 192.168.1.1 has been configured and enabled on the network. How will a client device obtain a usable IP address for this network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Send a DHCPACK packet to the default gateway address."
+        },
+        {
+          "id": "opt-1",
+          "text": "Use a statically configured IP address from the pool of IP addresses that is offered by the DHCP server."
+        },
+        {
+          "id": "opt-2",
+          "text": "Send a DHCPDISCOVER message to physical address FF-FF-FF-FF-FF-FF."
+        },
+        {
+          "id": "opt-3",
+          "text": "Send a DHCPREQUEST packet to IP address 255.255.255.255."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nLike IP addressing, there is also a special MAC address for broadcast purposes: FF-FF-FF-FF-FF-FF. When a DHCP client needs to send a DHCP Discover message in order to seek DHCP servers, the client will use this MAC address as the destination MAC address in the Ethernet frame. It does this because it has no knowledge of the IP and MAC addresses of DHCP servers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q17",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is an advantage of configuring a Cisco router as a relay agent?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It can provide relay services for multiple UDP services."
+        },
+        {
+          "id": "opt-1",
+          "text": "It reduces the response time from a DHCP server."
+        },
+        {
+          "id": "opt-2",
+          "text": "It can forward both broadcast and multicast messages on behalf of clients."
+        },
+        {
+          "id": "opt-3",
+          "text": "It will allow DHCPDISCOVER messages to pass without alteration."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.9\n\nBy default, the ip helper-address command forwards the following eight UDP services:\n\nPort 37: Time\n\nPort 49: TACACS\n\nPort 53: DNS\n\nPort 67: DHCP/BOOTP client\n\nPort 68: DHCP/BOOTP server\n\nPort 69: TFTP\n\nPort 137: NetBIOS name service\n\nPort 138: NetBIOS datagram service",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q18",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement is true about DHCP operation?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "When a device that is configured to use DHCP boots, the client broadcasts a DHCPDISCOVER message to identify any available DHCP servers on the network.​"
+        },
+        {
+          "id": "opt-1",
+          "text": "A client must wait for lease expiration before it sends another DHCPREQUEST message.​"
+        },
+        {
+          "id": "opt-2",
+          "text": "If the client receives several DHCPOFFER messages from different servers, it sends a unicast DHCPREQUEST message to the server from which it chooses to obtain the IP information."
+        },
+        {
+          "id": "opt-3",
+          "text": "The DHCPDISCOVER message contains the IP address and subnet mask to be assigned, the IP address of the DNS server, and the IP address of the default gateway.​"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nThe client broadcasts a DHCPDISCOVER message to identify any available DHCP servers on the network. A DHCP server replies with a DHCPOFFER message. This message offers to the client a lease that contains such information as the IP address and subnet mask to be assigned, the IP address of the DNS server, and the IP address of the default gateway. After the client receives the lease, the received information must be renewed through another DHCPREQUEST message prior to the lease expiration.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q19",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Order the DHCP message types as they would occur between a DHCP client and a DHCP server.",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q19-1-349-e0da67.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/349.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nThe DHCPDISCOVER message is used to identify any DHCP servers on a network.\n\nThe DHCPOFFER message is used by a server to offer a lease to a client. The DHCPREQUEST message is used to identify both the specific DHCP server and the lease that the client is accepting.\n\nThe DHCPACK message is used by a server to finalize a successful lease with a client.\n\nThe DHCPNAK message is used when an offered lease is no longer valid.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q20",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator configures a router to send RA messages with M flag as 0 and O flag as 1. Which statement describes the effect of this configuration when a PC tries to configure its IPv6 address?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It should contact a DHCPv6 server for the prefix, the prefix-length information, and an interface ID that is both random and unique."
+        },
+        {
+          "id": "opt-1",
+          "text": "It should use the information that is contained in the RA message and contact a DHCPv6 server for additional information."
+        },
+        {
+          "id": "opt-2",
+          "text": "It should use the information that is contained in the RA message exclusively."
+        },
+        {
+          "id": "opt-3",
+          "text": "It should contact a DHCPv6 server for all the information that it needs."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 8.3.2\n\nICMPv6 RA messages contain two flags to indicate whether a workstation should use SLAAC, a DHCPv6 server, or a combination to configure its IPv6 address. These two flags are M flag and O flag. When both flags are 0 (by default), a client must only use the information in the RA message. When M flag is 0 and O flag is 1, a client should use the information in the RA message and look for the other configuration parameters (such as DNS server addresses) on DHCPv6 servers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q21",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. What should be done to allow PC-A to receive an IPv6 address from the DHCPv6 server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q21-1-i210917v1n1_Question-8-acac2e.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i210917v1n1_Question-8.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Add the ipv6 dhcp relay command to interface Fa0/0."
+        },
+        {
+          "id": "opt-1",
+          "text": "Change the ipv6 nd managed-config-flag command to ipv6 nd other-config-flag."
+        },
+        {
+          "id": "opt-2",
+          "text": "Configure the ipv6 nd managed-config-flag command on interface Fa0/1."
+        },
+        {
+          "id": "opt-3",
+          "text": "Add the IPv6 address 2001:DB8:1234:5678::10/64 to the interface configuration of the DHCPv6 server."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 8.4.7\n\nClient DHCPv6 messages are sent to a multicast address with link-local scope, which means that the messages will not be forwarded by routers. Because the client and server are on different subnets on different interfaces, the message will not reach the server. The router can be configured to relay the DHCPv6 messages from the client to the server by configuring the ipv6 dhcp relay command on the interface that is connected to the client.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q22",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator is implementing the stateless DHCPv6 operation for the company. Clients are configuring IPv6 addresses as expected. However, the clients are not getting the DNS server address and the domain name information configured in the DHCP pool. What could be the cause of the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q22-1-i222841v1n1_210900-bab765.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i222841v1n1_210900.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The DNS server address is not on the same network as the clients are on."
+        },
+        {
+          "id": "opt-1",
+          "text": "The router is configured for SLAAC operation."
+        },
+        {
+          "id": "opt-2",
+          "text": "The GigabitEthernet interface is not activated."
+        },
+        {
+          "id": "opt-3",
+          "text": "The clients cannot communicate with the DHCPv6 server, evidenced by the number of active clients being 0."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 8.3.3\n\nThe router is configured for SLAAC operation because there is no configuration command to change the RA M and O flag value. By default, both M and O flags are set to 0. In order to permint stateless DHCPv6 operation, the interface command ipv6 nd other-config-flag should be issued. The GigabitEthernet interface is in working condition because clients can get RA messages and configure their IPv6 addresses as expected. Also, the fact that R1 is the DHCPv6 server and clients are getting RA messages indicates that clients can communicate with the DHCP server. The number of active clients is 0 because the DHCPv6 server does not maintain the state of clients IPv6 addresses (it is not configured for stateful DHCPv6 operation). The DNS server address issue is not relevant to the problem.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q23",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Question as presented:\n\nA stateless DHCPv6 client would send a DHCPv6 INFORMATION-REQUEST message as step 3 in the process.",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 8.3.1",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q24",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 24,
+      "sequenceNumber": 24,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A company uses the SLAAC method to configure IPv6 addresses for the employee workstations. Which address will a client use as its default gateway?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "the global unicast address of the router interface that is attached to the network"
+        },
+        {
+          "id": "opt-1",
+          "text": "the unique local address of the router interface that is attached to the network"
+        },
+        {
+          "id": "opt-2",
+          "text": "the all-routers multicast address"
+        },
+        {
+          "id": "opt-3",
+          "text": "the link-local address of the router interface that is attached to the network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 8.2.3\n\nWhen a PC is configured to use the SLAAC method for configuring IPv6 addresses, it will use the prefix and prefix-length information that is contained in the RA message, combined with a 64-bit interface ID (obtained by using the EUI-64 process or by using a random number that is generated by the client operating system), to form an IPv6 address. It uses the link-local address of the router interface that is attached to the LAN segment as its IPv6 default gateway address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q25",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 25,
+      "sequenceNumber": 25,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator is configuring a router for DHCPv6 operation. Which conclusion can be drawn based on the commands?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q25-1-i210893v1n1_210893-e12dfd.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i210893v1n1_210893.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The router is configured for stateful DHCPv6 operation, but the DHCP pool configuration is incomplete."
+        },
+        {
+          "id": "opt-1",
+          "text": "The DHCPv6 server name is ACAD_CLASS."
+        },
+        {
+          "id": "opt-2",
+          "text": "Clients would configure the interface IDs above 0010."
+        },
+        {
+          "id": "opt-3",
+          "text": "The router is configured for stateless DHCPv6 operation."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 8.3.3\n\nThe DHCPv6 is for the stateless DHCPv6 operation that is indicated by changing the O flag to 1 and leaving the M flag as default, which is 0. Therefore, it is not configured for stateful DHCPv6 operation. Although the DNS server has the interface ID 0010, clients in stateless DHCPv6 operation will configure their interface IDs either by EUI-64 or a random number. The ACAD_CLASS is the name of the DHCP pool, not the DHCP server name.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q26",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 26,
+      "sequenceNumber": 26,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is analyzing the features that are supported by different first-hop router redundancy protocols. Which statement describes a feature that is associated with HSRP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "HSRP uses active and standby routers."
+        },
+        {
+          "id": "opt-1",
+          "text": "HSRP is nonproprietary."
+        },
+        {
+          "id": "opt-2",
+          "text": "It allows load balancing between a group of redundant routers."
+        },
+        {
+          "id": "opt-3",
+          "text": "It uses ICMP messages in order to assign the default gateway to hosts."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.2.1\n\nThe HSRP first-hop router redundancy protocol is Cisco proprietary and supports standby and active devices. VRRPv2 and VRRPv3 are nonproprietary. GLBP is Cisco proprietary and supports load balancing between a group of redundant routers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q27",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 27,
+      "sequenceNumber": 27,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. What protocol can be configured on gateway routers R1 and R2 that will allow traffic from the internal LAN to be load balanced across the two gateways to the Internet?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q27-1-i216443v1n1_216443-9ef6a8.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i216443v1n1_216443.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "GLBP"
+        },
+        {
+          "id": "opt-1",
+          "text": "PVST+"
+        },
+        {
+          "id": "opt-2",
+          "text": "PVST"
+        },
+        {
+          "id": "opt-3",
+          "text": "STP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nGLBP, or Group Load Balancing Protocol, allows multiple routers to act as a single default gateway for hosts. GLBP load balances the traffic across the individual routers on a per host basis.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q28",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 28,
+      "sequenceNumber": 28,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network engineer is troubleshooting host connectivity on a LAN that uses a first hop redundancy protocol. Which IPv4 gateway address should be configured on the host?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q28-1-i216427v1n1_216427v2-262435.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i216427v1n1_216427v2.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "192.168.2.0"
+        },
+        {
+          "id": "opt-1",
+          "text": "192.168.2.1"
+        },
+        {
+          "id": "opt-2",
+          "text": "192.168.2.2"
+        },
+        {
+          "id": "opt-3",
+          "text": "192.168.2.100"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.2\n\nThe host default gateway address should be the FHRP (in this case GLBP) virtual IP address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q29",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 29,
+      "sequenceNumber": 29,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which destination MAC address is used when frames are sent from the workstation to the default gateway?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q29-1-i223091v1n1_223091-18c1ba.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i223091v1n1_223091.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "MAC address of the virtual router"
+        },
+        {
+          "id": "opt-1",
+          "text": "MAC address of the standby router"
+        },
+        {
+          "id": "opt-2",
+          "text": "MAC addresses of both the forwarding and standby routers"
+        },
+        {
+          "id": "opt-3",
+          "text": "MAC address of the forwarding router"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.2\n\nThe IP address of the virtual router acts as the default gateway for all the workstations. Therefore, the MAC address that is returned by the Address Resolution Protocol to the workstation will be the MAC address of the virtual router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q30",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 30,
+      "sequenceNumber": 30,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Question as presented:\n\nHot Standby Router Protocol (HSRP) is a Cisco-proprietary protocol that is designed to allow for transparent failover of a first-hop IPv4 device.",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 9.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q31",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 31,
+      "sequenceNumber": 31,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which FHRP implementation is a Cisco-proprietary protocol that suppports IPv4 load sharing?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "IRDP"
+        },
+        {
+          "id": "opt-1",
+          "text": "GLBP"
+        },
+        {
+          "id": "opt-2",
+          "text": "VRRPv3"
+        },
+        {
+          "id": "opt-3",
+          "text": "GLBP for IPv6"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q32",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 32,
+      "sequenceNumber": 32,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The address pool of a DHCP server is configured with 10.92.71.0/25. The network administrator reserves 8 IP addresses for servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "122"
+        },
+        {
+          "id": "opt-1",
+          "text": "118"
+        },
+        {
+          "id": "opt-2",
+          "text": "119"
+        },
+        {
+          "id": "opt-3",
+          "text": "108"
+        },
+        {
+          "id": "opt-4",
+          "text": "116"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2\n\nCalculate the maximum number of hosts available for the slash value and subtract the required static IP addresses required for the devices.\n\n/24 = 254 hosts\n\n/25 = 126 hosts\n\n/26 = 62 hosts\n\n/27 = 30 hosts\n\n/28 = 14 hosts",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q33",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 33,
+      "sequenceNumber": 33,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Question as presented:\n\nThe broadcast DHCPDISCOVER message finds DHCPv4 servers on the network. When the DHCPv4 server receives a DHCPDISCOVER message, it reserves an available IPv4 address to lease to the client and sends the unicast DHCPOFFER message to the requesting client. When the client receives the DHCPOFFER from the server, it sends back a DHCPREQUEST. On receiving the DHCPREQUEST message the server replies with a unicast DHCPACK message. DHCPREPLY and DHCPINFORMATION-REQUEST are DHCPv6 messages.",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 7.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q34",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 34,
+      "sequenceNumber": 34,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "After a host has generated an IPv6 address by using the DHCPv6 or SLAAC process, how does the host verify that the address is unique and therefore usable?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The host sends an ICMPv6 echo request message to the DHCPv6 or SLAAC-learned address and if no reply is returned, the address is considered unique."
+        },
+        {
+          "id": "opt-1",
+          "text": "The host sends an ICMPv6 neighbor solicitation message to the DHCP or SLAAC-learned address and if no neighbor advertisement is returned, the address is considered unique."
+        },
+        {
+          "id": "opt-2",
+          "text": "The host checks the local neighbor cache for the learned address and if the address is not cached, it it considered unique."
+        },
+        {
+          "id": "opt-3",
+          "text": "The host sends an ARP broadcast to the local link and if no hosts send a reply, the address is considered unique."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 8.2.6\n\nBefore a host can actually configure and use an IPv6 address learned through SLAAC or DHCP, the host must verify that no other host is already using that address. To verify that the address is indeed unique, the host sends an ICMPv6 neighbor solicitation to the address. If no neighbor advertisement is returned, the host considers the address to be unique and configures it on the interface.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q35",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 35,
+      "sequenceNumber": 35,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement describes HSRP?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It is used within a group of routers for selecting an active device and a standby device to provide gateway services to a LAN."
+        },
+        {
+          "id": "opt-1",
+          "text": "It uses ICMP to allow IPv4 hosts to locate routers that provide IPv4 connectivity to remote IP networks.​"
+        },
+        {
+          "id": "opt-2",
+          "text": "If the virtual router master fails, one router is elected as the virtual router master with the other routers acting as backups."
+        },
+        {
+          "id": "opt-3",
+          "text": "It is an open standard protocol."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nIt is VRRP that elects one router as the virtual router master, with the other routers acting as backups in case the virtual router master fails. HSRP is a Cisco-proprietary protocol. IRDP uses ICMP messages to allow IPv4 hosts to locate routers that provide IPv4 connectivity to other (nonlocal) IP networks. HSRP selects active and standby routers to provide gateway services to hosts on a LAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q36",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 36,
+      "sequenceNumber": 36,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Open the PT Activity. Perform the tasks in the activity instructions and then answer the question.\n\nWhat is the keyword that is displayed on www.netacad.com?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q36-1-2020-03-31_170332-5c7926.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-03-31_170332.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCP"
+        },
+        {
+          "id": "opt-1",
+          "text": "switch"
+        },
+        {
+          "id": "opt-2",
+          "text": "Router"
+        },
+        {
+          "id": "opt-3",
+          "text": "networking"
+        },
+        {
+          "id": "opt-4",
+          "text": "Cisco"
+        },
+        {
+          "id": "opt-5",
+          "text": "IPv6"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 8.3.3\n\nIn order for the host to receive the address of the DNS server, the host must use stateless DHCPv6. The router is configured with the correct DHCPv6 pool, but is missing the command ipv6 nd other-config-flag that signals to the host that it should use DHCPv6 to get additional address information. This command should be added to the interface Gigabit0/0 configuration on the router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q37",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 37,
+      "sequenceNumber": 37,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match each DHCP message type with its description. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q37-1-2020-01-20_231506-d36142.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-20_231506.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nPlace the options in the following order:",
+        "bullets": [
+          "a client initiating a message to find a DHCP server - DHCPDISCOVER",
+          "a DHCP server responding to the initial request by a client - DHCPOFFER",
+          "the client accepting the IP address provided by the DHCP server - DHCPREQUEST",
+          "the DHCP server confirming that the lease has been accepted - DHCPACK"
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q38",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 38,
+      "sequenceNumber": 38,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the purpose with its DHCP message type. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q38-1-1905334006-6f388b.webp",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/1905334006.webp",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 7.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [
+          {
+            "headers": [],
+            "rows": [
+              [
+                "DHCPREQUEST",
+                "A message that is used to locate any available DHCP server on a network"
+              ],
+              [
+                "DHCPOFFER",
+                "A message that is used to suggest a lease to a client"
+              ],
+              [
+                "DHCPDISCOVER",
+                "A message that is used to identify the explicit server and lease offer to accept"
+              ],
+              [
+                "DHCPNAK",
+                "A message that is used to acknowledge that the lease is successful"
+              ],
+              [
+                "DHCPACK",
+                "A message is used by a server to finalize a successful lease with a client"
+              ]
+            ]
+          }
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q39",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 39,
+      "sequenceNumber": 39,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the DHCP message types to the order of the stateful DHCPv6 process when a client first connects to an IPv6 network. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [
+        {
+          "headers": [],
+          "rows": [
+            [
+              "Step 1",
+              "DHCPv6 SOLICIT"
+            ],
+            [
+              "Step 2",
+              "DHCPv6 ADVERTISE"
+            ],
+            [
+              "Step 3",
+              "DHCPv6 REQUEST"
+            ],
+            [
+              "Step 4",
+              "DHCPv6 REPLY"
+            ]
+          ]
+        }
+      ],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q39-1-2024-10-08_154259-8d911f.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2024-10-08_154259.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 8.3.1",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q40",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 40,
+      "sequenceNumber": 40,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the step number to the sequence of stages that occur during the HSRP failover process. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [
+        {
+          "headers": [],
+          "rows": [
+            [
+              "Step 1",
+              "The forwarding router fails."
+            ],
+            [
+              "Step 2",
+              "The standby router stops seeing hello messages from the forwarding router."
+            ],
+            [
+              "Step 3",
+              "The standby router assumes the role of the forwarding router."
+            ],
+            [
+              "Step 4",
+              "The new forwarding router assumes both the IP and MAC addresses of the virtual router."
+            ]
+          ]
+        }
+      ],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q40-1-2024-10-08_154407-bc399f.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2024-10-08_154407.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 9.1.3\n\nHot Standby Router Protocol (HSRP) is a Cisco-proprietary protocol that is designed to allow for transparent failover of a first-hop IPv4 device.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q41",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 41,
+      "sequenceNumber": 41,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the FHRP protocols to the appropriate description. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [
+        {
+          "headers": [],
+          "rows": [
+            [
+              "GLBP",
+              "a Cisco proprietary FHRP that provides load sharing in addition to redundancy"
+            ],
+            [
+              "HSRP",
+              "a Cisco proprietary FHRP that provides redundancy through use of an active device and standby device"
+            ],
+            [
+              "VRRP",
+              "an open standard FHRP that provides redundancy through use of a virtual routers master and one or more backups"
+            ]
+          ]
+        }
+      ],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q41-1-19053340033-01c3bf.webp",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/19053340033.webp",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 9.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q42",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 42,
+      "sequenceNumber": 42,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the DHCP message types to the order of the DHCPv4 process. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [
+        {
+          "headers": [],
+          "rows": [
+            [
+              "Step 1",
+              "DHCPDISCOVER"
+            ],
+            [
+              "Step 2",
+              "DHCPOFFER"
+            ],
+            [
+              "Step 3",
+              "DHCPREQUEST"
+            ],
+            [
+              "Step 4",
+              "DHCPACK"
+            ]
+          ]
+        }
+      ],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q42-1-2024-10-08_153922-97c33c.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2024-10-08_153922.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nThe broadcast DHCPDISCOVER message finds DHCPv4 servers on the network. When the DHCPv4 server receives a DHCPDISCOVER message, it reserves an available IPv4 address to lease to the client and sends the unicast DHCPOFFER message to the requesting client. When the client receives the DHCPOFFER from the server, it sends back a DHCPREQUEST. On receiving the DHCPREQUEST message the server replies with a unicast DHCPACK message. DHCPREPLY and DHCPINFORMATION-REQUEST are DHCPv6 messages.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q43",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 43,
+      "sequenceNumber": 43,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The address pool of a DHCP server is configured with 192.168.234.0/27. The network administrator reserves 22 IP addresses for IP phones. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "10"
+        },
+        {
+          "id": "opt-1",
+          "text": "0"
+        },
+        {
+          "id": "opt-2",
+          "text": "8"
+        },
+        {
+          "id": "opt-3",
+          "text": "21"
+        },
+        {
+          "id": "opt-4",
+          "text": "18"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2\n\nCalculate the maximum number of hosts available for the slash value and subtract the required static IP addresses required for the devices.\n\n/24 = 254 hosts\n\n/25 = 126 hosts\n\n/26 = 62 hosts\n\n/27 = 30 hosts\n\n/28 = 14 hosts",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q44",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 44,
+      "sequenceNumber": 44,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A company uses DHCP servers to dynamically assign IPv4 addresses to employee workstations. The address lease duration is set as 5 days. An employee returns to the office after an absence of one week. When the employee boots the workstation, it sends a message to obtain an IP address. Which Layer 2 and Layer 3 destination addresses will the message contain?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "both MAC and IPv4 addresses of the DHCP server"
+        },
+        {
+          "id": "opt-1",
+          "text": "FF-FF-FF-FF-FF-FF and IPv4 address of the DHCP server"
+        },
+        {
+          "id": "opt-2",
+          "text": "FF-FF-FF-FF-FF-FF and 255.255.255.255"
+        },
+        {
+          "id": "opt-3",
+          "text": "MAC address of the DHCP server and 255.255.255.255"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nWhen the lease of a dynamically assigned IPv4 address has expired, a workstation will send a DHCPDISCOVER message to start the process of obtaining a valid IP address. Because the workstation does not know the addresses of DHCP servers, it sends the message via broadcast, with destination addresses of FF-FF-FF-FF-FF-FF and 255.255.255.255.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q45",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 45,
+      "sequenceNumber": 45,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command will allow a network administrator to check the IP address that is assigned to a particular MAC address?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Router# show running-config I section_dhcp"
+        },
+        {
+          "id": "opt-1",
+          "text": "Router# show ip dhcp server statistics"
+        },
+        {
+          "id": "opt-2",
+          "text": "Router# show ip dhcp binding"
+        },
+        {
+          "id": "opt-3",
+          "text": "Router# show ip dhcp pool"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.4\n\nThe show ip dhcp binding command will show the leases, including IP addresses, MAC addresses, lease expiration, type of lease, client ID, and user name.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q46",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 46,
+      "sequenceNumber": 46,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the reason that an ISP commonly assigns a DHCP address to a wireless router in a SOHO environment?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "better network performance"
+        },
+        {
+          "id": "opt-1",
+          "text": "better connectivity"
+        },
+        {
+          "id": "opt-2",
+          "text": "easy IP address management"
+        },
+        {
+          "id": "opt-3",
+          "text": "easy configuration on ISP firewall"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.3.3\n\nIn a SOHO environment, a wireless router connects to the ISP via a DSL or cable modem. The IP address between the wireless router and ISP site is typically assigned by the ISP through DHCP. This method facilitates the IP addressing management in that IP addresses for clients are dynamically assigned so that if a client is dropped, the assigned IP address can be easily reassigned to another client.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q47",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 47,
+      "sequenceNumber": 47,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What information can be verified through the show ip dhcp binding command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "the IPv4 addresses that are assigned to hosts by the DHCP server"
+        },
+        {
+          "id": "opt-1",
+          "text": "that DHCPv4 discover messages are still being received by the DHCP server"
+        },
+        {
+          "id": "opt-2",
+          "text": "the IPv4 addresses that have been excluded from the DHCPv4 pool"
+        },
+        {
+          "id": "opt-3",
+          "text": "the number of IP addresses remaining in the DHCP pool"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.4\n\nThe show ip dhcp binding command shows a list of IPv4 addresses and the MAC addresses of the hosts to which they are assigned. Using this information an administrator can determine which host interfaces have been assigned to specific hosts.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q48",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 48,
+      "sequenceNumber": 48,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the result of a network technician issuing the command ip dhcp excluded-address 10.0.15.1 10.0.15.15 on a Cisco router?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The Cisco router will exclude only the 10.0.15.1 and 10.0.15.15 IP addresses from being leased to DHCP clients."
+        },
+        {
+          "id": "opt-1",
+          "text": "The Cisco router will exclude 15 IP addresses from being leased to DHCP clients."
+        },
+        {
+          "id": "opt-2",
+          "text": "The Cisco router will automatically create a DHCP pool using a /28 mask."
+        },
+        {
+          "id": "opt-3",
+          "text": "The Cisco router will allow only the specified IP addresses to be leased to clients."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2\n\nThe ip dhcp excluded-address command is followed by the first and the last addresses to be excluded from being leased to DHCP clients.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q49",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 49,
+      "sequenceNumber": 49,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the descriptions to the corresponding DHCPv6 server type. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q49-1-2020-01-22_235504-62117b.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-22_235504.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 8.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q50",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 50,
+      "sequenceNumber": 50,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Based on the output that is shown, what kind of IPv6 addressing is being configured?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q50-1-CCNA-2-v7-Modules-7-9-Available-and-Reliable-Net-dbf04b.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA-2-v7-Modules-7-9-Available-and-Reliable-Networks-Exam-Answers-50.png",
+          "alt": "CCNA 2 v7 Modules 7 - 9: Available and Reliable Networks Exam Answers",
+          "caption": "CCNA 2 v7 Modules 7 - 9: Available and Reliable Networks Exam Answers"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "stateless DHCPv6"
+        },
+        {
+          "id": "opt-1",
+          "text": "SLAAC"
+        },
+        {
+          "id": "opt-2",
+          "text": "static link-local"
+        },
+        {
+          "id": "opt-3",
+          "text": "stateful DHCPv6"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 8.4.2\n\nStateful DHCPv6 pools are configured with address prefixes for hosts via the address command, whereas stateless DHCPv6 pools typically only contain information such as DNS server addresses and the domain name. RA messages that are sent from routers that are configured as stateful DHCPv6 servers have the M flag set to 1 with the command ipv6 nd managed-config-flag, whereas stateless DHCPv6 servers are indicated by setting the O flag to 1 with the ipv6 nd other-config-flag command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q51",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 51,
+      "sequenceNumber": 51,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which FHRP implementation is a Cisco-proprietary protocol that suppports IPv6 load balancing?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "GLBP"
+        },
+        {
+          "id": "opt-1",
+          "text": "GLBP for IPv6"
+        },
+        {
+          "id": "opt-2",
+          "text": "VRRPv3"
+        },
+        {
+          "id": "opt-3",
+          "text": "VRRPv2"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q52",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 52,
+      "sequenceNumber": 52,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which set of commands will configure a router as a DHCP server that will assign IPv4 addresses to the 192.168.100.0/23 LAN while reserving the first 10 and the last addresses for static assignment?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ip dhcp excluded-address 192.168.100.1 192.168.100.9\n\nip dhcp excluded-address 192.168.101.254\n\nip dhcp pool LAN-POOL-100\n\nip network 192.168.100.0 255.255.254.0\n\nip default-gateway 192.168.100.1"
+        },
+        {
+          "id": "opt-1",
+          "text": "dhcp pool LAN-POOL-100\n\nip dhcp excluded-address 192.168.100.1 192.168.100.9\n\nip dhcp excluded-address 192.168.100.254\n\nnetwork 192.168.100.0 255.255.254.0\n\ndefault-router 192.168.101.1"
+        },
+        {
+          "id": "opt-2",
+          "text": "ip dhcp excluded-address 192.168.100.1 192.168.100.10\n\nip dhcp excluded-address 192.168.100.254\n\nip dhcp pool LAN-POOL-100\n\nnetwork 192.168.100.0 255.255.255.0\n\nip default-gateway 192.168.100.1"
+        },
+        {
+          "id": "opt-3",
+          "text": "ip dhcp excluded-address 192.168.100.1 192.168.100.10\n\nip dhcp excluded-address 192.168.101.254\n\nip dhcp pool LAN-POOL-100\n\nnetwork 192.168.100.0 255.255.254.0\n\ndefault-router 192.168.100.1"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2\n\nThe /23 prefix is equivalent to a network mask of 255.255.254.0. The network usable IPv4 address range is 192.168.100.1 to 192.168.101.254 inclusive. The commands dhcp pool, ip default-gateway, and ip network are not valid DHCP configuration commands.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q53",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 53,
+      "sequenceNumber": 53,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a result when the DHCP servers are not operational in a network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Workstations are assigned with the IP address 127.0.0.1."
+        },
+        {
+          "id": "opt-1",
+          "text": "Workstations are assigned with IP addresses in the 10.0.0.0/8 network."
+        },
+        {
+          "id": "opt-2",
+          "text": "Workstations are assigned with IP addresses in the 169.254.0.0/16 network."
+        },
+        {
+          "id": "opt-3",
+          "text": "Workstations are assigned with the IP address 0.0.0.0."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 8.1.2\n\nWhen workstations are configured with obtaining IP address automatically but DHCP servers are not available to respond to the requests, a workstation can assign itself an IP addresses from the 169.254.0.0/16 network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q54",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 54,
+      "sequenceNumber": 54,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A company uses the method SLAAC to configure IPv6 addresses for the workstations of the employees. A network administrator configured the IPv6 address on the LAN interface of the router. The interface status is UP. However, the workstations on the LAN segment did not obtain the correct prefix and prefix length. What else should be configured on the router that is attached to the LAN segment for the workstations to obtain the information?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "R1(config)# ipv6 dhcp pool"
+        },
+        {
+          "id": "opt-1",
+          "text": "R1(config-if)# ipv6 enable"
+        },
+        {
+          "id": "opt-2",
+          "text": "R1(config)# ipv6 unicast-routing"
+        },
+        {
+          "id": "opt-3",
+          "text": "R1(config-if)# ipv6 nd other-config-flag"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 8.2.3\n\nA PC that is configured to use the SLAAC method obtains the IPv6 prefix and prefix length from a router. When the PC boots, it sends an RS message to inform the routers that it needs the information. A router sends an RA message that includes the required information. For a router to be able to send RA messages, it must be enabled as an IPv6 router by the unicast ipv6-routing command in global configuration mode. The other options are not used to enable IPv6 routing on a router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q55",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 55,
+      "sequenceNumber": 55,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which FHRP implementation is a nonproprietary protocol which relies on ICMP to provide IPv4 redundancy?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "VRRPv3"
+        },
+        {
+          "id": "opt-1",
+          "text": "GLBP for IPv6"
+        },
+        {
+          "id": "opt-2",
+          "text": "IRDP"
+        },
+        {
+          "id": "opt-3",
+          "text": "GLBP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q56",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 56,
+      "sequenceNumber": 56,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. PC-A is unable to receive an IPv6 address from the stateful DHCPv6 server. What is the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q56-1-download-1fa3ec.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/download.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The ipv6 dhcp relay command should be applied to interface Gig0/0."
+        },
+        {
+          "id": "opt-1",
+          "text": "The ipv6 nd managed-config-flag should be applied to interface Gig0/1."
+        },
+        {
+          "id": "opt-2",
+          "text": "The ipv6 dhcp relay command should use the link-local address of the DHCP server."
+        },
+        {
+          "id": "opt-3",
+          "text": "The ipv6 nd managed-config-flag command should be ipv6 nd other-config-flag ."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 8.4.7\n\nThe ipv6 dhcp relay command must be applied to the interface where the clients are located. The ipv6 dhcp relay command can use either the link-local or global unicast address of the DHCPv6 server, or even a multicast address. The ipv6 nd managed-config-flag indicates to the clients that they should use stateful DHCPv6 and is also applied to the interface where the clients are located.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q57",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 57,
+      "sequenceNumber": 57,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator is configuring a router as a DHCPv6 server. The administrator issues a show ipv6 dhcp pool command to verify the configuration. Which statement explains the reason that the number of active clients is 0?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp3/q57-1-i210895v1n1_210895-f9c94c.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2016/02/i210895v1n1_210895.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The default gateway address is not provided in the pool."
+        },
+        {
+          "id": "opt-1",
+          "text": "No clients have communicated with the DHCPv6 server yet."
+        },
+        {
+          "id": "opt-2",
+          "text": "The IPv6 DHCP pool configuration has no IPv6 address range specified."
+        },
+        {
+          "id": "opt-3",
+          "text": "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 8.3.2\n\nUnder the stateless DHCPv6 configuration, indicated by the command ipv6 nd other-config-flag, the DHCPv6 server does not maintain the state information, because client IPv6 addresses are not managed by the DHCP server. Because the clients will configure their IPv6 addresses by combining the prefix/prefix-length and a self-generated interface ID, the ipv6 dhcp pool configuration does not need to specify the valid IPv6 address range. And because clients will use the link-local address of the router interface as the default gateway address, the default gateway address is not necessary.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q58",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 58,
+      "sequenceNumber": 58,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which FHRP implementation is Cisco-proprietary and permits only one router in a group to forward IPv6 packets?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "VRRPv3"
+        },
+        {
+          "id": "opt-1",
+          "text": "HSRP"
+        },
+        {
+          "id": "opt-2",
+          "text": "HSRP for IPv6"
+        },
+        {
+          "id": "opt-3",
+          "text": "VRRPv2"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q59",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 59,
+      "sequenceNumber": 59,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which FHRP implementation is a nonproprietary IPv4-only election protocol which has one master router per group?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "HSRP for IPv6"
+        },
+        {
+          "id": "opt-1",
+          "text": "GLBP"
+        },
+        {
+          "id": "opt-2",
+          "text": "VRRPv2"
+        },
+        {
+          "id": "opt-3",
+          "text": "VRRPv3"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q60",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 60,
+      "sequenceNumber": 60,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The address pool of a DHCP server is configured with 172.18.93.0/25. The network administrator reserves 10 IP addresses for web servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "106"
+        },
+        {
+          "id": "opt-1",
+          "text": "117"
+        },
+        {
+          "id": "opt-2",
+          "text": "114"
+        },
+        {
+          "id": "opt-3",
+          "text": "120"
+        },
+        {
+          "id": "opt-4",
+          "text": "116"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2\n\nCalculate the maximum number of hosts available for the slash value and subtract the required static IP addresses required for the devices.\n\n/24 = 254 hosts\n\n/25 = 126 hosts\n\n/26 = 62 hosts\n\n/27 = 30 hosts\n\n/28 = 14 hosts",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q61",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 61,
+      "sequenceNumber": 61,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The address pool of a DHCP server is configured with 10.3.2.0/24. The network administrator reserves 3 IP addresses for printers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "252"
+        },
+        {
+          "id": "opt-1",
+          "text": "241"
+        },
+        {
+          "id": "opt-2",
+          "text": "255"
+        },
+        {
+          "id": "opt-3",
+          "text": "249"
+        },
+        {
+          "id": "opt-4",
+          "text": "251"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2\n\nCIDR Subnet Calculator Online",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q62",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 62,
+      "sequenceNumber": 62,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The address pool of a DHCP server is configured with 172.23.143.0/26. The network administrator reserves 14 IP addresses for file servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "58"
+        },
+        {
+          "id": "opt-1",
+          "text": "48"
+        },
+        {
+          "id": "opt-2",
+          "text": "50"
+        },
+        {
+          "id": "opt-3",
+          "text": "61"
+        },
+        {
+          "id": "opt-4",
+          "text": "40"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q63",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 63,
+      "sequenceNumber": 63,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The address pool of a DHCP server is configured with 10.7.30.0/24. The network administrator reserves 5 IP addresses for printers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "253"
+        },
+        {
+          "id": "opt-1",
+          "text": "239"
+        },
+        {
+          "id": "opt-2",
+          "text": "249"
+        },
+        {
+          "id": "opt-3",
+          "text": "250"
+        },
+        {
+          "id": "opt-4",
+          "text": "247"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2\n\nCalculate the maximum number of hosts available for the slash value and subtract the required static IP addresses required for the devices.\n\n/24 = 254 hosts\n\n/25 = 126 hosts\n\n/26 = 62 hosts\n\n/27 = 30 hosts\n\n/28 = 14 hosts",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q64",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 64,
+      "sequenceNumber": 64,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which FHRP implementation is a nonproprietary IPv4-only election protocol with limited scalability?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "VRRPv2"
+        },
+        {
+          "id": "opt-1",
+          "text": "GLBP"
+        },
+        {
+          "id": "opt-2",
+          "text": "GLBP for IPv6"
+        },
+        {
+          "id": "opt-3",
+          "text": "IRDP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q65",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 65,
+      "sequenceNumber": 65,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The address pool of a DHCP server is configured with 192.168.184.0/26. The network administrator reserves 18 IP addresses for access points. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "57"
+        },
+        {
+          "id": "opt-1",
+          "text": "44"
+        },
+        {
+          "id": "opt-2",
+          "text": "54"
+        },
+        {
+          "id": "opt-3",
+          "text": "36"
+        },
+        {
+          "id": "opt-4",
+          "text": "46"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q66",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 66,
+      "sequenceNumber": 66,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The address pool of a DHCP server is configured with 10.19.44.0/24. The network administrator reserves 3 IP addresses for servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "255"
+        },
+        {
+          "id": "opt-1",
+          "text": "252"
+        },
+        {
+          "id": "opt-2",
+          "text": "241"
+        },
+        {
+          "id": "opt-3",
+          "text": "251"
+        },
+        {
+          "id": "opt-4",
+          "text": "249"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q67",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 67,
+      "sequenceNumber": 67,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The address pool of a DHCP server is configured with 10.19.44.0/24. The network administrator reserves 6 IP addresses for servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "246"
+        },
+        {
+          "id": "opt-1",
+          "text": "252"
+        },
+        {
+          "id": "opt-2",
+          "text": "249"
+        },
+        {
+          "id": "opt-3",
+          "text": "248"
+        },
+        {
+          "id": "opt-4",
+          "text": "238"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q68",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 68,
+      "sequenceNumber": 68,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The address pool of a DHCP server is configured with 172.21.121.0/25. The network administrator reserves 12 IP addresses for web servers. How many IP addresses are left in the pool to be assigned to other hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "115"
+        },
+        {
+          "id": "opt-1",
+          "text": "114"
+        },
+        {
+          "id": "opt-2",
+          "text": "118"
+        },
+        {
+          "id": "opt-3",
+          "text": "104"
+        },
+        {
+          "id": "opt-4",
+          "text": "112"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2\n\nCalculate the maximum number of hosts available for the slash value and subtract the required static IP addresses required for the devices.\n\n/24 = 254 hosts\n\n/25 = 126 hosts\n\n/26 = 62 hosts\n\n/27 = 30 hosts\n\n/28 = 14 hosts",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp3-q69",
+      "checkpointId": "cp3-modules-7-9",
+      "originalNumber": 69,
+      "sequenceNumber": 69,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which kind of message is sent by a DHCP client when its IP address lease is about to expire?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a DHCPREQUEST broadcast message​"
+        },
+        {
+          "id": "opt-1",
+          "text": "a DHCPDISCOVER unicast message​"
+        },
+        {
+          "id": "opt-2",
+          "text": "a DHCPDISCOVER broadcast message"
+        },
+        {
+          "id": "opt-3",
+          "text": "a DHCPREQUEST unicast message​"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

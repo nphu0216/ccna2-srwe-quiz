@@ -1,0 +1,2776 @@
+{
+  "id": "cp5-modules-14-16",
+  "slug": "cp5",
+  "category": "checkpoint",
+  "order": 5,
+  "moduleRange": "Modules 14 – 16",
+  "title": "Routing Concepts and Configuration",
+  "sourceUrl": "https://itexamanswers.net/ccna-2-v7-modules-14-16-routing-concepts-and-configuration-exam-answers.html",
+  "questionCount": 63,
+  "questions": [
+    {
+      "id": "cp5-q1",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which feature on a Cisco router permits the forwarding of traffic for which there is no specific route?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "next-hop"
+        },
+        {
+          "id": "opt-1",
+          "text": "gateway of last resort"
+        },
+        {
+          "id": "opt-2",
+          "text": "route source"
+        },
+        {
+          "id": "opt-3",
+          "text": "outgoing interface"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.9\n\nA default static route is used as a gateway of last resort to forward unknown destination traffic to a next hop/exit interface. The next-hop or exit interface is the destination to send traffic to on a network after the traffic is matched in a router. The route source is the location a route was learned from.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q2",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three advantages are provided by static routing? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Static routing does not advertise over the network, thus providing better security."
+        },
+        {
+          "id": "opt-1",
+          "text": "Configuration of static routes is error-free."
+        },
+        {
+          "id": "opt-2",
+          "text": "Static routes scale well as the network grows."
+        },
+        {
+          "id": "opt-3",
+          "text": "Static routing typically uses less network bandwidth and fewer CPU operations than dynamic routing does."
+        },
+        {
+          "id": "opt-4",
+          "text": "The path a static route uses to send data is known."
+        },
+        {
+          "id": "opt-5",
+          "text": "No intervention is required to maintain changing route information."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.1\n\nStatic routes are prone to errors from incorrect configuration by the administrator. They do not scale well, because the routes must be manually reconfigured to accommodate a growing network. Intervention is required each time a route change is necessary. They do provide better security, use less bandwidth, and provide a known path to the destination.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q3",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two functions of dynamic routing protocols? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "to maintain routing tables"
+        },
+        {
+          "id": "opt-1",
+          "text": "to assure low router overhead"
+        },
+        {
+          "id": "opt-2",
+          "text": "to avoid exposing network information"
+        },
+        {
+          "id": "opt-3",
+          "text": "to discover the network"
+        },
+        {
+          "id": "opt-4",
+          "text": "to choose the path that is specified by the administrator"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.3\n\nDynamic routing protocols exist to discover the network, maintain routing tables, and calculate the best path. Having low levels of routing overhead, using the path specified by the administrator, and avoiding the exposure of network information are functions of static routing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q4",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is an advantage of using dynamic routing protocols instead of static routing?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "easier to implement"
+        },
+        {
+          "id": "opt-1",
+          "text": "more secure in controlling routing updates"
+        },
+        {
+          "id": "opt-2",
+          "text": "fewer router resource overhead requirements"
+        },
+        {
+          "id": "opt-3",
+          "text": "ability to actively search for new routes if the current path becomes unavailable​"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.3\n\nDynamic routing has the ability to search and find a new best path if the current path is no longer available. The other options are actually the advantages of static routing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q5",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What happens to a static route entry in a routing table when the outgoing interface associated with that route goes into the down state?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The static route is removed from the routing table."
+        },
+        {
+          "id": "opt-1",
+          "text": "The router polls neighbors for a replacement route."
+        },
+        {
+          "id": "opt-2",
+          "text": "The router automatically redirects the static route to use another interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "The static route remains in the table because it was defined as static."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.6\n\nWhen the interface associated with a static route goes down, the router will remove the route because it is no longer valid.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q6",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a characteristic of a static route that matches all packets?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It uses a single network address to send multiple static routes to one destination address."
+        },
+        {
+          "id": "opt-1",
+          "text": "It identifies the gateway IP address to which the router sends all IP packets for which it does not have a learned or static route."
+        },
+        {
+          "id": "opt-2",
+          "text": "It backs up a route already discovered by a dynamic routing protocol."
+        },
+        {
+          "id": "opt-3",
+          "text": "It is configured with a higher administrative distance than the original dynamic routing protocol has."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.3.1\n\nA default static route is a route that matches all packets. It identifies the gateway IP address to which the router sends all IP packets for which it does not have a learned or static route. A default static route is simply a static route with 0.0.0.0/0 as the destination IPv4 address. Configuring a default static route creates a gateway of last resort.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q7",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When would it be more beneficial to use a dynamic routing protocol instead of static routing?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "in an organization where routers suffer from performance issues"
+        },
+        {
+          "id": "opt-1",
+          "text": "on a stub network that has a single exit point"
+        },
+        {
+          "id": "opt-2",
+          "text": "in an organization with a smaller network that is not expected to grow in size"
+        },
+        {
+          "id": "opt-3",
+          "text": "on a network where there is a lot of topology changes"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.1\n\nDynamic routing protocols consume more router resources, are suitable for larger networks, and are more useful on networks that are growing and changing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q8",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which route would be used to forward a packet with a source IP address of 192.168.10.1 and a destination IP address of 10.1.1.1?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "C 192.168.10.0/30 is directly connected, GigabitEthernet0/1"
+        },
+        {
+          "id": "opt-1",
+          "text": "O 10.1.1.0/24 [110/65] via 192.168.200.2, 00:01:20, Serial0/1/0"
+        },
+        {
+          "id": "opt-2",
+          "text": "S* 0.0.0.0/0 [1/0] via 172.16.1.1"
+        },
+        {
+          "id": "opt-3",
+          "text": "S 10.1.0.0/16 is directly connected, GigabitEthernet0/0"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.3\n\nEven though OSPF has a higher administrative distance value (less trustworthy), the best match is the route in the routing table that has the most number of far left matching bits.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q9",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. What is the administrative distance value of the route for router R1 to reach the destination IPv6 address of 2001:DB8:CAFE:4::A?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q9-1-i281319v1n3_281319-c6dbaa.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i281319v1n3_281319.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "120"
+        },
+        {
+          "id": "opt-1",
+          "text": "110"
+        },
+        {
+          "id": "opt-2",
+          "text": "1"
+        },
+        {
+          "id": "opt-3",
+          "text": "4"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.3\n\nThe RIP route with the source code R is used to forward data to the destination IPv6 address of 2001:DB8:CAFE:4::A. This route has an AD value of 120.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q10",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which value in a routing table represents trustworthiness and is used by the router to determine which route to install into the routing table when there are multiple routes toward the same destination?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "administrative distance"
+        },
+        {
+          "id": "opt-1",
+          "text": "metric"
+        },
+        {
+          "id": "opt-2",
+          "text": "outgoing interface"
+        },
+        {
+          "id": "opt-3",
+          "text": "routing protocol"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.12\n\nThe administrative distance represents the trustworthiness of a particular route. The lower an administrative distance, the more trustworthy the learned route is. When a router learns multiple routes toward the same destination, the router uses the administrative distance value to determine which route to place into the routing table. A metric is used by a routing protocol to compare routes received from the routing protocol. An exit interface is the interface used to send a packet in the direction of the destination network. A routing protocol is used to exchange routing updates between two or more adjacent routers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q11",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 12,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the graphic. Which command would be used on router A to configure a static route to direct traffic from LAN A that is destined for LAN C?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q11-1-i215013v1n1_215013-2e8b17.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i215013v1n1_215013.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A(config)# ip route 192.168.3.0 255.255.255.0 192.168.3.1"
+        },
+        {
+          "id": "opt-1",
+          "text": "A(config)# ip route 192.168.3.2 255.255.255.0 192.168.4.0"
+        },
+        {
+          "id": "opt-2",
+          "text": "A(config)# ip route 192.168.4.0 255.255.255.0 192.168.5.2"
+        },
+        {
+          "id": "opt-3",
+          "text": "A(config)# ip route 192.168.5.0 255.255.255.0 192.168.3.2"
+        },
+        {
+          "id": "opt-4",
+          "text": "A(config)# ip route 192.168.4.0 255.255.255.0 192.168.3.2"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.1\n\nThe destination network on LAN C is 192.168.4.0 and the next-hop address from the perspective of router A is 192.168.3.2.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q12",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 13,
+      "sequenceNumber": 12,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "On which two routers would a default static route be configured? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "any router where a backup route to dynamic routing is needed for reliability"
+        },
+        {
+          "id": "opt-1",
+          "text": "the router that serves as the gateway of last resort"
+        },
+        {
+          "id": "opt-2",
+          "text": "any router running an IOS prior to 12.0"
+        },
+        {
+          "id": "opt-3",
+          "text": "stub router connection to the rest of the corporate or campus network"
+        },
+        {
+          "id": "opt-4",
+          "text": "edge router connection to the ISP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 15.3.1\n\nA stub router or an edge router connected to an ISP has only one other router as a connection. A default static route works in those situations because all traffic will be sent to one destination. The destination router is the gateway of last resort. The default route is not configured on the gateway, but on the router sending traffic to the gateway. The router IOS does not matter.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q13",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 14,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. This network has two connections to the ISP, one via router C and one via router B. The serial link between router A and router C supports EIGRP and is the primary link to the Internet. If the primary link fails, the administrator needs a floating static route that avoids recursive route lookups and any potential next-hop issues caused by the multiaccess nature of the Ethernet segment with router B. What should the administrator configure?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q13-1-i223702v1n1_Exhibit1-d41441.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i223702v1n1_Exhibit1.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Create a static route pointing to 10.1.1.1 with an AD of 95."
+        },
+        {
+          "id": "opt-1",
+          "text": "Create a fully specified static route pointing to Fa0/0 with an AD of 1."
+        },
+        {
+          "id": "opt-2",
+          "text": "Create a fully specified static route pointing to Fa0/0 with an AD of 95."
+        },
+        {
+          "id": "opt-3",
+          "text": "Create a static route pointing to 10.1.1.1 with an AD of 1."
+        },
+        {
+          "id": "opt-4",
+          "text": "Create a static route pointing to Fa0/0 with an AD of 1."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.5\n\nA floating static route is a static route with an administrative distance higher than that of another route already in the routing table. If the route in the table disappears, the floating static route will be put into the routing table in its place. Internal EIGRP has an AD of 90, so a floating static route in this scenario would need to have an AD higher than 90. Also, when creating a static route to a multiaccess interface like a FastEthernet segment a fully specified route should be used, with both a next-hop IP address and an exit interface. This prevents the router from doing a recursive lookup, but still ensures the correct next-hop device on the multiaccess segment forwards the packet.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q14",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 15,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a characteristic of a floating static route?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "When it is configured, it creates a gateway of last resort.​"
+        },
+        {
+          "id": "opt-1",
+          "text": "It is used to provide load balancing between static routes."
+        },
+        {
+          "id": "opt-2",
+          "text": "It is simply a static route with 0.0.0.0/0 as the destination IPv4 address."
+        },
+        {
+          "id": "opt-3",
+          "text": "It is configured with a higher administrative distance than the original dynamic routing protocol has."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.4.1\n\nFloating static routes are static routes used to provide a backup path to a primary static or dynamic route, in the event of a link failure. They must be configured with a higher administrative distance than the original dynamic routing protocol has. A default static route is simply a static route with 0.0.0.0/0 as the destination IPv4 address. Configuring a default static route creates a gateway of last resort.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q15",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 16,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What network prefix and prefix-length combination is used to create a default static route that will match any IPv6 destination?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "FFFF::/128"
+        },
+        {
+          "id": "opt-1",
+          "text": "::1/64"
+        },
+        {
+          "id": "opt-2",
+          "text": "::/128"
+        },
+        {
+          "id": "opt-3",
+          "text": "::/0"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.3.1\n\nA default static route configured for IPv6, is a network prefix of all zeros and a prefix mask of 0 which is expressed as ::/0.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q16",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 17,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Consider the following command:\n\nip route 192.168.10.0 255.255.255.0 10.10.10.2 5\n\nWhat does the 5 at the end of the command signify?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "exit interface"
+        },
+        {
+          "id": "opt-1",
+          "text": "maximum number of hops to the 192.168.10.0/24 network"
+        },
+        {
+          "id": "opt-2",
+          "text": "metric"
+        },
+        {
+          "id": "opt-3",
+          "text": "administrative distance"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.1.3\n\nThe 5 at the end of the command signifies administrative distance. This value is added to floating static routes or routes that only appear in the routing table when the preferred route has gone down. The 5 at the end of the command signifies administrative distance configured for the static route. This value indicates that the floating static route will appear in the routing table when the preferred route (with an administrative distance less than 5) is down.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q17",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 18,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. The routing table for R2 is as follows:\n\nGateway of last resort is not set\n\n10.0.0.0/30 is subnetted, 2 subnets\n\nC 10.0.0.0 is directly connected, Serial0/0/0\n\nC 10.0.0.4 is directly connected, Serial0/0/1\n\n192.168.10.0/26 is subnetted, 3 subnets\n\nS 192.168.10.0 is directly connected, Serial0/0/0\n\nC 192.168.10.64 is directly connected, FastEthernet0/0\n\nS 192.168.10.128 [1/0] via 10.0.0.6\n\nWhat will router R2 do with a packet destined for 192.168.10.129?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q17-1-i282908v1n1_282908-370e2b.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i282908v1n1_282908.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "send the packet out interface FastEthernet0/0"
+        },
+        {
+          "id": "opt-1",
+          "text": "send the packet out interface Serial0/0/1"
+        },
+        {
+          "id": "opt-2",
+          "text": "drop the packet"
+        },
+        {
+          "id": "opt-3",
+          "text": "send the packet out interface Serial0/0/0"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.1\n\nWhen a static route is configured with the next hop address (as in the case of the 192.168.10.128 network), the output of the show ip route command lists the route as \"via\" a particular IP address. The router has to look up that IP address to determine which interface to send the packet out. Because the IP address of 10.0.0.6 is part of network 10.0.0.4, the router sends the packet out interface Serial0/0/1.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q18",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 19,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An administrator issues the ipv6 route 2001:db8:acad:1::/32 gigabitethernet0/0 2001:db8:acad:6::1 100 command on a router. What administrative distance is assigned to this route?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "0"
+        },
+        {
+          "id": "opt-1",
+          "text": "1"
+        },
+        {
+          "id": "opt-2",
+          "text": "32"
+        },
+        {
+          "id": "opt-3",
+          "text": "100"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.1.4\n\nThe command ipv6 route 2001:db8:acad:1::/32 gigabitethernet0/0 2001:db8:acad:6::1 100 will configure a floating static route on a router. The 100 at the end of the command specifies the administrative distance of 100 to be applied to the route.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q19",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 20,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which default static route command would allow R1 to potentially reach all unknown networks on the Internet?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q19-1-2020-01-17_095442-d2b7f7.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-17_095442.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "R1(config)# ipv6 route 2001:db8:32::/64 G0/0"
+        },
+        {
+          "id": "opt-1",
+          "text": "R1(config)# ipv6 route ::/0 G0/0 fe80::2"
+        },
+        {
+          "id": "opt-2",
+          "text": "R1(config)# ipv6 route 2001:db8:32::/64 G0/1 fe80::2"
+        },
+        {
+          "id": "opt-3",
+          "text": "R1(config)# ipv6 route ::/0 G0/1 fe80::2"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.6\n\nTo route packets to unknown IPv6 networks a router will need an IPv6 default route. The static route ipv6 route ::/0 G0/1 fe80::2 will match all networks and send packets out the specified exit interface G0/1 toward R2.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q20",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 21,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. The network engineer for the company that is shown wants to use the primary ISP connection for all external connectivity. The backup ISP connection is used only if the primary ISP connection fails. Which set of commands would accomplish this goal?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q20-1-i210877v1n1_210877-4de002.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i210877v1n1_210877.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ip route 0.0.0.0 0.0.0.0 s0/0/0\n\nip route 0.0.0.0 0.0.0.0 s0/1/0"
+        },
+        {
+          "id": "opt-1",
+          "text": "ip route 0.0.0.0 0.0.0.0 s0/0/0\n\nip route 0.0.0.0 0.0.0.0 s0/1/0 10"
+        },
+        {
+          "id": "opt-2",
+          "text": "ip route 198.133.219.24 255.255.255.252\n\nip route 64.100.210.80 255.255.255.252 10"
+        },
+        {
+          "id": "opt-3",
+          "text": "ip route 198.133.219.24 255.255.255.252\n\nip route 64.100.210.80 255.255.255.252"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.4.1\n\nA static route that has no administrative distance added as part of the command has a default administrative distance of 1. The backup link should have a number higher than 1. The correct answer has an administrative distance of 10. The other quad zero route would load balance packets across both links and both links would appear in the routing table. The remaining answers are simply static routes (either a default route or a floating static default route).",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q21",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 22,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which set of commands will configure static routes that will allow the Park and the Alta routers to a) forward packets to each LAN and b) direct all other traffic to the Internet?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q21-1-i350307v1n2_214999-d8dd00.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i350307v1n2_214999.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Park(config)# ip route 0.0.0.0 0.0.0.0 192.168.14.1\n\nAlta(config)# ip route 10.0.234.0 255.255.255.0 192.168.14.2\n\nAlta(config)# ip route 0.0.0.0 0.0.0.0 s0/0/0"
+        },
+        {
+          "id": "opt-1",
+          "text": "Park(config)# ip route 0.0.0.0 0.0.0.0 192.168.14.1\n\nAlta(config)# ip route 10.0.234.0 255.255.255.0 192.168.14.2\n\nAlta(config)# ip route 198.18.222.0 255.255.255.255 s0/0/0"
+        },
+        {
+          "id": "opt-2",
+          "text": "Park(config)# ip route 172.16.67.0 255.255.255.0 192.168.14.1\n\nPark(config)# ip route 0.0.0.0 0.0.0.0 192.168.14.1\n\nAlta(config)# ip route 10.0.234.0 255.255.255.0 192.168.14.2"
+        },
+        {
+          "id": "opt-3",
+          "text": "Park(config)# ip route 172.16.67.0 255.255.255.0 192.168.14.1\n\nAlta(config)# ip route 10.0.234.0 255.255.255.0 192.168.14.2\n\nAlta(config)# ip route 0.0.0.0 0.0.0.0 s0/0/1"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 15.3.1\n\nThe LAN connected to the router Park is a stud network, therefore, a default route should be used to forward network traffic destined to non-local networks. The router Alta connects to both the internet and the Park router, it would require two static routes configured, one toward the internet and the other toward the LAN connected to the router Park.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q22",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 23,
+      "sequenceNumber": 22,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. The small company shown uses static routing. Users on the R2 LAN have reported a problem with connectivity. What is the issue?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q22-1-i210869v1n2_210869-b24def.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i210869v1n2_210869.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "R1 needs a static route to the R2 LAN."
+        },
+        {
+          "id": "opt-1",
+          "text": "R2 needs a static route to the R1 LANs."
+        },
+        {
+          "id": "opt-2",
+          "text": "R1 needs a default route to R2."
+        },
+        {
+          "id": "opt-3",
+          "text": "R2 needs a static route to the Internet."
+        },
+        {
+          "id": "opt-4",
+          "text": "R1 and R2 must use a dynamic routing protocol."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.2\n\nR1 has a default route to the Internet. R2 has a default route to R1. R1 is missing a static route for the 10.0.60.0 network. Any traffic that reached R1 and is destined for 10.0.60.0/24 will be routed to the ISP.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q23",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 24,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. An administrator is attempting to install an IPv6 static route on router R1 to reach the network attached to router R2. After the static route command is entered, connectivity to the network is still failing. What error has been made in the static route configuration?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q23-1-2020-01-17_100010-f90a8d.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-17_100010.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The next hop address is incorrect."
+        },
+        {
+          "id": "opt-1",
+          "text": "The interface is incorrect."
+        },
+        {
+          "id": "opt-2",
+          "text": "The destination network is incorrect."
+        },
+        {
+          "id": "opt-3",
+          "text": "The network prefix is incorrect."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.1.4\n\nIn this example the interface in the static route is incorrect. The interface should be the exit interface on R1, which is s0/0/0.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q24",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 25,
+      "sequenceNumber": 24,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. How was the host route 2001:DB8:CAFE:4::1/128 installed in the routing table?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q24-1-i282903v1n1_Routing5-0b9c9b.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i282903v1n1_Routing5.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The route was dynamically created by router R1."
+        },
+        {
+          "id": "opt-1",
+          "text": "The route was dynamically learned from another router."
+        },
+        {
+          "id": "opt-2",
+          "text": "The route was manually entered by an administrator."
+        },
+        {
+          "id": "opt-3",
+          "text": "The route was automatically installed when an IP address was configured on an active interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 15.5.3\n\nA host route is an IPv6 route with a 128-bit mask. A host route can be installed in a routing table automatically when an IP address is configured on a router interface or manually if a static route is created.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q25",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 26,
+      "sequenceNumber": 25,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Refer to the exhibit. HostA is attempting to contact ServerB. Which two statements correctly describe the addressing that HostA will generate in the process? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q25-1-i214638v1n1_214638-971f34.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i214638v1n1_214638.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A packet with the destination IP address of RouterA."
+        },
+        {
+          "id": "opt-1",
+          "text": "A frame with the destination MAC address of SwitchA."
+        },
+        {
+          "id": "opt-2",
+          "text": "A packet with the destination IP address of ServerB."
+        },
+        {
+          "id": "opt-3",
+          "text": "A frame with the destination MAC address of RouterA."
+        },
+        {
+          "id": "opt-4",
+          "text": "A frame with the destination MAC address of ServerB."
+        },
+        {
+          "id": "opt-5",
+          "text": "A packet with the destination IP address of RouterB."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.2.2\n\nIn order to send data to ServerB, HostA will generate a packet that contains the IP address of the destination device on the remote network and a frame that contains the MAC address of the default gateway device on the local network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q26",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 27,
+      "sequenceNumber": 26,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A ping from R1 to 10.1.1.2 is successful, but a ping from R1 to any address in the 192.168.2.0 network fails. What is the cause of this problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q26-1-i222884v1n1_222884-f68ffc.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i222884v1n1_222884.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "There is no gateway of last resort at R1."
+        },
+        {
+          "id": "opt-1",
+          "text": "The static route for 192.168.2.0 is incorrectly configured."
+        },
+        {
+          "id": "opt-2",
+          "text": "A default route is not configured on R1."
+        },
+        {
+          "id": "opt-3",
+          "text": "The serial interface between the two routers is down."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.1",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q27",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 28,
+      "sequenceNumber": 27,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. An administrator is attempting to install a default static route on router R1 to reach the Site B network on router R2. After entering the static route command, the route is still not showing up in the routing table of router R1. What is preventing the route from installing in the routing table?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q27-1-2020-01-17_100314-cca3c1.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-17_100314.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The netmask is incorrect."
+        },
+        {
+          "id": "opt-1",
+          "text": "The exit interface is missing."
+        },
+        {
+          "id": "opt-2",
+          "text": "The next hop address is incorrect."
+        },
+        {
+          "id": "opt-3",
+          "text": "The destination network is incorrect."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.1\n\nThe next hop address is incorrect. From R1 the next hop address should be that of the serial interface of R2, 209.165.202.130.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q28",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 29,
+      "sequenceNumber": 28,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. The Branch Router has an OSPF neighbor relationship with the HQ router over the 198.51.0.4/30 network. The 198.51.0.8/30 network link should serve as a backup when the OSPF link goes down. The floating static route command ip route 0.0.0.0 0.0.0.0 S0/1/1 100 was issued on Branch and now traffic is using the backup link even when the OSPF link is up and functioning. Which change should be made to the static route command so that traffic will only use the OSPF link when it is up?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q28-1-i260064v1n1_210868-ISO1-260064-f215ca.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i260064v1n1_210868-ISO1-260064.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Add the next hop neighbor address of 198.51.0.8."
+        },
+        {
+          "id": "opt-1",
+          "text": "Change the administrative distance to 1."
+        },
+        {
+          "id": "opt-2",
+          "text": "Change the destination network to 198.51.0.5."
+        },
+        {
+          "id": "opt-3",
+          "text": "Change the administrative distance to 120."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.4.1\n\nThe problem with the current floating static route is that the administrative distance is set too low. The administrative distance will need to be higher than that of OSPF, which is 110, so that the router will only use the OSPF link when it is up.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q29",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 30,
+      "sequenceNumber": 29,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What characteristic completes the following statement?\n\nWhen an IPv6 static route is configured, the next-hop address can be ......",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a destination host route with a /128 prefix."
+        },
+        {
+          "id": "opt-1",
+          "text": "the \"show ipv6 route static\" command."
+        },
+        {
+          "id": "opt-2",
+          "text": "an IPv6 link-local address on the adjacent router."
+        },
+        {
+          "id": "opt-3",
+          "text": "the interface type and interface number."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 15.5.6",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q30",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 31,
+      "sequenceNumber": 30,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Gateway of last resort is not set.\n\n172.19.115.0/26 is variously subnetted, 7 subnets, 3 masks\n\nO 172.19.115.0/26 [110/10] via 172.19.39.1, 00:00:24, Serial0/0/0\n\nO 172.19.115.64/26 [110/20] via 172.19.39.6, 00:00:56, Serial 0/0/1\n\nO 172.19.115.128/26 [110/10] via 172.19.39.1, 00:00:24, Serial 0/0/0\n\nC 172.19.115.192/27 is directly connected, GigabitEthernet0/0\n\nL 172.19.115.193/27 is directly connected, GigabitEthernet0/0\n\nC 172.19.115.224/27 is directly connected, GigabitEthernet0/1\n\nL 172.19.115.225/27 is directly connected, GigabitEthernet0/1\n\n172.19.39.0/24 is variably subnetted, 4 subnets, 2 masks\n\nC 172.19.39.0/30 is directly connected, Serial0/0/0\n\nL 172.19.39.2/32 is directly connected, Serial0/0/0\n\nC 172.19.39.4/30 is directly connected, Serial0/0/1\n\nL 172.19.39.5/32 is directly connected, Serial0/0/1\n\nS 172.19.40.0/26 [1/0] via 172.19.39.1, 00:00:24, Serial0/0/0\n\nR1#\n\nRefer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 172.19.115.206?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "GigabitEthernet0/1"
+        },
+        {
+          "id": "opt-1",
+          "text": "None, the packet will be dropped."
+        },
+        {
+          "id": "opt-2",
+          "text": "GigabitEthernet0/0"
+        },
+        {
+          "id": "opt-3",
+          "text": "Serial0/0/1"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q31",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 32,
+      "sequenceNumber": 31,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. What routing solution will allow both PC A and PC B to access the Internet with the minimum amount of router CPU and network bandwidth utilization?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q31-1-i246266v1n3_246266-a069f3.gif",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i246266v1n3_246266.gif",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Configure a dynamic routing protocol between R1 and Edge and advertise all routes."
+        },
+        {
+          "id": "opt-1",
+          "text": "Configure a static route from R1 to Edge and a dynamic route from Edge to R1."
+        },
+        {
+          "id": "opt-2",
+          "text": "Configure a static default route from R1 to Edge, a default route from Edge to the Internet, and a static route from Edge to R1."
+        },
+        {
+          "id": "opt-3",
+          "text": "Configure a dynamic route from R1 to Edge and a static route from Edge to R1."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.5\n\nTwo routes have to be created: a default route in R1 to reach Edge and a static route in Edge to reach R1 for the return traffic. This is a best solution once PC A and PC B belong to stub networks. Moreover, static routing consumes less bandwidth than dynamic routing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q32",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 33,
+      "sequenceNumber": 32,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. What would happen after the IT administrator enters the new static route?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q32-1-i282901v1n1_Routing2-2e524e.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i282901v1n1_Routing2.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The 172.16.1.0 static route would be entered into the running-config but not shown in the routing table."
+        },
+        {
+          "id": "opt-1",
+          "text": "The 172.16.1.0 route learned from RIP would be replaced with the 172.16.1.0 static route."
+        },
+        {
+          "id": "opt-2",
+          "text": "The 0.0.0.0 default route would be replaced with the 172.16.1.0 static route."
+        },
+        {
+          "id": "opt-3",
+          "text": "The 172.16.1.0 static route is added to the existing routes in the routing table."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.12\n\nA route will be installed in a routing table if there is not another routing source with a lower administrative distance. If a route with a lower administrative distance to the same destination network as a current route is entered, the route with the lower administrative distance will replace the route with a higher administrative distance.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q33",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 34,
+      "sequenceNumber": 33,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What two pieces of information are needed in a fully specified static route to eliminate recursive lookups? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "the interface ID of the next-hop neighbor"
+        },
+        {
+          "id": "opt-1",
+          "text": "the interface ID exit interface"
+        },
+        {
+          "id": "opt-2",
+          "text": "the IP address of the exit interface"
+        },
+        {
+          "id": "opt-3",
+          "text": "the IP address of the next-hop neighbor"
+        },
+        {
+          "id": "opt-4",
+          "text": "the administrative distance for the destination network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.1.2\n\nA fully specified static route can be used to avoid recursive routing table lookups by the router. A fully specified static route contains both the IP address of the next-hop router and the ID of the exit interface.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q34",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 35,
+      "sequenceNumber": 34,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which command will properly configure an IPv6 static route on R2 that will allow traffic from PC2 to reach PC1 without any recursive lookups by router R2?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q34-1-i210866v1n3_210866-66dde6.gif",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i210866v1n3_210866.gif",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "R2(config)# ipv6 route ::/0 2001:db8:32::1"
+        },
+        {
+          "id": "opt-1",
+          "text": "R2(config)# ipv6 route 2001:db8:10:12::/64 S0/0/0"
+        },
+        {
+          "id": "opt-2",
+          "text": "R2(config)# ipv6 route 2001:db8:10:12::/64 2001:db8:32::1"
+        },
+        {
+          "id": "opt-3",
+          "text": "R2(config)# ipv6 route 2001:db8:10:12::/64 S0/0/1"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.4\n\nA nonrecursive route must have an exit interface specified from which the destination network can be reached. In this example 2001:db8:10:12::/64 is the destination network and R2 will use exit interface S0/0/0 to reach that network. Therefore, the static route would be ipv6 route 2001:db8:10:12::/64 S0/0/0.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q35",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 36,
+      "sequenceNumber": 35,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which static route would an IT technician enter to create a backup route to the 172.16.1.0 network that is only used if the primary RIP learned route fails?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q35-1-i282902v1n1_Routing3-ffdce5.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i282902v1n1_Routing3.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ip route 172.16.1.0 255.255.255.0 s0/0/0"
+        },
+        {
+          "id": "opt-1",
+          "text": "ip route 172.16.1.0 255.255.255.0 s0/0/0 121"
+        },
+        {
+          "id": "opt-2",
+          "text": "ip route 172.16.1.0 255.255.255.0 s0/0/0 111"
+        },
+        {
+          "id": "opt-3",
+          "text": "ip route 172.16.1.0 255.255.255.0 s0/0/0 91"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.4.1\n\nA backup static route is called a floating static route. A floating static route has an administrative distance greater than the administrative distance of another static route or dynamic route.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q36",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 37,
+      "sequenceNumber": 36,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Open the PT Activity. Perform the tasks in the activity instructions and then answer the question.\n\nA user reports that PC0 cannot visit the web server www.server.com. Troubleshoot the network configuration to identify the problem.\n\nWhat is the cause of the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q36-1-14-16-1-ccb5a7.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/14-16-1.jpg",
+          "alt": "Modules 14 – 16: Routing Concepts and Configuration Exam",
+          "caption": "Modules 14 – 16: Routing Concepts and Configuration Exam"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The clock rate on one of the serial links is configured incorrectly."
+        },
+        {
+          "id": "opt-1",
+          "text": "A serial interface on Branch is configured incorrectly."
+        },
+        {
+          "id": "opt-2",
+          "text": "The DNS server address on PC0 is configured incorrectly."
+        },
+        {
+          "id": "opt-3",
+          "text": "Routing between HQ and Branch is configured incorrectly."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.3\n\nIn order to allow communication to remote networks, proper routing, either static or dynamic, is necessary. Both routers must be configured with a routing method.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q37",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 38,
+      "sequenceNumber": 37,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the routing table entry to the corresponding function. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q37-1-2020-01-22_110729-266c02.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-22_110729.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 14.4.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q38",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 39,
+      "sequenceNumber": 38,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. PC A sends a request to Server B. What IPv4 address is used in the destination field in the packet as the packet leaves PC A?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q38-1-i215037v1n1_215037-f48d39.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i215037v1n1_215037.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "192.168.11.1"
+        },
+        {
+          "id": "opt-1",
+          "text": "192.168.10.1"
+        },
+        {
+          "id": "opt-2",
+          "text": "192.168.12.16"
+        },
+        {
+          "id": "opt-3",
+          "text": "192.168.10.10"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.2.2\n\nThe destination IP address in packets does not change along the path between the source and destination.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q39",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 40,
+      "sequenceNumber": 39,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What does R1 use as the MAC address of the destination when constructing the frame that will go from R1 to Server B?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q39-1-i215038v1n1_215038-6b5ddc.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i215038v1n1_215038.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "If the destination MAC address that corresponds to the IPv4 address is not in the ARP cache, R1 sends an ARP request."
+        },
+        {
+          "id": "opt-1",
+          "text": "R1 uses the destination MAC address of S1."
+        },
+        {
+          "id": "opt-2",
+          "text": "The packet is encapsulated into a PPP frame, and R1 adds the PPP destination address to the frame."
+        },
+        {
+          "id": "opt-3",
+          "text": "R1 leaves the field blank and forwards the data to the PC."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 14.2.1\n\nCommunication inside a local network uses Address Resolution Protocol to obtain a MAC address from a known IPv4 address. A MAC address is needed to construct the frame in which the packet is encapsulated.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q40",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 41,
+      "sequenceNumber": 40,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What route would have the lowest administrative distance?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a route received through the OSPF routing protocol"
+        },
+        {
+          "id": "opt-1",
+          "text": "a directly connected network"
+        },
+        {
+          "id": "opt-2",
+          "text": "a static route"
+        },
+        {
+          "id": "opt-3",
+          "text": "a route received through the EIGRP routing protocol"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.12\n\nThe most believable route or the route with the lowest administrative distance is one that is directly connected to a router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q41",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 42,
+      "sequenceNumber": 41,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What characteristic completes the following statement?\n\nWhen an IPv6 static route is configured, as a backup route to a static route in the routing table, the \"distance\" command is used with ......",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "the \"show ipv6 route static\" command."
+        },
+        {
+          "id": "opt-1",
+          "text": "an administrative distance of 2."
+        },
+        {
+          "id": "opt-2",
+          "text": "a destination host route with a /128 prefix."
+        },
+        {
+          "id": "opt-3",
+          "text": "the interface type and interface number."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.4.1",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q42",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 43,
+      "sequenceNumber": 42,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A router has used the OSPF protocol to learn a route to the 172.16.32.0/19 network. Which command will implement a backup floating static route to this network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ip route 172.16.0.0 255.255.224.0 S0/0/0 100"
+        },
+        {
+          "id": "opt-1",
+          "text": "ip route 172.16.0.0 255.255.240.0 S0/0/0 200"
+        },
+        {
+          "id": "opt-2",
+          "text": "ip route 172.16.32.0 255.255.224.0 S0/0/0 200"
+        },
+        {
+          "id": "opt-3",
+          "text": "ip route 172.16.32.0 255.255.0.0 S0/0/0 100"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 15.4.1\n\nOSPF has an administrative distance of 110, so the floating static route must have an administrative distance higher than 110. Because the target network is 172.16.32.0/19, that static route must use the network 172.16.32.0 and a netmask of 255.255.224.0.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q43",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 44,
+      "sequenceNumber": 43,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Consider the following command:\n\nHow would an administrator test this configuration?",
+      "promptCodeBlocks": [
+        "ip route 192.168.10.0 255.255.255.0 10.10.10.2 5"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Delete the default gateway route on the router."
+        },
+        {
+          "id": "opt-1",
+          "text": "Manually shut down the router interface used as a primary route."
+        },
+        {
+          "id": "opt-2",
+          "text": "Ping from the 192.168.10.0 network to the 10.10.10.2 address."
+        },
+        {
+          "id": "opt-3",
+          "text": "Ping any valid address on the 192.168.10.0/24 network."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.4.3\n\nA floating static is a backup route that only appears in the routing table when the interface used with the primary route is down. To test a floating static route, the route must be in the routing table. Therefore, shutting down the interface used as a primary route would allow the floating static route to appear in the routing table.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q44",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 45,
+      "sequenceNumber": 44,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which type of IPv6 static route is configured in the exhibit?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q44-1-i283600v1n1_36758-c7a695.gif",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i283600v1n1_36758.gif",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "floating static route"
+        },
+        {
+          "id": "opt-1",
+          "text": "fully specified static route"
+        },
+        {
+          "id": "opt-2",
+          "text": "recursive static route"
+        },
+        {
+          "id": "opt-3",
+          "text": "directly attached static route"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 15.1.4\n\nThe route provided points to another address that must be looked up in the routing table. This makes the route a recursive static route.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q45",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 46,
+      "sequenceNumber": 45,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What characteristic completes the following statement?\n\nWhen an IPv6 static route is configured, it is first necessary to configure ......",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "the next-hop address of two different adjacent routers."
+        },
+        {
+          "id": "opt-1",
+          "text": "the \"ipv6 unicast-routing\" command."
+        },
+        {
+          "id": "opt-2",
+          "text": "an IPv6 link-local address on the adjacent router."
+        },
+        {
+          "id": "opt-3",
+          "text": "an administrative distance of 2."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q46",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 47,
+      "sequenceNumber": 46,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Gateway of last resort is not set.\n\nRefer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 172.18.109.152?",
+      "promptCodeBlocks": [
+        "172.18.109.0/26 is variously subnetted, 7 subnets, 3 masks\nO 172.18.109.0/26 [110/10] via 172.18.32.1, 00:00:24, Serial0/0/0\nO 172.18.109.64/26 [110/20] via 172.18.32.6, 00:00:56, Serial 0/0/1\nO 172.18.109.128/26 [110/10] via 172.18.32.1, 00:00:24, Serial 0/0/0\nC 172.18.109.192/27 is directly connected, GigabitEthernet0/0\nL 172.18.109.193/27 is directly connected, GigabitEthernet0/0\nC 172.18.109.224/27 is directly connected, GigabitEthernet0/1\nL 172.18.109.225/27 is directly connected, GigabitEthernet0/1\n172.18.32.0/24 is variably subnetted, 4 subnets, 2 masks\nC 172.18.32.0/30 is directly connected, Serial0/0/0\nL 172.18.32.2/32 is directly connected, Serial0/0/0\nC 172.18.32.4/30 is directly connected, Serial0/0/1\nL 172.18.32.5/32 is directly connected, Serial0/0/1\nS 172.18.33.0/26 [1/0] via 172.18.32.1, 00:00:24, Serial0/0/0\nR1#"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "GigabitEthernet0/0"
+        },
+        {
+          "id": "opt-1",
+          "text": "GigabitEthernet0/1"
+        },
+        {
+          "id": "opt-2",
+          "text": "Serial0/0/0"
+        },
+        {
+          "id": "opt-3",
+          "text": "None, the packet will be dropped."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q47",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 48,
+      "sequenceNumber": 47,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. What will the router do with a packet that has a destination IP address of 192.168.12.227?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q47-1-i209407v1n1_209408-671987.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i209407v1n1_209408.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Drop the packet."
+        },
+        {
+          "id": "opt-1",
+          "text": "Send the packet out the GigabitEthernet0/0 interface."
+        },
+        {
+          "id": "opt-2",
+          "text": "Send the packet out the Serial0/0/0 interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "Send the packet out the GigabitEthernet0/1 interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.9\n\nAfter a router determines the destination network by ANDing the destination IP address with the subnet mask, the router examines the routing table for the resulting destination network number. When a match is found, the packet is sent to the interface associated with the network number. When no routing table entry is found for the particular network, the default gateway or gateway of last resort (if configured or known) is used. If there is no gateway of last resort, the packet is dropped. In this instance, the 192.168.12.224 network is not found in the routing table and the router uses the gateway of last resort. The gateway of last resort is the IP address of 209.165.200.226. The router knows this is an IP address that is associated with the 209.165.200.224 network. The router then proceeds to transmit the packet out the Serial0/0/0 interface, or the interface that is associated with 209.165.200.224.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q48",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 49,
+      "sequenceNumber": 48,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Consider the following command:\n\nWhich route would have to go down in order for this static route to appear in the routing table?",
+      "promptCodeBlocks": [
+        "ip route 192.168.10.0 255.255.255.0 10.10.10.2 5"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a default route"
+        },
+        {
+          "id": "opt-1",
+          "text": "a static route to the 192.168.10.0/24 network"
+        },
+        {
+          "id": "opt-2",
+          "text": "an OSPF-learned route to the 192.168.10.0/24 network"
+        },
+        {
+          "id": "opt-3",
+          "text": "an EIGRP-learned route to the 192.168.10.0/24 network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.4.1\n\nThe administrative distance of 5 added to the end of the static route creates a floating static situation for a static route that goes down. Static routes have a default administrative distance of 1. This route that has an administrative distance of 5 will not be placed into the routing table unless the previously entered static route to the 192.168.10.0/24 goes down or was never entered. The administrative distance of 5 added to the end of the static route configuration creates a floating static route that will be placed in the routing table when the primary route to the same destination network goes down. By default, a static route to the 192.168.10.0/24 network has an administrative distance of 1. Therefore, the floating route with an administrative distance of 5 will not be placed into the routing table unless the previously entered static route to the 192.168.10.0/24 goes down or was never entered. Because the floating route has an administrative distance of 5, the route is preferred to an OSPF-learned route (with the administrative distance of 110) or an EIGRP-learned route (with the administrative distance of 110) to the same destination network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q49",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 50,
+      "sequenceNumber": 49,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two advantages of static routing over dynamic routing? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Static routing is more secure because it does not advertise over the network."
+        },
+        {
+          "id": "opt-1",
+          "text": "Static routing scales well with expanding networks."
+        },
+        {
+          "id": "opt-2",
+          "text": "Static routing requires very little knowledge of the network for correct implementation."
+        },
+        {
+          "id": "opt-3",
+          "text": "Static routing uses fewer router resources than dynamic routing."
+        },
+        {
+          "id": "opt-4",
+          "text": "Static routing is relatively easy to configure for large networks."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.1\n\nStatic routing requires a thorough understanding of the entire network for proper implementation. It can be prone to errors and does not scale well for large networks. Static routing uses fewer router resources, because no computing is required for updating routes. Static routing can also be more secure because it does not advertise over the network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q50",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 51,
+      "sequenceNumber": 50,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What characteristic completes the following statement?\n\nWhen an IPv6 static route is configured, it is possible that the same IPv6 link-local address is used for ...",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a destination host route with a /128 prefix."
+        },
+        {
+          "id": "opt-1",
+          "text": "the “ipv6 unicast-routing” command."
+        },
+        {
+          "id": "opt-2",
+          "text": "the next-hop address of two different adjacent routers."
+        },
+        {
+          "id": "opt-3",
+          "text": "an administrative distance of 2."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.6",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q51",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 52,
+      "sequenceNumber": 51,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator configures the interface fa0/0 on the router R1 with the command ip address 172.16.1.254 255.255.255.0. However, when the administrator issues the command show ip route, the routing table does not show the directly connected network. What is the possible cause of the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The subnet mask is incorrect for the IPv4 address."
+        },
+        {
+          "id": "opt-1",
+          "text": "The configuration needs to be saved first."
+        },
+        {
+          "id": "opt-2",
+          "text": "The interface fa0/0 has not been activated."
+        },
+        {
+          "id": "opt-3",
+          "text": "No packets with a destination network of 172.16.1.0 have been sent to R1."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.4\n\nA directly connected network will be added to the routing table when these three conditions are met: (1) the interface is configured with a valid IP address; (2) it is activated with no shutdown command; and (3) it receives a carrier signal from another device that is connected to the interface. An incorrect subnet mask for an IPv4 address will not prevent its appearance in the routing table, although the error may prevent successful communications.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q52",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 53,
+      "sequenceNumber": 52,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. What command would be used to configure a static route on R1 so that traffic from both LANs can reach the 2001:db8:1:4::/64 remote network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q52-1-i209413v1n2_209413-cadcde.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i209413v1n2_209413.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ipv6 route 2001:db8:1:4::/64 2001:db8:1:3::1"
+        },
+        {
+          "id": "opt-1",
+          "text": "ipv6 route 2001:db8:1::/65 2001:db8:1:3::1"
+        },
+        {
+          "id": "opt-2",
+          "text": "ipv6 route ::/0 serial0/0/0"
+        },
+        {
+          "id": "opt-3",
+          "text": "ipv6 route 2001:db8:1:4::/64 2001:db8:1:3::2"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.2\n\nTo configure an IPv6 static route, use the ipv6 route command followed by the destination network. Then add either the IP address of the adjacent router or the interface R1 will use to transmit a packet to the 2001:db8:1:4::/64 network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q53",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 54,
+      "sequenceNumber": 53,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Refer to the exhibit. What two commands will change the next-hop address for the 10.0.0.0/8 network from 172.16.40.2 to 192.168.1.2? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q53-1-i283590v1n1_14284-ad8c89.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i283590v1n1_14284.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A(config)# ip route 10.0.0.0 255.0.0.0 192.168.1.2"
+        },
+        {
+          "id": "opt-1",
+          "text": "A(config)# ip route 10.0.0.0 255.0.0.0 s0/0/0"
+        },
+        {
+          "id": "opt-2",
+          "text": "A(config)# no ip address 10.0.0.1 255.0.0.0 172.16.40.2"
+        },
+        {
+          "id": "opt-3",
+          "text": "A(config)# no network 10.0.0.0 255.0.0.0 172.16.40.2"
+        },
+        {
+          "id": "opt-4",
+          "text": "A(config)# no ip route 10.0.0.0 255.0.0.0 172.16.40.2"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 15.1.3\n\nThe two required commands are A(config)# no ip route 10.0.0.0 255.0.0.0 172.16.40.2 and A(config)# ip route 10.0.0.0 255.0.0.0 192.168.1.2.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q54",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 55,
+      "sequenceNumber": 54,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 192.168.139.244?",
+      "promptCodeBlocks": [
+        "Gateway of last resort is not set.\n192.168.139.0/26 is variously subnetted, 7 subnets, 3 masks\nO 192.168.139.0/26 [110/10] via 192.168.70.1, 00:00:24, Serial0/0/0\nO 192.168.139.64/26 [110/20] via 192.168.70.6, 00:00:56, Serial 0/0/1\nO 192.168.139.128/26 [110/10] via 192.168.70.1, 00:00:24, Serial 0/0/0\nC 192.168.139.192/27 is directly connected, GigabitEthernet0/0\nL 192.168.139.193/27 is directly connected, GigabitEthernet0/0\nC 192.168.139.224/27 is directly connected, GigabitEthernet0/1\nL 192.168.139.225/27 is directly connected, GigabitEthernet0/1\n192.168.70.0/24 is variably subnetted, 4 subnets, 2 masks\nC 192.168.70.0/30 is directly connected, Serial0/0/0\nL 192.168.70.2/32 is directly connected, Serial0/0/0\nC 192.168.70.4/30 is directly connected, Serial0/0/1\nL 192.168.70.5/32 is directly connected, Serial0/0/1\nS 192.168.71.0/26 [1/0] via 192.168.70.1, 00:00:24, Serial0/0/0\nR1#"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "GigabitEthernet0/1"
+        },
+        {
+          "id": "opt-1",
+          "text": "None, the packet will be dropped."
+        },
+        {
+          "id": "opt-2",
+          "text": "Serial0/0/1"
+        },
+        {
+          "id": "opt-3",
+          "text": "GigabitEthernet0/0"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q55",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 56,
+      "sequenceNumber": 55,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What characteristic completes the following statement?\n\nWhen an IPv6 static route is configured, a fully-specified configuration should be used with ...",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "::/0."
+        },
+        {
+          "id": "opt-1",
+          "text": "the \"ipv6 unicast-routing\" command."
+        },
+        {
+          "id": "opt-2",
+          "text": "the next-hop address of two different adjacent routers."
+        },
+        {
+          "id": "opt-3",
+          "text": "a directly connected multiaccess network."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.6",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q56",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 57,
+      "sequenceNumber": 56,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 192.168.71.52?",
+      "promptCodeBlocks": [
+        "Gateway of last resort is not set.\n192.168.139.0/26 is variously subnetted, 7 subnets, 3 masks\nO 192.168.139.0/26 [110/10] via 192.168.70.1, 00:00:24, Serial0/0/0\nO 192.168.139.64/26 [110/20] via 192.168.70.6, 00:00:56, Serial 0/0/1\nO 192.168.139.128/26 [110/10] via 192.168.70.1, 00:00:24, Serial 0/0/0\nC 192.168.139.192/27 is directly connected, GigabitEthernet0/0\nL 192.168.139.193/27 is directly connected, GigabitEthernet0/0\nC 192.168.139.224/27 is directly connected, GigabitEthernet0/1\nL 192.168.139.225/27 is directly connected, GigabitEthernet0/1\n192.168.70.0/24 is variably subnetted, 4 subnets, 2 masks\nC 192.168.70.0/30 is directly connected, Serial0/0/0\nL 192.168.70.2/32 is directly connected, Serial0/0/0\nC 192.168.70.4/30 is directly connected, Serial0/0/1\nL 192.168.70.5/32 is directly connected, Serial0/0/1\nS 192.168.71.0/26 [1/0] via 192.168.70.1, 00:00:24, Serial0/0/0\nR1#"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The packet will take the gateway of last resort."
+        },
+        {
+          "id": "opt-1",
+          "text": "GigabitEthernet0/1"
+        },
+        {
+          "id": "opt-2",
+          "text": "Serial0/0/0"
+        },
+        {
+          "id": "opt-3",
+          "text": "None, the packet will be dropped."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q57",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 58,
+      "sequenceNumber": 57,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What characteristic completes the following statement?\n\nWhen an IPv6 static route is configured, the installation of the route can be verified with ......",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a destination host route with a /128 prefix."
+        },
+        {
+          "id": "opt-1",
+          "text": "the interface type and interface number."
+        },
+        {
+          "id": "opt-2",
+          "text": "the \"show ipv6 route static\" command."
+        },
+        {
+          "id": "opt-3",
+          "text": "an administrative distance of 2."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 15.2.7",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q58",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 59,
+      "sequenceNumber": 58,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 10.55.99.78?",
+      "promptCodeBlocks": [
+        "Gateway of last resort is not set.\n10.55.99.0/26 is variously subnetted, 7 subnets, 3 masks\nO 10.55.99.0/26 [110/10] via 10.55.18.1, 00:00:24, Serial0/0/0\nO 10.55.99.64/26 [110/20] via 10.55.18.6, 00:00:56, Serial 0/0/1\nO 10.55.99.128/26 [110/10] via 10.55.18.1, 00:00:24, Serial 0/0/0\nC 10.55.99.192/27 is directly connected, GigabitEthernet0/0\nL 10.55.99.193/27 is directly connected, GigabitEthernet0/0\nC 10.55.99.224/27 is directly connected, GigabitEthernet0/1\nL 10.55.99.225/27 is directly connected, GigabitEthernet0/1\n10.55.18.0/24 is variably subnetted, 4 subnets, 2 masks\nC 10.55.18.0/30 is directly connected, Serial0/0/0\nL 10.55.18.2/32 is directly connected, Serial0/0/0\nC 10.55.18.4/30 is directly connected, Serial0/0/1\nL 10.55.18.5/32 is directly connected, Serial0/0/1\nS 10.55.19.0/26 [1/0] via 10.55.18.1, 00:00:24, Serial0/0/0\nR1#"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "None, the packet will be dropped."
+        },
+        {
+          "id": "opt-1",
+          "text": "GigabitEthernet0/0"
+        },
+        {
+          "id": "opt-2",
+          "text": "GigabitEthernet0/1"
+        },
+        {
+          "id": "opt-3",
+          "text": "Serial0/0/1"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q59",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 60,
+      "sequenceNumber": 59,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator configures the interface fa0/0 on the router R1 with the command ip address 172.16.1.254 255.255.255.0. However, when the administrator issues the command show ip route, the routing table does not show the directly connected network. What is the possible cause of the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The subnet mask is incorrect for the IPv4 address."
+        },
+        {
+          "id": "opt-1",
+          "text": "No packets with a destination network of 172.16.1.0 have been sent to R1."
+        },
+        {
+          "id": "opt-2",
+          "text": "The configuration needs to be saved first."
+        },
+        {
+          "id": "opt-3",
+          "text": "The interface fa0/0 has not been activated."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.4\n\nA directly connected network will be added to the routing table when these three conditions are met: (1) the interface is configured with a valid IP address; (2) it is activated with no shutdown command; and (3) it receives a carrier signal from another device that is connected to the interface. An incorrect subnet mask for an IPv4 address will not prevent its appearance in the routing table, although the error may prevent successful communications.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q60",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 61,
+      "sequenceNumber": 60,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 10.3.86.2?",
+      "promptCodeBlocks": [
+        "Gateway of last resort is not set.\n10.3.86.0/26 is variously subnetted, 7 subnets, 3 masks\nO 10.3.86.0/26 [110/10] via 10.3.2.1, 00:00:24, Serial0/0/0\nO 10.3.86.64/26 [110/20] via 10.3.2.6, 00:00:56, Serial 0/0/1\nO 10.3.86.128/26 [110/10] via 10.3.2.1, 00:00:24, Serial 0/0/0\nC 10.3.86.192/27 is directly connected, GigabitEthernet0/0\nL 10.3.86.193/27 is directly connected, GigabitEthernet0/0\nC 10.3.86.224/27 is directly connected, GigabitEthernet0/1\nL 10.3.86.225/27 is directly connected, GigabitEthernet0/1\n10.3.2.0/24 is variably subnetted, 4 subnets, 2 masks\nC 10.3.2.0/30 is directly connected, Serial0/0/0\nL 10.3.2.2/32 is directly connected, Serial0/0/0\nC 10.3.2.4/30 is directly connected, Serial0/0/1\nL 10.3.2.5/32 is directly connected, Serial0/0/1\nS 10.3.3.0/26 [1/0] via 10.3.2.1, 00:00:24, Serial0/0/0\nR1#"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "GigabitEthernet0/1"
+        },
+        {
+          "id": "opt-1",
+          "text": "Serial0/0/1"
+        },
+        {
+          "id": "opt-2",
+          "text": "GigabitEthernet0/0"
+        },
+        {
+          "id": "opt-3",
+          "text": "Serial0/0/0"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q61",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 62,
+      "sequenceNumber": 61,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the characteristic to the corresponding type of routing. (Not all options are used.)\n\nPlace the options in the following order.",
+      "promptCodeBlocks": [],
+      "promptTables": [
+        {
+          "headers": [
+            "static routing",
+            "dynamic routing"
+          ],
+          "rows": [
+            [
+              "typically used on stub networks",
+              "new networks are added automatically to the routing table"
+            ],
+            [
+              "less routing overhead",
+              "best choice for large networks"
+            ],
+            [
+              "not suitable for topologies where more than one router is required",
+              ""
+            ]
+          ]
+        }
+      ],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp5/q61-1-1735862479-0922-ab0f05.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2025/01/1735862479.0922.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 14.5.1\n\nBoth static and dynamic routing could be used when more than one router is involved. Dynamic routing is when a routing protocol is used. Static routing is when every remote route is entered manually by an administrator into every router in the network topology.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q62",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 63,
+      "sequenceNumber": 62,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 172.25.128.244?",
+      "promptCodeBlocks": [
+        "Gateway of last resort is not set.\n172.25.128.0/26 is variously subnetted, 7 subnets, 3 masks\nO 172.25.128.0/26 [110/10] via 172.25.56.1, 00:00:24, Serial0/0/0\nO 172.25.128.64/26 [110/20] via 172.25.56.6, 00:00:56, Serial 0/0/1\nO 172.25.128.128/26 [110/10] via 172.25.56.1, 00:00:24, Serial 0/0/0\nC 172.25.128.192/27 is directly connected, GigabitEthernet0/0\nL 172.25.128.193/27 is directly connected, GigabitEthernet0/0\nC 172.25.128.224/27 is directly connected, GigabitEthernet0/1\nL 172.25.128.225/27 is directly connected, GigabitEthernet0/1\n172.25.56.0/24 is variably subnetted, 4 subnets, 2 masks\nC 172.25.56.0/30 is directly connected, Serial0/0/0\nL 172.25.56.2/32 is directly connected, Serial0/0/0\nC 172.25.56.4/30 is directly connected, Serial0/0/1\nL 172.25.56.5/32 is directly connected, Serial0/0/1\nS 172.25.57.0/26 [1/0] via 172.25.56.1, 00:00:24, Serial0/0/0\nR1#"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "GigabitEthernet0/0"
+        },
+        {
+          "id": "opt-1",
+          "text": "GigabitEthernet0/1"
+        },
+        {
+          "id": "opt-2",
+          "text": "None, the packet will be dropped."
+        },
+        {
+          "id": "opt-3",
+          "text": "Serial0/0/1"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp5-q63",
+      "checkpointId": "cp5-modules-14-16",
+      "originalNumber": 64,
+      "sequenceNumber": 63,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Ipv6 route 2001:0DB8::/32 2001:0DB8:3000::1\n\nWhich static route is configured here?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Floating static"
+        },
+        {
+          "id": "opt-1",
+          "text": "Recursive static"
+        },
+        {
+          "id": "opt-2",
+          "text": "Directly attached static"
+        },
+        {
+          "id": "opt-3",
+          "text": "Fully specified static"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 15.1.2\n\nThe Router has to look up in the routing table twice to find the exit interface. The first is shown in the Question now the router has to lookup what interface ex.s0/0/0 that the 3000::1 address is associated with. route table ex. 2001:0DB8:3000::1 is directly connected, Serial0/0/0. This is the 2nd lookup in the table to find out that the packet needs to exit the s0/0/0 interface making the first route a recursive and 2nd route a direct.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

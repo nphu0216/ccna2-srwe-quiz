@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Cached raw HTML downloads (JSON data & images are already committed in src/data & public/images)
+raw_html/
+
+# Logs & local environment
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db

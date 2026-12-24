@@ -1,0 +1,996 @@
+{
+  "id": "mod-01",
+  "slug": "mod01",
+  "category": "module",
+  "order": 8,
+  "moduleRange": "Module 1 • 1.6.4",
+  "title": "Basic Device Configuration",
+  "sourceUrl": "https://itexamanswers.net/1-6-4-module-quiz-basic-device-configuration-answers.html",
+  "questionCount": 24,
+  "questions": [
+    {
+      "id": "mod01-q1",
+      "checkpointId": "mod-01",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which tasks can be accomplished by using the command history feature? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Set the command history buffer size."
+        },
+        {
+          "id": "opt-1",
+          "text": "Recall previously entered commands."
+        },
+        {
+          "id": "opt-2",
+          "text": "View a list of commands entered in a previous session."
+        },
+        {
+          "id": "opt-3",
+          "text": "Recall up to 15 command lines by default."
+        },
+        {
+          "id": "opt-4",
+          "text": "Save command lines in a log file for future reference."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.5.8\n\nThe history command allows you to view and reuse previously entered commands stored in the buffer. It is also used to manage the of the buffer.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q2",
+      "checkpointId": "mod-01",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement describes the system LED operation on Cisco Catalyst switches?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "If the LED is amber, the system is not powered on."
+        },
+        {
+          "id": "opt-1",
+          "text": "If the LED is blinking amber, the switch is performing POST."
+        },
+        {
+          "id": "opt-2",
+          "text": "If the LED is blinking green, the system is operating normally."
+        },
+        {
+          "id": "opt-3",
+          "text": "If the LED is amber, the system is receiving power but it is not functioning properly."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.3\n\nThe system LED shows whether the system is receiving power and is functioning properly. If the LED is off, the system is not powered on. If the LED is green, the system is operating normally. If the LED is amber, the system is receiving power but is not functioning properly.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q3",
+      "checkpointId": "mod-01",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of Ethernet cable would be used to connect one switch to another switch when neither switch supports the auto-MDIX feature?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "rollover"
+        },
+        {
+          "id": "opt-1",
+          "text": "crossover"
+        },
+        {
+          "id": "opt-2",
+          "text": "straight-through"
+        },
+        {
+          "id": "opt-3",
+          "text": "coaxial"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.3\n\nA straight-through cable can be used to connect a computer or a router to a switch. A rollover cable can be used to access a router or switch console line. A coaxial cable is not used any longer in Ethernet networks, but can be found in video connections. A crossover cable can be used to connect a switch to a switch, a computer to a computer, and a router to a router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q4",
+      "checkpointId": "mod-01",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What advantage does SSH offer over Telnet?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "connection-oriented services"
+        },
+        {
+          "id": "opt-1",
+          "text": "more connection lines"
+        },
+        {
+          "id": "opt-2",
+          "text": "username and password authentication"
+        },
+        {
+          "id": "opt-3",
+          "text": "encryption"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.3.2\n\nBoth Telnet and SSH are used to remotely connect to a network device for management tasks. However, Telnet uses plaintext communications, whereas SSH provides security for remote connections by providing encryption of all transmitted data between devices.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q5",
+      "checkpointId": "mod-01",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator has configured ​VLAN 99 as the management VLAN and has configured it with an IP address and subnet mask. The administrator issues the show interface vlan 99 command and notices that the line protocol is down. Which action can change the state of the line protocol to up?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Configure a transport input method on the vty lines."
+        },
+        {
+          "id": "opt-1",
+          "text": "Connect a host to an interface associated with VLAN 99."
+        },
+        {
+          "id": "opt-2",
+          "text": "Remove all access ports from VLAN 99."
+        },
+        {
+          "id": "opt-3",
+          "text": "Configure a default gateway."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.6\n\nOnce an SVI is configured with an IP address and subnet mask, it can be used for remote management. An SVI interface will be active when the SVI VLAN has an active port associated with it.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q6",
+      "checkpointId": "mod-01",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement describes SVIs?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "An SVI can only be created for the management VLAN."
+        },
+        {
+          "id": "opt-1",
+          "text": "A default SVI is created for VLAN 1 for switch administration."
+        },
+        {
+          "id": "opt-2",
+          "text": "Creating an SVI automatically creates an associated VLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "An SVI is created automatically for each VLAN on a multilayer switch."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.6\n\nTo allow for remote switch administration, an SVI is created by default for VLAN 1.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q7",
+      "checkpointId": "mod-01",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which prompt is displayed when a network administrator successfully accesses the boot loader on a switch to recover from a system crash?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "switch#"
+        },
+        {
+          "id": "opt-1",
+          "text": "system#"
+        },
+        {
+          "id": "opt-2",
+          "text": "system:"
+        },
+        {
+          "id": "opt-3",
+          "text": "switch:"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.4\n\nThe boot loader provides access into the switch if the operating system cannot be used because of missing or damaged system files. After some steps have been completed, the boot loader can be accessed through a console connection, through the switch: prompt.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q8",
+      "checkpointId": "mod-01",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which router bootup sequence is correct?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "1 - perform the POST and load the bootstrap program\n\n2 - locate and load the Cisco IOS software\n\n3 - locate and load the startup configuration file or enter setup mode"
+        },
+        {
+          "id": "opt-1",
+          "text": "1 - perform the POST and load the startup configuration file\n\n2 - locate and load the bootstrap program\n\n3 - locate and load the Cisco IOS software"
+        },
+        {
+          "id": "opt-2",
+          "text": "1 - perform the POST and load the bootstrap program\n\n2 - locate and load the startup configuration file or enter setup mode\n\n3 - locate and load the Cisco IOS software"
+        },
+        {
+          "id": "opt-3",
+          "text": "1 - perform the POST and load the Cisco IOS software\n\n2 - locate and load the startup configuration file or enter setup mode\n\n3 - locate and load the bootstrap program"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.1\n\nWhen a router is powered on, it undergoes a POST to verify that the hardware is functional, after which it proceeds by locating and loading the Cisco IOS software and then loading the startup configuration file if one is present.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q9",
+      "checkpointId": "mod-01",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the first action in the boot sequence when a switch is powered on?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "low-level CPU initialization"
+        },
+        {
+          "id": "opt-1",
+          "text": "load boot loader software"
+        },
+        {
+          "id": "opt-2",
+          "text": "load the default Cisco IOS software"
+        },
+        {
+          "id": "opt-3",
+          "text": "load a power-on self-test program"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.1\n\nThe first action to take place when a switch is powered on is the POST or power-on self-test. POST performs tests on the CPU, memory, and flash in preparation for loading the boot loader.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q10",
+      "checkpointId": "mod-01",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What must an administrator have in order to reset a lost password on a router?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "access to another router"
+        },
+        {
+          "id": "opt-1",
+          "text": "physical access to the router"
+        },
+        {
+          "id": "opt-2",
+          "text": "a TFTP server"
+        },
+        {
+          "id": "opt-3",
+          "text": "a crossover cable"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.4\n\nConsole access to the device through a terminal or terminal emulator software on a PC is required for password recovery.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q11",
+      "checkpointId": "mod-01",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When configuring a switch for SSH access, what other command that is associated with the login local command is required to be entered on the switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "login block-for seconds attempts number within seconds"
+        },
+        {
+          "id": "opt-1",
+          "text": "enable secret password"
+        },
+        {
+          "id": "opt-2",
+          "text": "username username secret secret"
+        },
+        {
+          "id": "opt-3",
+          "text": "password password"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 1.3.4\n\nThe login local command designates that the local username database is used to authenticate interfaces such as console or vty.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q12",
+      "checkpointId": "mod-01",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command will provide information about the status of all interfaces including the number of giants, runts, and collisions on the interface?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "show interfaces"
+        },
+        {
+          "id": "opt-1",
+          "text": "show ip interface brief"
+        },
+        {
+          "id": "opt-2",
+          "text": "show history"
+        },
+        {
+          "id": "opt-3",
+          "text": "show running-config"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.6\n\nThe show interfaces command is the most comprehensive in providing information about interfaces. The show ip interface brief command does not provide information on giants, runts, or collisions. The show history command provides a history of the commands that are used. The show running-config command will show configuration information, but not status information.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q13",
+      "checkpointId": "mod-01",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which interface is used by default to manage a Cisco Catalyst 2960 switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The FastEthernet 0/1 interface"
+        },
+        {
+          "id": "opt-1",
+          "text": "The GigabitEthernet 0/1 interface"
+        },
+        {
+          "id": "opt-2",
+          "text": "The VLAN 1 interface"
+        },
+        {
+          "id": "opt-3",
+          "text": "The VLAN 99 interface"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.6\n\nInterface VLAN 1 is the default management SVI.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q14",
+      "checkpointId": "mod-01",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "A production switch is reloaded and finishes with a Switch> prompt. What two facts can be determined? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A full version of the Cisco IOS was located and loaded."
+        },
+        {
+          "id": "opt-1",
+          "text": "POST occurred normally."
+        },
+        {
+          "id": "opt-2",
+          "text": "The boot process was interrupted."
+        },
+        {
+          "id": "opt-3",
+          "text": "There is not enough RAM or flash on this router."
+        },
+        {
+          "id": "opt-4",
+          "text": "The switch did not locate the Cisco IOS in flash, so it defaulted to ROM."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.1\n\nThe Switch prompt typically occurs after a switch boots normally but does not have or has failed to load a startup configuration file.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q15",
+      "checkpointId": "mod-01",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two statements are true about using full-duplex Fast Ethernet? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Full-duplex Fast Ethernet offers 100 percent efficiency in both directions."
+        },
+        {
+          "id": "opt-1",
+          "text": "Latency is reduced because the NIC processes frames faster."
+        },
+        {
+          "id": "opt-2",
+          "text": "Nodes operate in full-duplex with unidirectional data flow."
+        },
+        {
+          "id": "opt-3",
+          "text": "Performance is improved because the NIC is able to detect collisions."
+        },
+        {
+          "id": "opt-4",
+          "text": "Performance is improved with bidirectional data flow."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.1\n\nIn full-duplex operation, the NIC does not process frames any faster, the data flow is bidirectional, and there are no collisions.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q16",
+      "checkpointId": "mod-01",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement describes the port speed LED on the Cisco Catalyst 2960 switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "If the LED is amber, the port is operating at 1000 Mbps."
+        },
+        {
+          "id": "opt-1",
+          "text": "If the LED is blinking green, the port is operating at 10 Mbps."
+        },
+        {
+          "id": "opt-2",
+          "text": "If the LED is green, the port is operating at 100 Mbps."
+        },
+        {
+          "id": "opt-3",
+          "text": "If the LED is off, the port is not operating."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.3\n\nThe port speed LED indicates that the port speed mode is selected. When selected, the port LEDs will display colors with different meanings. If the LED is off, the port is operating at 10 Mbps. If the LED is green, the port is operating at 100 Mbps. If the LED is blinking green, the port is operating at 1000 Mbps.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q17",
+      "checkpointId": "mod-01",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a function of the switch boot loader?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "To control how much RAM is available to the switch during the boot process"
+        },
+        {
+          "id": "opt-1",
+          "text": "To provide an environment to operate in when the switch operating system cannot be found"
+        },
+        {
+          "id": "opt-2",
+          "text": "To provide security for the vulnerable state when the switch is booting"
+        },
+        {
+          "id": "opt-3",
+          "text": "To speed up the boot process"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.4\n\nThe switch boot loader environment is presented when the switch cannot locate a valid operating system. The boot loader environment provides a few basic commands that allow a network administrator to reload the operating system or provide an alternate location of the operating system.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q18",
+      "checkpointId": "mod-01",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "In which situation would a technician use the show interfaces command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "To determine whether remote access is enabled"
+        },
+        {
+          "id": "opt-1",
+          "text": "To determine the MAC address of a directly attached network device on a particular interface"
+        },
+        {
+          "id": "opt-2",
+          "text": "When packets are being dropped from a particular directly attached host"
+        },
+        {
+          "id": "opt-3",
+          "text": "When an end device can reach local devices, but not remote devices"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.6\n\nThe show interfaces command is useful to detect media errors, to see if packets are being sent and received, and to determine if any runts, giants, CRCs, interface resets, or other errors have occurred. Problems with reachability to a remote network would likely be caused by a misconfigured default gateway or other routing issue, not a switch issue. The show mac address-table command shows the MAC address of a directly attached device.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q19",
+      "checkpointId": "mod-01",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is one difference between using Telnet or SSH to connect to a network device for management purposes?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Telnet does not provide authentication, whereas SSH provides authentication."
+        },
+        {
+          "id": "opt-1",
+          "text": "Telnet sends a username and password in plain text, whereas SSH encrypts the username and password."
+        },
+        {
+          "id": "opt-2",
+          "text": "Telnet supports a host GUI, whereas SSH supports only a host CLI."
+        },
+        {
+          "id": "opt-3",
+          "text": "Telnet uses UDP as the transport protocol, whereas SSH uses TCP."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.3.2\n\nSSH provides security for remote management connections to a network device. SSH does so through encryption for session authentication (username and password) as well as for data transmission. Telnet sends a username and password in plain text, which can be targeted to obtain the username and password through data capture. Both Telnet and SSH use TCP, support authentication, and connect to hosts in CLI.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q20",
+      "checkpointId": "mod-01",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a characteristic of an IPv4 loopback interface on a Cisco IOS router?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It is a logical interface internal to the router."
+        },
+        {
+          "id": "opt-1",
+          "text": "It is assigned to a physical port and can be connected to other devices."
+        },
+        {
+          "id": "opt-2",
+          "text": "Only one loopback interface can be enabled on a router."
+        },
+        {
+          "id": "opt-3",
+          "text": "The no shutdown command is required to place this interface in an up state."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.4.6\n\nThe loopback interface is a logical interface internal to the router and is automatically placed in an UP state, as long as the router is functioning. It is not assigned to a physical port and can therefore never be connected to any other device. Multiple loopback interfaces can be enabled on a router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q21",
+      "checkpointId": "mod-01",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What two pieces of information are displayed in the output of the show ip interface brief command? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Interface descriptions"
+        },
+        {
+          "id": "opt-1",
+          "text": "IPv4 addresses"
+        },
+        {
+          "id": "opt-2",
+          "text": "Layer 1 statuses"
+        },
+        {
+          "id": "opt-3",
+          "text": "MAC addresses"
+        },
+        {
+          "id": "opt-4",
+          "text": "Next-hop addresses"
+        },
+        {
+          "id": "opt-5",
+          "text": "Speed and duplex settings"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.5.1\n\nThe show ip interface brief command displays the IPv4 address of each interface, as well as the operational status of the interfaces at both Layer 1 and Layer 2. In order to see interface descriptions and speed and duplex settings, use the show runningconfig interface command. Next-hop addresses are displayed in the routing table with the show ip route command, and the MAC address of an interface can be seen with the show interfaces command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q22",
+      "checkpointId": "mod-01",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of cable would be used to connect a router to a switch when neither supports the auto-MDIX feature?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Coaxial"
+        },
+        {
+          "id": "opt-1",
+          "text": "Crossover"
+        },
+        {
+          "id": "opt-2",
+          "text": "Rollover"
+        },
+        {
+          "id": "opt-3",
+          "text": "Straight-through"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.3\n\nWhen connecting to switches without the autoMDIX feature, straight-through cables must be used to connect to devices such as servers, workstations, or routers. Crossover cables must be used to connect to other switches or repeaters.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q23",
+      "checkpointId": "mod-01",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement regarding a loopback interface is true?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It is an internal virtual interface used for testing purposes."
+        },
+        {
+          "id": "opt-1",
+          "text": "It is used to loop back traffic to an interface."
+        },
+        {
+          "id": "opt-2",
+          "text": "It must be enabled using the no shutdown command."
+        },
+        {
+          "id": "opt-3",
+          "text": "Only one loopback interface can be created on a device."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.4.6\n\nThe loopback interface is useful in testing and managing a Cisco IOS device because it ensures that at least one interface will always be available. For example, it can be used for testing purposes, such as testing internal routing processes, by emulating networks behind the router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod01-q24",
+      "checkpointId": "mod-01",
+      "originalNumber": 24,
+      "sequenceNumber": 24,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "You are implementing remote access to the VTY lines of a switch using SSH and the login local line vty command. Which other command must be entered to avoid being locked out of the switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "enable secret password"
+        },
+        {
+          "id": "opt-1",
+          "text": "password password"
+        },
+        {
+          "id": "opt-2",
+          "text": "service-password encryption"
+        },
+        {
+          "id": "opt-3",
+          "text": "username username secret password"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.3.4\n\nWhen authenticating SSH users with the login local command, a username and password pair must be created and added to the local database. Otherwise, authentication would never be successful.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

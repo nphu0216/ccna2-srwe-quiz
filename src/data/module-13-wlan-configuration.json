@@ -1,0 +1,1021 @@
+{
+  "id": "mod-13",
+  "slug": "mod13",
+  "category": "module",
+  "order": 20,
+  "moduleRange": "Module 13 • 13.5.4",
+  "title": "WLAN Configuration",
+  "sourceUrl": "https://itexamanswers.net/13-5-4-module-quiz-wlan-configuration-answers.html",
+  "questionCount": 25,
+  "questions": [
+    {
+      "id": "mod13-q1",
+      "checkpointId": "mod-13",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A user is configuring a wireless access point and wants to prevent any neighbors from discovering the network. What action does the user need to take?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Configure DMZ settings."
+        },
+        {
+          "id": "opt-1",
+          "text": "Configure a DNS server."
+        },
+        {
+          "id": "opt-2",
+          "text": "Disable SSID broadcast."
+        },
+        {
+          "id": "opt-3",
+          "text": "Enable WPA encryption."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.5\n\nDisabling SSID broadcast prevents the access point from announcing the name of the network. Enabling WPA encryption, configuring DMZ settings, and configuring a DNS server will accomplish different tasks, but the name of the network will still be announced.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q2",
+      "checkpointId": "mod-13",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When a wireless network in a small office is being set up, which type of IP addressing is typically used on the networked devices?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "network"
+        },
+        {
+          "id": "opt-1",
+          "text": "public"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless"
+        },
+        {
+          "id": "opt-3",
+          "text": "private"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.4\n\nIn setting up the wireless network in a small office, it is a best practice to use private IP addressing because of the flexibility and easy management it offers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q3",
+      "checkpointId": "mod-13",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A user has just purchased a generic home router and would like to secure it. What should be done to help secure the wireless home router?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Change the default SSID."
+        },
+        {
+          "id": "opt-1",
+          "text": "Set a private IPv4 network for the internal network."
+        },
+        {
+          "id": "opt-2",
+          "text": "Allow only IPv6 traffic to enter the router."
+        },
+        {
+          "id": "opt-3",
+          "text": "Change the default administrator password."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.3\n\nThe home router allows a designated administrator to\n\nmanage the network. Anyone who knows the account username and password can log into the router itself, which grants complete access to the features of the device and information about any devices that are connected. Most router manufacturers configure their new routers with the same default username and password and thus changing the default administrator password is a step towards securing the home router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q4",
+      "checkpointId": "mod-13",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which protocol could be used by a company to monitor devices such as a wireless LAN controller (WLC)?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "SSH"
+        },
+        {
+          "id": "opt-1",
+          "text": "NTP"
+        },
+        {
+          "id": "opt-2",
+          "text": "PAT"
+        },
+        {
+          "id": "opt-3",
+          "text": "SNMP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.3.2\n\nThe Simple Network Management Protocol (SNMP) is an application layer protocol used to monitor and manage the network. Network devices must be configured with a community name and IP address of the SNMP server.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q5",
+      "checkpointId": "mod-13",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When configuring a Cisco 3500 series wireless LAN controller (WLC) for a WPA2 Enterprise WLAN, what has to be created on the WLC before creating the new WLAN?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a security module"
+        },
+        {
+          "id": "opt-1",
+          "text": "a new SSID"
+        },
+        {
+          "id": "opt-2",
+          "text": "a VLAN for the wireless network"
+        },
+        {
+          "id": "opt-3",
+          "text": "a security policy"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.3.6\n\nOn a Cisco 3500 series wireless controller, a new interface for each new wireless network controlled by the WLC must be created. The interface and VLAN are created before configuring the wireless network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q6",
+      "checkpointId": "mod-13",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a DHCP scope as it relates to a WLAN configured on the WLC controller?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a pool of IP addresses for WLAN clients"
+        },
+        {
+          "id": "opt-1",
+          "text": "a corporate plan for allocation of IP addresses for wireless clients"
+        },
+        {
+          "id": "opt-2",
+          "text": "security rules associated with DHCP for WLANs"
+        },
+        {
+          "id": "opt-3",
+          "text": "the distance allotted for wireless clients that can receive IP addressing information"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 13.3.9\n\nWhen configuring a WLC controller as a DHCP server, use the DHCP Scope menu option to configure IP address-related settings such as the range of IP addresses to assign to WLAN devices, a DNS server address, and lease time.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q7",
+      "checkpointId": "mod-13",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Why would a technician configure a passphrase for a WLAN on a wireless router?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "to protect someone from changing the configuration"
+        },
+        {
+          "id": "opt-1",
+          "text": "to protect the SSID from being changed"
+        },
+        {
+          "id": "opt-2",
+          "text": "to protect someone from cabling directly to the router and accessing the router"
+        },
+        {
+          "id": "opt-3",
+          "text": "to configure wireless client authentication"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.5\n\nWhen a WLAN on a wireless router is being configured, a passphrase is used in the wireless security settings for a specific security mode. Clients must be configured for the same security mode and the same passphrase in order to access the WLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q8",
+      "checkpointId": "mod-13",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A customer installs a wireless access point at home in the closet next to the kitchen. The customer mentions that the wireless communication performance seems degraded when the cordless phone or the microwave oven is in use. What is the possible reason for this degradation?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The surge of electricity when a microwave oven is in use disrupts the operation of the access point."
+        },
+        {
+          "id": "opt-1",
+          "text": "The cordless phone joins the WLAN and shares the available bandwidth."
+        },
+        {
+          "id": "opt-2",
+          "text": "The wireless signal is in the same radio frequency range as the household devices are in."
+        },
+        {
+          "id": "opt-3",
+          "text": "The access point is on the same electrical circuit as the phone base unit and microwave oven are."
+        },
+        {
+          "id": "opt-4",
+          "text": "The access point is close to walls."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.2\n\nBecause wireless networks use air as a medium, interference from other sources commonly cause degradation issues. Sources can include cordless phones, fluorescent lighting, microwave ovens, and other wireless devices that use the same frequencies.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q9",
+      "checkpointId": "mod-13",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What functionality is required on routers to provide remote workers with VoIP and videoconferencing capabilities?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "IPsec"
+        },
+        {
+          "id": "opt-1",
+          "text": "PPPoE"
+        },
+        {
+          "id": "opt-2",
+          "text": "QoS"
+        },
+        {
+          "id": "opt-3",
+          "text": "VPN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.8\n\nQuality of service (QoS) needs to be enabled on routers to provide support for VoIP and videoconferencing. QoS refers to the capability of a network to provide better service to selected network traffic, as required by voice and video applications.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q10",
+      "checkpointId": "mod-13",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A wireless router is displaying the IP address of 192.168.0.1. What could this mean?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Dynamic IP address allocation has been configured on the router and is functioning correctly."
+        },
+        {
+          "id": "opt-1",
+          "text": "The wireless router has been configured to use the frequencies on channel 1."
+        },
+        {
+          "id": "opt-2",
+          "text": "The NAT function is not working on the wireless router."
+        },
+        {
+          "id": "opt-3",
+          "text": "The wireless router still has the factory default IP address."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.3\n\nWireless routers usually come with factory default settings. The IP address is often set to 192.168.0.1. The default username and password are often admin. The IP address, username, and password should all be modified to help secure the router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q11",
+      "checkpointId": "mod-13",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "A laptop cannot connect to a wireless access point. Which two troubleshooting steps should be taken first? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Ensure that the wireless SSID is chosen."
+        },
+        {
+          "id": "opt-1",
+          "text": "Ensure that the correct network media is selected."
+        },
+        {
+          "id": "opt-2",
+          "text": "Ensure that the NIC is configured for the proper frequency."
+        },
+        {
+          "id": "opt-3",
+          "text": "Ensure that the laptop antenna is attached."
+        },
+        {
+          "id": "opt-4",
+          "text": "Ensure that the wireless NIC is enabled."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.2\n\nA wireless laptop normally does not have an antenna attached unless a repair has recently been implemented. If the wireless NIC is enabled, the correct media, radio, will be used. When the NIC detects an access point, the correct frequency is automatically used.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q12",
+      "checkpointId": "mod-13",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "In setting up a small office network, the network administrator decides to assign private IP addresses dynamically to workstations and mobile devices. Which feature must be enabled on the company router in order for office devices to access the internet?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "UPnP"
+        },
+        {
+          "id": "opt-1",
+          "text": "NAT"
+        },
+        {
+          "id": "opt-2",
+          "text": "QoS"
+        },
+        {
+          "id": "opt-3",
+          "text": "MAC filtering"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.7\n\nNetwork Address Translation (NAT) is the process used to convert private addresses to internet-routable addresses that allow office devices to access the internet.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q13",
+      "checkpointId": "mod-13",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a difference between autonomous APs that operate in a home environment and controller-based APs that operate in a corporate environment?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Controller-based APs can be automatically configured and managed by a WLAN controller."
+        },
+        {
+          "id": "opt-1",
+          "text": "Controller-based APs are known as lightweight APs and require an initial configuration to operate."
+        },
+        {
+          "id": "opt-2",
+          "text": "Autonomous APs do not support PoE."
+        },
+        {
+          "id": "opt-3",
+          "text": "Autonomous APs incorporate the functions of a router, switch, and AP into one device."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 13.2.2\n\nAutonomous APs are standalone devices that are configured via Cisco CLI or a GUI. Controller-based APs are server-dependent devices that require no initial configuration to operate, because they are automatically configured and managed by a WLAN controller. Most autonomous and controller-based APs support PoE.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q14",
+      "checkpointId": "mod-13",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which WLC tab would a network administrator typically use to see a summary view of the most heavily used WLANs including the number of clients using a particular WLAN?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Commands"
+        },
+        {
+          "id": "opt-1",
+          "text": "Monitor"
+        },
+        {
+          "id": "opt-2",
+          "text": "WLANs"
+        },
+        {
+          "id": "opt-3",
+          "text": "Controller"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 13.2.6\n\nUse the Monitor tab and then the Summary option to see information about the WLC, including the IP address and system uptime as well as information associated with the top WLANs configured and active within the organization.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q15",
+      "checkpointId": "mod-13",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Users on an IEEE 802.11n network are complaining of slow speeds. The network administrator checks the AP and verifies it is operating properly. What can be done to improve the wireless performance in the network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Switch to an 802.11g AP."
+        },
+        {
+          "id": "opt-1",
+          "text": "Split the wireless traffic between the 802.11n 2.4 GHz band and the 5 GHz band."
+        },
+        {
+          "id": "opt-2",
+          "text": "Set the AP to mixed mode."
+        },
+        {
+          "id": "opt-3",
+          "text": "Change the authentication method on the AP."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.3\n\nThe easiest way to improve wireless performance is to split the 802.11n wireless traffic between the 2.4 GHz band and the 5 GHz band. IEEE 802.11n networks can use the two bands as two separate wireless networks to help manage the traffic.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q16",
+      "checkpointId": "mod-13",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the first security setting that should be applied when connecting a wireless router in a small network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Change the default administrative username and password."
+        },
+        {
+          "id": "opt-1",
+          "text": "Enable encryption on the wireless router."
+        },
+        {
+          "id": "opt-2",
+          "text": "Disable the wireless network SSID broadcast beacon."
+        },
+        {
+          "id": "opt-3",
+          "text": "Enable MAC address filtering on the wireless router."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.3\n\nThe first action that should be taken is to secure administrative access to the wireless router. The next action would usually be to configure encryption. Then after the initial group of wireless hosts have connected to the network, MAC address filtering would be enabled and SSID broadcast disabled. This will prevent new unauthorized hosts from finding and connecting to the wireless network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q17",
+      "checkpointId": "mod-13",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which option is an easy way to improve wireless performance on an 802.11n wireless router?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Connect a Wi-Fi range extender on the 2.4 GHz band to a wireless router on the 5 GHz band."
+        },
+        {
+          "id": "opt-1",
+          "text": "Require all wireless devices to use the 802.11g standard."
+        },
+        {
+          "id": "opt-2",
+          "text": "Use different SSID names for the 2.4 GHz and 5 GHz bands."
+        },
+        {
+          "id": "opt-3",
+          "text": "Use the same SSID name for all wireless bands."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.3\n\nBy default, dual-band routers and APs use the same network name on both the 2.4 GHz band and the 5 GHz band. The simplest way to segment traffic is to rename one of the wireless networks.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q18",
+      "checkpointId": "mod-13",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which Cisco 3504 WLC dashboard menu option provides an overview of the number of configured wireless networks, associated access points (APs), and active clients?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Access Points"
+        },
+        {
+          "id": "opt-1",
+          "text": "Advanced"
+        },
+        {
+          "id": "opt-2",
+          "text": "Network Summary"
+        },
+        {
+          "id": "opt-3",
+          "text": "Rogues"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.2.3\n\nThe Cisco 3504 WLC dashboard displays when a user logs in to the WLC. It provides some basic settings and menus that users can quickly access to implement a variety of common configurations. The Network Summary page is a dashboard that provides a quick overview of the number of configured wireless networks, associated access points (APs), and active clients. You can also see the number of rogue access points and clients. The Advanced button displays the advanced Summary page providing access to all the features of the WLC.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q19",
+      "checkpointId": "mod-13",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which protocol is used to monitor a network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "LWAPP"
+        },
+        {
+          "id": "opt-1",
+          "text": "RADIUS"
+        },
+        {
+          "id": "opt-2",
+          "text": "SNMP"
+        },
+        {
+          "id": "opt-3",
+          "text": "WLC"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.3.2\n\nSimple Network Management Protocol (SNMP) is used to monitor the network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q20",
+      "checkpointId": "mod-13",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which service on a wireless router enables a host with an internal private IPv4 address to access an outside network using a public IPv4 address?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCP"
+        },
+        {
+          "id": "opt-1",
+          "text": "DNS"
+        },
+        {
+          "id": "opt-2",
+          "text": "LWAPP"
+        },
+        {
+          "id": "opt-3",
+          "text": "NAT"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.7\n\nAny private IPv4 address cannot be routed on the Internet. The wireless router will use a service called Network Address Translation (NAT) to convert private IPv4 addresses to Internet-routable IPv4 addresses for wireless devices to gain access to the Internet.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q21",
+      "checkpointId": "mod-13",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which service available on some wireless routers can be used to prioritize email over web data traffic?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCP"
+        },
+        {
+          "id": "opt-1",
+          "text": "DNS"
+        },
+        {
+          "id": "opt-2",
+          "text": "NAT"
+        },
+        {
+          "id": "opt-3",
+          "text": "QoS"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.8\n\nMany wireless routers have an option for configuring quality of service (QoS). By configuring QoS, certain time-sensitive traffic types, such as voice and video, are prioritized over traffic that is not as time-sensitive, such as email and web browsing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q22",
+      "checkpointId": "mod-13",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What must be done before creating a new WLAN on a Cisco 3500 series WLC?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Build or have a RADIUS server available."
+        },
+        {
+          "id": "opt-1",
+          "text": "Build or have an SNMP server available."
+        },
+        {
+          "id": "opt-2",
+          "text": "Create a new SSID."
+        },
+        {
+          "id": "opt-3",
+          "text": "Create a new VLAN interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.3.6\n\nEach new WLAN configured on a Cisco 3500 series WLC needs its own VLAN interface. Therefore, it is required that a new VLAN interface be created first before a new WLAN can be created.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q23",
+      "checkpointId": "mod-13",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which frequency band SSID name should users with time-sensitive applications connect to?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The 2.4 GHz band, because it is less crowded than the 5 GHz band."
+        },
+        {
+          "id": "opt-1",
+          "text": "The 2.4 GHz band, because it has more channels than the 5 GHz band."
+        },
+        {
+          "id": "opt-2",
+          "text": "The 2.4 GHz band, because the channel is likely interference-free."
+        },
+        {
+          "id": "opt-3",
+          "text": "The 5 GHz band, because it has more channels than the 2.4 GHz band."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.3\n\nThe 2.4 GHz band may be suitable for basic Internet traffic that is not time-sensitive. The 5 GHz band is much less crowded than the 2.4 GHz band; ideal for streaming multimedia. The 5 GHz band has more channels; therefore, the channel chosen is likely interference-free.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q24",
+      "checkpointId": "mod-13",
+      "originalNumber": 24,
+      "sequenceNumber": 24,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A Cisco 3500 series WLC is configured to access a RADIUS server. The configuration requires a shared secret password. What is the purpose for the shared secret password?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It allows users to authenticate and access the WLAN."
+        },
+        {
+          "id": "opt-1",
+          "text": "It is used by the RADIUS server to authenticate WLAN users."
+        },
+        {
+          "id": "opt-2",
+          "text": "It is used to authenticate and encrypt user data on the WLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "It is used to encrypt messages between the WLC and the server."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.3.4\n\nThe RADIUS protocol uses security features to protect communications between the RADIUS server and clients. A shared secret is the password used between the WLC and the RADIUS server. It is not for end users.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod13-q25",
+      "checkpointId": "mod-13",
+      "originalNumber": 25,
+      "sequenceNumber": 25,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of WLAN extends wireless coverage using a few APs controlled using a smartphone app?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Lightweight access point (LWAP)"
+        },
+        {
+          "id": "opt-1",
+          "text": "Wi-Fi Extender"
+        },
+        {
+          "id": "opt-2",
+          "text": "Wireless LAN Controller (WLC)"
+        },
+        {
+          "id": "opt-3",
+          "text": "Wireless Mesh Network (WMN)"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.6\n\nExtending a WLAN in a small office or home has become increasingly easier. Manufacturers have made creating a wireless mesh network (WMN) simple through smartphone apps. You buy the system, disperse the access points, plug them in, download the app, and configure your WMN in a few steps.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

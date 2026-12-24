@@ -1,0 +1,901 @@
+{
+  "id": "mod-05",
+  "slug": "mod05",
+  "category": "module",
+  "order": 12,
+  "moduleRange": "Module 5 • 5.4.2",
+  "title": "STP Concepts",
+  "sourceUrl": "https://itexamanswers.net/5-4-2-module-quiz-stp-answers.html",
+  "questionCount": 21,
+  "questions": [
+    {
+      "id": "mod05-q1",
+      "checkpointId": "mod-05",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which port state will switch ports immediately transition to when configured for PortFast?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "forwarding"
+        },
+        {
+          "id": "opt-1",
+          "text": "blocking"
+        },
+        {
+          "id": "opt-2",
+          "text": "listening"
+        },
+        {
+          "id": "opt-3",
+          "text": "learning"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 5.3.4\n\nPortFast allows a switch port to bypass the listening and learning states and transition immediately to the forwarding state.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q2",
+      "checkpointId": "mod-05",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "After the election of the root bridge has been completed, how will switches find the best paths to the root bridge?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Each switch will analyze the port states of all neighbors and use the designated ports to forward traffic to the root."
+        },
+        {
+          "id": "opt-1",
+          "text": "Each switch will analyze the sum of all port costs to reach the root and use the path with the lowest cost."
+        },
+        {
+          "id": "opt-2",
+          "text": "Each switch will analyze the sum of the hops to reach the root and use the path with the fewest hops."
+        },
+        {
+          "id": "opt-3",
+          "text": "Each switch will analyze the BID of all neighbors to reach the root and use the path through the lowest BID neighbors."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.4\n\nAfter the election of a root bridge has occurred, each switch will have to determine the best path to the root bridge from its location. The path is determined by summing the individual port costs along the path from each switch port to the root bridge.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q3",
+      "checkpointId": "mod-05",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which is the default STP operation mode on Cisco Catalyst switches?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "MST"
+        },
+        {
+          "id": "opt-1",
+          "text": "PVST+"
+        },
+        {
+          "id": "opt-2",
+          "text": "Rapid PVST+"
+        },
+        {
+          "id": "opt-3",
+          "text": "MSTP"
+        },
+        {
+          "id": "opt-4",
+          "text": "RSTP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 5.3.1\n\nCisco switches running IOS 15.0 or later run PVST+ by default. Cisco Catalyst switches support PVST+, Rapid PVST+, and MSTP. However, only one version can be active at any time.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q4",
+      "checkpointId": "mod-05",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What value determines the root bridge when all switches connected by trunk links have default STP configurations?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "VLAN ID"
+        },
+        {
+          "id": "opt-1",
+          "text": "MAC address"
+        },
+        {
+          "id": "opt-2",
+          "text": "extended system ID"
+        },
+        {
+          "id": "opt-3",
+          "text": "bridge priority"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.3\n\nWhen all switches are configured with the same default bridge priority, the MAC address becomes the deciding factor for the election of the root bridge. All links on the same VLAN will also have the same extended system ID so this will not contribute to determine which switch is the root for that VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q5",
+      "checkpointId": "mod-05",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "During the implementation of Spanning Tree Protocol, all switches are rebooted by the network administrator. What is the first step of the spanning-tree election process?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "All the switches send out BPDUs advertising themselves as the root bridge."
+        },
+        {
+          "id": "opt-1",
+          "text": "Each switch determines the best path to forward traffic."
+        },
+        {
+          "id": "opt-2",
+          "text": "Each switch determines what port to block to prevent a loop from occurring."
+        },
+        {
+          "id": "opt-3",
+          "text": "Each switch with a lower root ID than its neighbor will not send BPDUs."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.2\n\nAfter a Cisco switch boots, it will send out BPDUs containing its individual BID and the root ID for the network. By default, the initial root ID at bootup will be the ID of that individual switch. After a root bridge is elected, port states and paths are chosen.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q6",
+      "checkpointId": "mod-05",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two concepts relate to a switch port that is intended to have only end devices attached and intended never to be used to connect to another switch? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "bridge ID"
+        },
+        {
+          "id": "opt-1",
+          "text": "PortFast"
+        },
+        {
+          "id": "opt-2",
+          "text": "edge port"
+        },
+        {
+          "id": "opt-3",
+          "text": "extended system ID"
+        },
+        {
+          "id": "opt-4",
+          "text": "PVST+"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 5.3.4\n\nThe RSTP edge port concept corresponds to the PVST+ PortFast feature. An edge port connects to an end station and assumes that the switch port does not connect to another switch. RSTP edge ports should immediately transition to the forwarding state, thereby skipping the time-consuming 802.1D listening and learning port states. PVST+ is the default spanning-tree configuration for a Cisco Catalyst switch. The bridge ID (BID) is used to determine the root bridge on a network and includes the bridge priority, the extended system ID, and the MAC address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q7",
+      "checkpointId": "mod-05",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three port states are used by Rapid PVST+? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "listening"
+        },
+        {
+          "id": "opt-1",
+          "text": "blocking"
+        },
+        {
+          "id": "opt-2",
+          "text": "trunking"
+        },
+        {
+          "id": "opt-3",
+          "text": "learning"
+        },
+        {
+          "id": "opt-4",
+          "text": "forwarding"
+        },
+        {
+          "id": "opt-5",
+          "text": "discarding"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3",
+        "opt-4",
+        "opt-5"
+      ],
+      "explanation": {
+        "text": "Topic 5.3.3\n\nThe Rapid PVST+ port states are discarding, learning, and forwarding.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q8",
+      "checkpointId": "mod-05",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When PVST is running over a switched network, which port state can participate in BPDU frame forwarding based on BPDUs received, but does not forward data frames?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "disabled"
+        },
+        {
+          "id": "opt-1",
+          "text": "forwarding"
+        },
+        {
+          "id": "opt-2",
+          "text": "listening"
+        },
+        {
+          "id": "opt-3",
+          "text": "blocking"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.10\n\nPorts in the blocking state are nondesignated ports and do not participate in frame forwarding. Ports in the listening state can participate in BPDU frame forwarding according to received BPDU frames, but do not forward data frames. Ports in the forwarding state forward data frames and send and receive BPDU frames. Ports in the disabled state are administratively disabled.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q9",
+      "checkpointId": "mod-05",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which STP port role is adopted by a switch port if there is no other port with a lower cost to the root bridge?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "designated port"
+        },
+        {
+          "id": "opt-1",
+          "text": "alternate"
+        },
+        {
+          "id": "opt-2",
+          "text": "disabled port"
+        },
+        {
+          "id": "opt-3",
+          "text": "root port"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.5\n\nThe root port is the port with the lowest cost to reach the root bridge.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q10",
+      "checkpointId": "mod-05",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two statements describe a switch port that is configured with PortFast? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The switch port immediately transitions from the listening to the forwarding state."
+        },
+        {
+          "id": "opt-1",
+          "text": "The switch port immediately transitions from blocking to the forwarding state."
+        },
+        {
+          "id": "opt-2",
+          "text": "The switch port sends DHCP requests before transitioning to the forwarding state."
+        },
+        {
+          "id": "opt-3",
+          "text": "The switch port immediately processes any BPDUs before transitioning to the forwarding state."
+        },
+        {
+          "id": "opt-4",
+          "text": "The switch port should never receive BPDUs."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 5.3.4\n\nA port that is configured with PortFast will immediately transition from blocking to the forwarding state. PortFast should only be configured on switch ports that support end devices, so no BPDUs should ever be received through a port that is configured with PortFast. Configuring a port with PortFast supports DHCP because PortFast will speed up the transition from blocking to forwarding. Without PortFast, an end device may begin to issue DHCP requests before the port has transitioned to the forwarding state.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q11",
+      "checkpointId": "mod-05",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is one way to correct a spanning tree failure?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Replace the cables on failed STP links."
+        },
+        {
+          "id": "opt-1",
+          "text": "Manually remove redundant links in the switched network."
+        },
+        {
+          "id": "opt-2",
+          "text": "Insert redundant links to replace the failed STP links."
+        },
+        {
+          "id": "opt-3",
+          "text": "Replace all instances of STP with RSTP."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 5.1.4\n\nAn action that can be taken when there is a spanning tree failure in a Layer 2 network is to remove all redundant links in the failed segment of the network. This will eliminate the loops in the topology allowing for a normalization of the traffic and CPU loads. The next step would be to investigate the failure of STP on the redundant links and fix these issues prior to restoring these links.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q12",
+      "checkpointId": "mod-05",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What additional information is contained in the 12-bit extended system ID of a BPDU?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "port ID"
+        },
+        {
+          "id": "opt-1",
+          "text": "MAC address"
+        },
+        {
+          "id": "opt-2",
+          "text": "IP address"
+        },
+        {
+          "id": "opt-3",
+          "text": "VLAN ID"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.1\n\nThe BPDU has three fields; the bridge priority, the extended system ID, and the MAC address. The extended system ID contains 12 bits that identify the VLAN ID.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q13",
+      "checkpointId": "mod-05",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An administrator is troubleshooting a switch and wants to verify if it is a root bridge. What command can be used to do this?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "show spanning-tree"
+        },
+        {
+          "id": "opt-1",
+          "text": "show running-config"
+        },
+        {
+          "id": "opt-2",
+          "text": "show vlan"
+        },
+        {
+          "id": "opt-3",
+          "text": "show startup-config"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.2\n\nOf all the commands that are listed, only the correct option, show spanning-tree, displays STP root bridge information.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q14",
+      "checkpointId": "mod-05",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is an accurate description of redundancy?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "designing a network to use multiple virtual devices to ensure that all traffic uses the best path through the internetwork"
+        },
+        {
+          "id": "opt-1",
+          "text": "configuring a router with a complete MAC address database to ensure that all frames can be forwarded to the correct destination"
+        },
+        {
+          "id": "opt-2",
+          "text": "designing a network to use multiple paths between switches to ensure there is no single point of failure"
+        },
+        {
+          "id": "opt-3",
+          "text": "configuring a switch with proper security to ensure that all traffic forwarded through an interface is filtered"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 5.1.1\n\nRedundancy attempts to remove any single point of failure in a network by using multiple physically cabled paths between switches in the network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q15",
+      "checkpointId": "mod-05",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three components are combined to form a bridge ID? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Bridge priority"
+        },
+        {
+          "id": "opt-1",
+          "text": "Cost"
+        },
+        {
+          "id": "opt-2",
+          "text": "Extended system ID"
+        },
+        {
+          "id": "opt-3",
+          "text": "IP address"
+        },
+        {
+          "id": "opt-4",
+          "text": "MAC address"
+        },
+        {
+          "id": "opt-5",
+          "text": "Port ID"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-2",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.1\n\nThe three components that are combined to form a bridge ID are bridge priority, extended system ID, and MAC address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q16",
+      "checkpointId": "mod-05",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is an advantage of PVST+?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "PVST+ optimizes performance on the network through automatic selection of the root bridge."
+        },
+        {
+          "id": "opt-1",
+          "text": "PVST+ optimizes performance on the network through load sharing using multiple root bridges."
+        },
+        {
+          "id": "opt-2",
+          "text": "PVST+ reduces bandwidth consumption compared to traditional implementations of STP that use CST."
+        },
+        {
+          "id": "opt-3",
+          "text": "PVST+ requires fewer CPU cycles for all the switches in the network."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.11\n\nPVST+ results in optimum load balancing. However, this is accomplished by manually configuring switches to be elected as root bridges for different VLANs on the network. The root bridges are not automatically selected. Furthermore, having spanning tree instances for each VLAN actually consumes more bandwidth, and it increases the CPU cycles for all the switches in the network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q17",
+      "checkpointId": "mod-05",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "In which two port states does a switch learn MAC addresses and process BPDUs in a PVST network? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Blocking"
+        },
+        {
+          "id": "opt-1",
+          "text": "Disabled"
+        },
+        {
+          "id": "opt-2",
+          "text": "Forwarding"
+        },
+        {
+          "id": "opt-3",
+          "text": "Learning"
+        },
+        {
+          "id": "opt-4",
+          "text": "Listening"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.10\n\nSwitches learn MAC addresses at the learning and forwarding port states. They receive and process BPDUs at the blocking, listening, learning, and forwarding port states.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q18",
+      "checkpointId": "mod-05",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What two features does Spanning Tree Protocol (STP) provide to ensure proper network operations? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Implementing VLANs to contain broadcasts"
+        },
+        {
+          "id": "opt-1",
+          "text": "Link-state dynamic routing that provides redundant routes"
+        },
+        {
+          "id": "opt-2",
+          "text": "Redundant links between Layer 2 switches"
+        },
+        {
+          "id": "opt-3",
+          "text": "Removing single points of failure with multiple Layer 2 switches"
+        },
+        {
+          "id": "opt-4",
+          "text": "Static default routes"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 5.1.1\n\nSpanning Tree Protocol (STP) is required to ensure correct network operation when designing a network with multiple interconnected Layer 2 switches or using redundant links to eliminate single points of failure between Layer 2 switches. Routing is a Layer 3 function and does not relate to STP. VLANs do reduce the number of broadcast domains but relate to Layer 3 subnets, not STP.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q19",
+      "checkpointId": "mod-05",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which PVST+ feature ensures that configured switch edge ports do not cause Layer 2 loops if a port is mistakenly connected to another switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "BPDU guard"
+        },
+        {
+          "id": "opt-1",
+          "text": "Extended system ID"
+        },
+        {
+          "id": "opt-2",
+          "text": "PortFast"
+        },
+        {
+          "id": "opt-3",
+          "text": "PVST+"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 5.3.4\n\nIf switch access ports are configured as edge ports using PortFast, BPDUs should never be received on those ports. Cisco switches support a feature called BPDU guard. When it is enabled, BPDU guard will put an edge port in an error-disabled state if a BPDU is received by the port. This will prevent a Layer 2 loop occurring.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q20",
+      "checkpointId": "mod-05",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is an advantage of using STP in a LAN?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It combines multiple switch trunk links into a logical port channel link to increase bandwidth."
+        },
+        {
+          "id": "opt-1",
+          "text": "It decreases the size of the failure domain."
+        },
+        {
+          "id": "opt-2",
+          "text": "It provides firewall services to protect the LAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "It temporarily disables redundant paths to stop Layer 2 loops."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 5.1.2\n\nSTP allows redundant physical connections between Layer 2 devices without creating Layer 2 loops by disabling ports that could create a loop.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod05-q21",
+      "checkpointId": "mod-05",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two statements regarding a PortFast enabled switch port are true? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The port immediately transitions from blocking to forwarding state."
+        },
+        {
+          "id": "opt-1",
+          "text": "The port immediately transitions from listening to forwarding state."
+        },
+        {
+          "id": "opt-2",
+          "text": "The port immediately processes any BPDUs before transitioning to the forwarding state."
+        },
+        {
+          "id": "opt-3",
+          "text": "The port sends DHCP requests before transitioning to the forwarding state."
+        },
+        {
+          "id": "opt-4",
+          "text": "The port should never receive BPDUs."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 5.3.4\n\nPortFast-enabled ports immediately transition from blocking to forwarding state. PortFast should be enabled only on access ports connecting end devices. No BPDUs should ever be received through a port that is configured with PortFast.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

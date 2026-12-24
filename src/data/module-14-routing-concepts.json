@@ -1,0 +1,974 @@
+{
+  "id": "mod-14",
+  "slug": "mod14",
+  "category": "module",
+  "order": 21,
+  "moduleRange": "Module 14 • 14.6.2",
+  "title": "Routing Concepts",
+  "sourceUrl": "https://itexamanswers.net/14-6-2-module-quiz-routing-concepts-answers.html",
+  "questionCount": 23,
+  "questions": [
+    {
+      "id": "mod14-q1",
+      "checkpointId": "mod-14",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which feature on a Cisco router permits the forwarding of traffic for which there is no specific route?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "next-hop"
+        },
+        {
+          "id": "opt-1",
+          "text": "gateway of last resort"
+        },
+        {
+          "id": "opt-2",
+          "text": "outgoing interface"
+        },
+        {
+          "id": "opt-3",
+          "text": "route source"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.6\n\nA default static route is used as a gateway of last resort to forward unknown destination traffic to a next hop/exit interface. The next-hop or exit interface is the destination to send traffic to on a network after the traffic is matched in a router. The route source is the location a route was learned from.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q2",
+      "checkpointId": "mod-14",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three advantages are provided by static routing? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Static routing does no advertise over the network, thus providing better security."
+        },
+        {
+          "id": "opt-1",
+          "text": "No intervention is required to maintain changing route information."
+        },
+        {
+          "id": "opt-2",
+          "text": "Static routes scale well as the network grows."
+        },
+        {
+          "id": "opt-3",
+          "text": "The path a static route uses to send data is known."
+        },
+        {
+          "id": "opt-4",
+          "text": "Configuration of static routes is error-free."
+        },
+        {
+          "id": "opt-5",
+          "text": "Static routing typically uses less network bandwidth and fewer CPU operations than dynamic routing does."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3",
+        "opt-5"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.1\n\nStatic routes are prone to errors from incorrect configuration by the administrator. They do not scale well, because the routes must be manually reconfigured to accommodate a growing network. Intervention is required each time a route change is necessary. They do provide better security, use less bandwidth, and provide a known path to the destination.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q3",
+      "checkpointId": "mod-14",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two functions of dynamic routing protocols? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "to discover the network"
+        },
+        {
+          "id": "opt-1",
+          "text": "to avoid exposing network information"
+        },
+        {
+          "id": "opt-2",
+          "text": "to assure low router overhead"
+        },
+        {
+          "id": "opt-3",
+          "text": "to choose the path that is specified by the administrator"
+        },
+        {
+          "id": "opt-4",
+          "text": "to maintain routing tables"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.7\n\nDynamic routing protocols exist to discover the network, maintain routing tables, and calculate the best path. Having low levels of routing overhead, using the path specified by the administrator, and avoiding the exposure of network information are functions of static routing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q4",
+      "checkpointId": "mod-14",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is an advantage of using dynamic routing protocols instead of static routing?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "fewer router resource overhead requirements"
+        },
+        {
+          "id": "opt-1",
+          "text": "easier to implement"
+        },
+        {
+          "id": "opt-2",
+          "text": "more secure in controlling routing updates"
+        },
+        {
+          "id": "opt-3",
+          "text": "ability to actively search for new routes if the current path becomes unavailable"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.7\n\nDynamic routing has the ability to search and find a new best path if the current path is no longer available. The other options are actually the advantages of static routing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q5",
+      "checkpointId": "mod-14",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which value represents the \"trustworthiness\" of a route and is used to determine which route to install into the routing table when there are multiple routes toward the same destination?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "outgoing interface"
+        },
+        {
+          "id": "opt-1",
+          "text": "routing protocol"
+        },
+        {
+          "id": "opt-2",
+          "text": "metric"
+        },
+        {
+          "id": "opt-3",
+          "text": "administrative distance"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.12\n\nThe administrative distance represents the trustworthiness of a particular route. The lower an administrative distance, the more trustworthy the learned route is. When a router learns multiple routes toward the same destination, the router uses the administrative distance value to determine which route to place into the routing table. A metric is used by a routing protocol to compare routes received from the routing protocol. An exit interface is the interface used to send a packet in the direction of the destination network. A routing protocol is used to exchange routing updates between two or more adjacent routers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q6",
+      "checkpointId": "mod-14",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which packet-forwarding method does a router use to make switching decisions when it is using a forwarding information base and an adjacency table?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "fast switching"
+        },
+        {
+          "id": "opt-1",
+          "text": "process switching"
+        },
+        {
+          "id": "opt-2",
+          "text": "Cisco Express Forwarding"
+        },
+        {
+          "id": "opt-3",
+          "text": "flow process"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.2.3\n\nCisco Express Forwarding (CEF) is the fastest and preferred switching method. It uses a FIB and an adjacency table to perform the task of packet switching. These data structures change with the topology.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q7",
+      "checkpointId": "mod-14",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of route would typically be used on a border router so that devices inside the company could access the Internet?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "static"
+        },
+        {
+          "id": "opt-1",
+          "text": "directly connected"
+        },
+        {
+          "id": "opt-2",
+          "text": "summary"
+        },
+        {
+          "id": "opt-3",
+          "text": "default"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.9\n\nA default route is commonly used on the edge router of a company to connect to an ISP. A default route is a specialized static route that uses the network number and mask of all 0s (0.0.0.0 0.0.0.0). For this reason, it is sometimes known as a quad zero route.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q8",
+      "checkpointId": "mod-14",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two functions of a router? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It provides segmentation at Layer 2."
+        },
+        {
+          "id": "opt-1",
+          "text": "A router connects multiple IP networks."
+        },
+        {
+          "id": "opt-2",
+          "text": "It determines the best path to send packets."
+        },
+        {
+          "id": "opt-3",
+          "text": "It builds a routing table based on ARP requests."
+        },
+        {
+          "id": "opt-4",
+          "text": "It controls the flow of data via the use of Layer 2 addresses."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.1\n\nRouters connect multiple networks, determine the best path to send packets, and forward packets based on a destination IP address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q9",
+      "checkpointId": "mod-14",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When a router learns that multiple paths are available to a destination network from the same routing protocol, which factor is considered by a router to choose the best path to forward a packet?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "the reliability value of the neighboring routers"
+        },
+        {
+          "id": "opt-1",
+          "text": "the fastest bandwidth of exiting interfaces"
+        },
+        {
+          "id": "opt-2",
+          "text": "the lowest metric"
+        },
+        {
+          "id": "opt-3",
+          "text": "the order of paths on the routing table"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.4\n\nWhen a router learns that multiple paths are available to a destination network from the same routing protocol, the route with the lowest metric is put into the routing table to forward packets toward that network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q10",
+      "checkpointId": "mod-14",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two route source codes are automatically created within a routing table whenever a router interface is configured with an IP address and activated? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "D"
+        },
+        {
+          "id": "opt-1",
+          "text": "S"
+        },
+        {
+          "id": "opt-2",
+          "text": "C"
+        },
+        {
+          "id": "opt-3",
+          "text": "L"
+        },
+        {
+          "id": "opt-4",
+          "text": "O"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.4\n\nDirectly connected and local routes are automatically created whenever an interface is configured with an IP address and activated.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q11",
+      "checkpointId": "mod-14",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The output of the show ip route command contains the following entry:\n\nWhat value is indicated by the 1 in the [1/0] portion of the output?",
+      "promptCodeBlocks": [
+        "S 10.2.0.0 [1/0] via 172.16.2.2."
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "metric"
+        },
+        {
+          "id": "opt-1",
+          "text": "interface ID through which the network can be reached"
+        },
+        {
+          "id": "opt-2",
+          "text": "number of hops"
+        },
+        {
+          "id": "opt-3",
+          "text": "administrative distance"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.3\n\nIn the routing table entry, S 10.2.0.0 [1/0] via 172.16.2.2, the numbers inside the bracket indicate the administrative distance and metric respectively.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q12",
+      "checkpointId": "mod-14",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of static route creates a gateway of last resort?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "summary static route"
+        },
+        {
+          "id": "opt-1",
+          "text": "standard static route"
+        },
+        {
+          "id": "opt-2",
+          "text": "floating static route"
+        },
+        {
+          "id": "opt-3",
+          "text": "default static route"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.9\n\nThere are four basic types of static routes. Floating static routes are backup routes that are placed into the routing table if a primary route is lost. A summary static route aggregates several routes into one, reducing the size of the routing table. Standard static routes are entered manually into the routing table. Default static routes create a gateway of last resort.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q13",
+      "checkpointId": "mod-14",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two common types of static routes in routing tables? (Choose two)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a static route converted from a route that is learned through a dynamic routing protocol"
+        },
+        {
+          "id": "opt-1",
+          "text": "a static route to a specific network"
+        },
+        {
+          "id": "opt-2",
+          "text": "a default static route"
+        },
+        {
+          "id": "opt-3",
+          "text": "a static route shared between two neighboring routers"
+        },
+        {
+          "id": "opt-4",
+          "text": "a built-in static route by IOS"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.1\n\nThere are two common types of static routes in a routing table, namely, a static route to a specific network and a default static route. A static route configured on a router can be distributed by the router to other neighboring routers. However, the distributed static route will be a little different in the routing table on neighboring routers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q14",
+      "checkpointId": "mod-14",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two reasons why an administrator might choose to use static routing rather than dynamic routing? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Static routing uses less router processing and bandwidth."
+        },
+        {
+          "id": "opt-1",
+          "text": "Static routing is easier to maintain in large networks."
+        },
+        {
+          "id": "opt-2",
+          "text": "Static routing does not require complete knowledge of the whole network."
+        },
+        {
+          "id": "opt-3",
+          "text": "Static routing is more secure."
+        },
+        {
+          "id": "opt-4",
+          "text": "Static routing is more scalable."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.1\n\nBecause static routes must be created and changed manually, they require a larger investment of administrative time and do not scale easily. Static routes do not require additional CPU cycles to calculate and advertise routes, and they provide more security because they are not advertised over the network. Proper implementation of static routes requires the administrator to have a complete understanding of the network topology.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q15",
+      "checkpointId": "mod-14",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What address and prefix length is used when configuring an IPv6 default static route?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "::1/128"
+        },
+        {
+          "id": "opt-1",
+          "text": "FF02::1/8"
+        },
+        {
+          "id": "opt-2",
+          "text": "::/0"
+        },
+        {
+          "id": "opt-3",
+          "text": "0.0.0.0/0"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.9\n\nThe IPv6 address and prefix for a default static route is ::/0. This represents all zeros in the address and a prefix length of zero.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q16",
+      "checkpointId": "mod-14",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two advantages of static routing over dynamic routing? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Static routing is more secure because it does not advertise routes to other routers."
+        },
+        {
+          "id": "opt-1",
+          "text": "Static routing is relatively easy to configure for large networks."
+        },
+        {
+          "id": "opt-2",
+          "text": "Static routing requires very little knowledge of the network for correct implementation."
+        },
+        {
+          "id": "opt-3",
+          "text": "Static routing scales well with expanding networks."
+        },
+        {
+          "id": "opt-4",
+          "text": "Static routing uses fewer router resources than dynamic routing."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.1\n\nStatic routing requires a thorough understanding of the entire network for proper implementation. It can be prone to errors and does not scale well for large networks. Static routing uses fewer router resources because no computing is required for updating routes. Static routing can also be more secure because it does not advertise over the network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q17",
+      "checkpointId": "mod-14",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of route allows a router to forward packets even though its routing table contains no specific route to the destination network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "default route"
+        },
+        {
+          "id": "opt-1",
+          "text": "destination route"
+        },
+        {
+          "id": "opt-2",
+          "text": "dynamic route"
+        },
+        {
+          "id": "opt-3",
+          "text": "generic route"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.9\n\nA static default route is a catch-all route for all unmatched networks.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q18",
+      "checkpointId": "mod-14",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The network administrator configures the router with the ip route 172.16.1.0 255.255.255.0 172.16.2.2 command. How will this route appear in the routing table?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "C 172.16.1.0 [1/0] via 172.16.2.2"
+        },
+        {
+          "id": "opt-1",
+          "text": "C 172.16.1.0 is directly connected, Serial0/0"
+        },
+        {
+          "id": "opt-2",
+          "text": "S 172.16.1.0 [1/0] via 172.16.2.2"
+        },
+        {
+          "id": "opt-3",
+          "text": "S 172.16.1.0 is directly connected, Serial0/0"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.6\n\nThe route will appear in the routing with a code of S (Static).",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q19",
+      "checkpointId": "mod-14",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "R1 is configured with the ip route 10.1.0.0 255.255.0.0 g0/0/0 command. What happens if the G0/0/0 interface goes down?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The manually configured route remains in the routing table."
+        },
+        {
+          "id": "opt-1",
+          "text": "The router polls neighbors for a replacement route."
+        },
+        {
+          "id": "opt-2",
+          "text": "The router redirects the static route to a backup interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "The static route is removed from the routing table."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.6.1\n\nWhen the interface associated with a static route goes down, the router will remove the route because it is no longer valid.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q20",
+      "checkpointId": "mod-14",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What static route identifies the gateway IP address to which the router sends all IP packets for which it does not have a learned route?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Default static route"
+        },
+        {
+          "id": "opt-1",
+          "text": "Floating static route"
+        },
+        {
+          "id": "opt-2",
+          "text": "Generic static route"
+        },
+        {
+          "id": "opt-3",
+          "text": "Summary static route"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.9\n\nA default static route is a route that matches all packets. It identifies the gateway IP address to which the router sends all IP packets for which it does not have a learned or static route. A default static route is simply a static route with 0.0.0.0/0 as the destination IPv4 address or ::/0 for IPv6. Configuring a default static route creates a gateway of last resort.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q21",
+      "checkpointId": "mod-14",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "On which type of network would a dynamic routing protocol be implemented in?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "On a home network router with wireless clients."
+        },
+        {
+          "id": "opt-1",
+          "text": "On a network that commonly experiences topology changes."
+        },
+        {
+          "id": "opt-2",
+          "text": "On a small two router network."
+        },
+        {
+          "id": "opt-3",
+          "text": "On a stub network connecting to a provider."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.1\n\nDynamic routing protocols consume more router resources, are suitable for larger networks, and are more useful on networks that are growing and changing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q22",
+      "checkpointId": "mod-14",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which value in a routing table is used to compare routes received from a routing protocol?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "administrative distance"
+        },
+        {
+          "id": "opt-1",
+          "text": "metric"
+        },
+        {
+          "id": "opt-2",
+          "text": "outgoing interface"
+        },
+        {
+          "id": "opt-3",
+          "text": "routing protocol"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 14.5.4\n\nA metric is used by a routing protocol to compare routes received from the routing protocol. An exit interface is the interface used to send a packet in the direction of the destination network. A routing protocol is used to exchange routing updates between two or more adjacent routers. The administrative distance represents the trustworthiness of a particular route. The lower an administrative distance, the more trustworthy the learned route is. When a router learns multiple routes toward the same destination, the router uses the administrative distance value to determine which route to place into the routing table.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod14-q23",
+      "checkpointId": "mod-14",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator configures the G0/0/0 interface with the ip address 10.1.1.0 255.255.255.0 command. However, when the administrator issues the show ip route command, the routing table does not show the directly connected network. What is the possible cause of the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "No packets with a destination network of 172.16.1.0 have been sent to R1."
+        },
+        {
+          "id": "opt-1",
+          "text": "The configuration needs to be saved first."
+        },
+        {
+          "id": "opt-2",
+          "text": "The G0/0/0 interface has not been activated."
+        },
+        {
+          "id": "opt-3",
+          "text": "The subnet mask is incorrect for the IPv4 address."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.4\n\nA directly connected network will be added to the routing table when these three conditions are met: (1) the interface is configured with a valid IP address; (2) it is activated with the no shutdown command; and (3) it receives a carrier signal from another device that is connected to the interface. An incorrect subnet mask for an IPv4 address will not prevent its appearance in the routing table, although the error may prevent successful communications.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

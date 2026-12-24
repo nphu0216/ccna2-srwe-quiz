@@ -1,0 +1,1010 @@
+{
+  "id": "mod-06",
+  "slug": "mod06",
+  "category": "module",
+  "order": 13,
+  "moduleRange": "Module 6 • 6.4.4",
+  "title": "EtherChannel",
+  "sourceUrl": "https://itexamanswers.net/6-4-4-module-quiz-etherchannel-answers.html",
+  "questionCount": 23,
+  "questions": [
+    {
+      "id": "mod06-q1",
+      "checkpointId": "mod-06",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An EtherChannel link using LACP was formed between two switches, S1 and S2. While verifying the configuration, which mode combination could be utilized on both switches?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "S1-passive and S2-passive"
+        },
+        {
+          "id": "opt-1",
+          "text": "S1-on and S2-active"
+        },
+        {
+          "id": "opt-2",
+          "text": "S1-on and S2-passive"
+        },
+        {
+          "id": "opt-3",
+          "text": "S1-passive and S2-active"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.9\n\nAn EtherChannel link will be formed using LACP when both switches are in on mode or in active mode, or when one of them is in passive mode and the other is in active mode.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q2",
+      "checkpointId": "mod-06",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When a range of ports is being configured for EtherChannel, which mode will configure PAgP so that it initiates the EtherChannel negotiation?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "active"
+        },
+        {
+          "id": "opt-1",
+          "text": "desirable"
+        },
+        {
+          "id": "opt-2",
+          "text": "passive"
+        },
+        {
+          "id": "opt-3",
+          "text": "auto"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.6\n\nThe command channel-group mode active enables LACP unconditionally, and the command channel-group mode passive enables LACP only if the port receives an LACP packet from another device. The command channel-group mode desirable enables PAgP unconditionally, and the command channel-group mode auto enables PAgP only if the port receives a PAgP packet from another device.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q3",
+      "checkpointId": "mod-06",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three interface parameters must match for an EtherChannel to form? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "PortFast mode"
+        },
+        {
+          "id": "opt-1",
+          "text": "spanning-tree state"
+        },
+        {
+          "id": "opt-2",
+          "text": "allowed VLANs"
+        },
+        {
+          "id": "opt-3",
+          "text": "native VLAN"
+        },
+        {
+          "id": "opt-4",
+          "text": "EtherChannel mode"
+        },
+        {
+          "id": "opt-5",
+          "text": "trunking mode"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3",
+        "opt-5"
+      ],
+      "explanation": {
+        "text": "Topic 6.2.1\n\nThere are some EtherChannel modes that can be different and an EtherChannel will form, such as auto/desirable and active/passive. A port that is currently in the spanning tree blocking mode or has been configured for PortFast can still be used to form an EtherChannel.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q4",
+      "checkpointId": "mod-06",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "What are three advantages of using EtherChannel technology? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Configuration tasks can be done on the EtherChannel interface."
+        },
+        {
+          "id": "opt-1",
+          "text": "A spanning tree recalculation is not required when a single link within the channel goes down."
+        },
+        {
+          "id": "opt-2",
+          "text": "The Spanning Tree Protocol shuts down the unused interfaces in the bundle to avoid loops."
+        },
+        {
+          "id": "opt-3",
+          "text": "There is no need to upgrade links to faster connections to increase bandwidth."
+        },
+        {
+          "id": "opt-4",
+          "text": "EtherChannel uses multiple logical links to provide redundancy."
+        },
+        {
+          "id": "opt-5",
+          "text": "Load balancing is not needed with EtherChannel."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.3\n\nMost configuration tasks can be done on the EtherChannel interface, rather than on individual ports. Existing ports can be used, eliminating the need to upgrade ports to faster speeds. Spanning Tree Protocol runs on EtherChannel links in the same manner as it does on regular links, but it does not recalculate when an individual link within the channel goes down. EtherChannel also supports load balancing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q5",
+      "checkpointId": "mod-06",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is configuring an EtherChannel link between two physical ports on a switch. Which statement describes the result when one of the physical ports fails?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "An STP recalculation is needed."
+        },
+        {
+          "id": "opt-1",
+          "text": "The EtherChannel link fails."
+        },
+        {
+          "id": "opt-2",
+          "text": "The EtherChannel stops transmitting data until it is restarted."
+        },
+        {
+          "id": "opt-3",
+          "text": "The EtherChannel continues transmitting data with reduced bandwidth."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.3\n\nAn EtherChannel is seen as one logical connection. The loss of one physical link within the channel does not create a change in the topology and therefore a spanning tree recalculation is not required. When one of the member ports in the EtherChannel fails, the EtherChannel link remains functional, although its overall throughput decreases because of a lost link within the EtherChannel.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q6",
+      "checkpointId": "mod-06",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When EtherChannel is implemented, multiple physical interfaces are bundled into which type of logical connection?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "port channel"
+        },
+        {
+          "id": "opt-1",
+          "text": "loopback"
+        },
+        {
+          "id": "opt-2",
+          "text": "VLAN interface"
+        },
+        {
+          "id": "opt-3",
+          "text": "interface range"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.2\n\nWhen EtherChannel is being configured, the first step is to specify what physical ports will be used in an EtherChannel group. The second step is to create the logical EtherChannel port channel interface which contains the group of physical interfaces.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q7",
+      "checkpointId": "mod-06",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When a range of ports is being configured for EtherChannel by the use of PAgP, which mode will form the bundled channel only if the port receives PAgP packets from another device?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "desirable"
+        },
+        {
+          "id": "opt-1",
+          "text": "active"
+        },
+        {
+          "id": "opt-2",
+          "text": "auto"
+        },
+        {
+          "id": "opt-3",
+          "text": "passive"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.6\n\nThe command channel-group mode active enables LACP unconditionally, and the command channel-group mode passive enables LACP only if the port receives an LACP packet from another device. The command channel-group mode desirable enables PAgP unconditionally, and the command channel-group mode auto enables PAgP only if the port receives a PAgP packet from another device.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q8",
+      "checkpointId": "mod-06",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two load balancing methods can be implemented with EtherChannel technology? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "source IP to destination IP"
+        },
+        {
+          "id": "opt-1",
+          "text": "source MAC to destination MAC"
+        },
+        {
+          "id": "opt-2",
+          "text": "destination IP to destination MAC"
+        },
+        {
+          "id": "opt-3",
+          "text": "destination MAC to source MAC"
+        },
+        {
+          "id": "opt-4",
+          "text": "destination IP to source IP"
+        },
+        {
+          "id": "opt-5",
+          "text": "destination MAC to destination IP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.3\n\nSource MAC to destination MAC load balancing and source IP to destination IP load balancing are two implementation methods used in EtherChannel technology.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q9",
+      "checkpointId": "mod-06",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which function is provided by EtherChannel?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "enabling traffic from multiple VLANs to travel over a single Layer 2 link"
+        },
+        {
+          "id": "opt-1",
+          "text": "spreading traffic across multiple physical WAN links"
+        },
+        {
+          "id": "opt-2",
+          "text": "dividing the bandwidth of a single link into separate time slots"
+        },
+        {
+          "id": "opt-3",
+          "text": "creating one logical link by using multiple physical links between two LAN switches"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.1\n\nEtherChannel technology allows the grouping, or aggregating, of several Fast Ethernet or Gigabit switch ports into one logical channel.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q10",
+      "checkpointId": "mod-06",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement is true about EtherChannel technology?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "All configuration tasks must be done on the individual ports in the EtherChannel link."
+        },
+        {
+          "id": "opt-1",
+          "text": "STP does not run on redundant EtherChannel links."
+        },
+        {
+          "id": "opt-2",
+          "text": "EtherChannel uses existing switch ports."
+        },
+        {
+          "id": "opt-3",
+          "text": "Links must be upgraded to support EtherChannel."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.3\n\nEtherChannel relies on existing switch ports, so there is no need to upgrade the links. Some configuration tasks are done on individual ports and some configuration tasks are done on the EtherChannel group. STP operates on EtherChannel in the same manner as it does on other redundant links.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q11",
+      "checkpointId": "mod-06",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two mode combinations would result in the successful negotiation of an EtherChannel? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "active; on"
+        },
+        {
+          "id": "opt-1",
+          "text": "passive; auto"
+        },
+        {
+          "id": "opt-2",
+          "text": "desirable; desirable"
+        },
+        {
+          "id": "opt-3",
+          "text": "desirable; active"
+        },
+        {
+          "id": "opt-4",
+          "text": "active; passive"
+        },
+        {
+          "id": "opt-5",
+          "text": "auto; auto"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.9\n\nThe combinations of modes that will form an EtherChannel are as follows: on/on, active/passive, active/active, desirable/auto, and desirable/desirable.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q12",
+      "checkpointId": "mod-06",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two protocols are link aggregation protocols? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "EtherChannel"
+        },
+        {
+          "id": "opt-1",
+          "text": "STP"
+        },
+        {
+          "id": "opt-2",
+          "text": "PAgP"
+        },
+        {
+          "id": "opt-3",
+          "text": "802.3ad"
+        },
+        {
+          "id": "opt-4",
+          "text": "RSTP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.5\n\nThe two protocols that can be used to form an EtherChannel are PAgP (Cisco proprietary) and LACP, also know as IEEE 802.3ad. STP (Spanning Tree Protocol) or RSTP (Rapid Spanning Tree Protocol) is used to avoid loops in a Layer 2 network. EtherChannel is the term that describes the bundling of two or more links that are treated as a single link for spanning tree and configuration.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q13",
+      "checkpointId": "mod-06",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When a range of ports is being configured for EtherChannel, which mode will configure LACP so that it initiates the EtherChannel negotiation?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "active"
+        },
+        {
+          "id": "opt-1",
+          "text": "auto"
+        },
+        {
+          "id": "opt-2",
+          "text": "desirable"
+        },
+        {
+          "id": "opt-3",
+          "text": "passive"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.8\n\nThe command channel-group mode active enables LACP unconditionally, and the command channel-group mode passive enables LACP only if the port receives an LACP packet from another device. The command channel-group mode desirable enables PAgP unconditionally, and the command channel-group mode auto enables PAgP only if the port receives a PAgP packet from another device.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q14",
+      "checkpointId": "mod-06",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What will happen if a network administrator puts a port that is part of an EtherChannel bundle into a different VLAN than the other ports in that bundle?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The EtherChannel will fail."
+        },
+        {
+          "id": "opt-1",
+          "text": "The EtherChannel bundle will stay up if the ports were configured with no negotiation between the switches to form the EtherChannel."
+        },
+        {
+          "id": "opt-2",
+          "text": "The EtherChannel bundle will stay up if either PAgP or LACP is used."
+        },
+        {
+          "id": "opt-3",
+          "text": "The EtherChannel bundle will stay up only if LACP is used."
+        },
+        {
+          "id": "opt-4",
+          "text": "The EtherChannel bundle will stay up only if PAgP is used."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 6.2.1\n\nAll ports in an EtherChannel bundle must either be trunk ports or be access ports in the same VLAN. If VLAN pruning is enabled on the trunk, the allowed VLANs must be the same on both sides of the EtherChannel.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q15",
+      "checkpointId": "mod-06",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When a range of ports is being configured for EtherChannel, which mode will configure LACP on a port only if the port receives LACP packets from another device?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "auto"
+        },
+        {
+          "id": "opt-1",
+          "text": "passive"
+        },
+        {
+          "id": "opt-2",
+          "text": "desirable"
+        },
+        {
+          "id": "opt-3",
+          "text": "active"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.8\n\nThe command channel-group mode active enables LACP unconditionally, and the command channel-group mode passive enables LACP only if the port receives an LACP packet from another device. The command channel-group mode desirable enables PAgP unconditionally, and the command channel-group mode auto enables PAgP only if the port receives a PAgP packet from another device.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q16",
+      "checkpointId": "mod-06",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "There has been an increase in network traffic between two Catalyst 2960 switches, and their FastEthernet trunk link has reached its capacity. How can traffic flow be improved?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Add routers between the switches to create additional broadcast domains."
+        },
+        {
+          "id": "opt-1",
+          "text": "Bundle physical ports using EtherChannel."
+        },
+        {
+          "id": "opt-2",
+          "text": "Configure smaller VLANs to decrease the size of the collision domain."
+        },
+        {
+          "id": "opt-3",
+          "text": "Increase the speed of the ports using the bandwidth command."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.1\n\nIncreasing the link speed does not scale very well. Adding more VLANs will not reduce the amount of traffic that is flowing across the link. Inserting a router between the switches will not improve congestion.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q17",
+      "checkpointId": "mod-06",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement is true regarding the use of PAgP to create EtherChannels?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It increases the number of ports that are participating in spanning tree."
+        },
+        {
+          "id": "opt-1",
+          "text": "It is Cisco proprietary."
+        },
+        {
+          "id": "opt-2",
+          "text": "It mandates that an even number of ports (2, 4, 6, etc.) be used for aggregation."
+        },
+        {
+          "id": "opt-3",
+          "text": "It requires full duplex."
+        },
+        {
+          "id": "opt-4",
+          "text": "It requires more physical links than LACP does"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.6\n\nPAgP is used to automatically aggregate multiple ports into an EtherChannel bundle, but it works only between Cisco devices. LACP can be used for the same purpose between Cisco and non-Cisco devices. PAgP must have the same duplex mode at both ends and can use two ports or more. The number of ports depends on the switch platform or module. An EtherChannel aggregated link is seen as one port by the spanning tree algorithm.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q18",
+      "checkpointId": "mod-06",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which combination of channel-group modes will establish an EtherChannel?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Switch 1 set to auto; switch 2 set to auto."
+        },
+        {
+          "id": "opt-1",
+          "text": "Switch 1 set to auto; switch 2 set to on."
+        },
+        {
+          "id": "opt-2",
+          "text": "Switch 1 set to desirable; switch 2 set to desirable."
+        },
+        {
+          "id": "opt-3",
+          "text": "Switch 1 set to on; switch 2 set to desirable."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.7\n\nSwitch 1 and switch 2 will establish an EtherChannel if both sides are set to desirable, because both sides will negotiate the link. A channel can also be established if both sides are set to on, or if one side is set to auto and the other to desirable. Setting one switch to on will prevent that switch from negotiating the formation of an EtherChannel bundle.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q19",
+      "checkpointId": "mod-06",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which interface configuration command will enable the port to initiate an LACP EtherChannel?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "channel-group mode active"
+        },
+        {
+          "id": "opt-1",
+          "text": "channel-group mode auto"
+        },
+        {
+          "id": "opt-2",
+          "text": "channel-group mode desirable"
+        },
+        {
+          "id": "opt-3",
+          "text": "channel-group mode on"
+        },
+        {
+          "id": "opt-4",
+          "text": "channel-group mode passive"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.8\n\nThe channel-group mode active command enables LACP unconditionally, and the channel-group mode passive command enables LACP only if the port receives an LACP packet from another device. The channel-group mode desirable command enables PAgP unconditionally, and the channel-group mode auto command enables PAgP only if the port receives a PAgP packet from another device.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q20",
+      "checkpointId": "mod-06",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which interface configuration command will enable the port to establish an EtherChannel only if it receives PAgP packets from the other switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "channel-group mode active"
+        },
+        {
+          "id": "opt-1",
+          "text": "channel-group mode auto"
+        },
+        {
+          "id": "opt-2",
+          "text": "channel-group mode desirable"
+        },
+        {
+          "id": "opt-3",
+          "text": "channel-group mode on"
+        },
+        {
+          "id": "opt-4",
+          "text": "channel-group mode passive"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.6\n\nThe channel-group mode active command enables LACP unconditionally, and the channel-group mode passive command enables LACP only if the port receives an LACP packet from another device. The channel-group mode desirable command enables PAgP unconditionally, and the channel-group mode auto command enables PAgP only if the port receives a PAgP packet from another device.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q21",
+      "checkpointId": "mod-06",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement describes a characteristic of EtherChannel?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It can combine up to a maximum of 4 physical links."
+        },
+        {
+          "id": "opt-1",
+          "text": "It can bundle mixed types of 100 Mbps and 1 Gbps Ethernet links."
+        },
+        {
+          "id": "opt-2",
+          "text": "It consists of multiple parallel links between a switch and a router."
+        },
+        {
+          "id": "opt-3",
+          "text": "It is made by combining multiple physical links that are seen as one link between two switches."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.1\n\nAn EtherChannel is formed by combining multiple (same type) Ethernet physical links so they are seen and configured as one logical link. It provides an aggregated link between two switches. Currently each EtherChannel can consist of up to eight compatibly configured Ethernet ports.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q22",
+      "checkpointId": "mod-06",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two advantages of using LACP? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "LACP allows automatic formation of EtherChannel links."
+        },
+        {
+          "id": "opt-1",
+          "text": "LACP allows use of multivendor devices."
+        },
+        {
+          "id": "opt-2",
+          "text": "LACP decreases the amount of configuration that is needed on a switch for EtherChannel."
+        },
+        {
+          "id": "opt-3",
+          "text": "LACP eliminates the need for the Spanning Tree Protocol."
+        },
+        {
+          "id": "opt-4",
+          "text": "LACP increases redundancy to Layer 3 devices."
+        },
+        {
+          "id": "opt-5",
+          "text": "LACP provides a simulated environment for testing link aggregation."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 6.1.8\n\nLACP is part of an IEEE specification (802.3ad) that enables several physical ports to automatically be bundled to form a single EtherChannel logical channel. LACP allows a switch to negotiate an automatic bundle by sending LACP packets to the peer. It performs a function similar to PAgP with Cisco EtherChannel, but it can be used to facilitate EtherChannels in multivendor environments. Cisco devices support both PAgP and LACP configurations.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod06-q23",
+      "checkpointId": "mod-06",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three settings must match in order for switch ports to form an EtherChannel? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Non-trunk ports must belong to the same VLAN."
+        },
+        {
+          "id": "opt-1",
+          "text": "Port security violation settings on interconnecting ports must match."
+        },
+        {
+          "id": "opt-2",
+          "text": "The duplex settings on interconnecting ports must match."
+        },
+        {
+          "id": "opt-3",
+          "text": "The port channel group number on interconnecting switches must match."
+        },
+        {
+          "id": "opt-4",
+          "text": "The SNMP community strings must match."
+        },
+        {
+          "id": "opt-5",
+          "text": "The speed settings on interconnecting ports must match."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-2",
+        "opt-5"
+      ],
+      "explanation": {
+        "text": "Topic 6.2.1\n\nSpeed and duplex settings must match for all interfaces in an EtherChannel. All interfaces in the EtherChannel must be in the same VLAN if the ports are not configured as trunks. Any ports may be used to establish an EtherChannel. SNMP community strings and port security settings are not relevant to EtherChannel.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

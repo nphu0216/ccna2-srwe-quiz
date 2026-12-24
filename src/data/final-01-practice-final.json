@@ -1,0 +1,2378 @@
+{
+  "id": "final-practice",
+  "slug": "final-practice",
+  "category": "final",
+  "order": 6,
+  "moduleRange": "Practice Final",
+  "title": "CCNA 2 v7 – SRWEv7 Practice Final Exam",
+  "sourceUrl": "https://itexamanswers.net/ccna-2-version-7-00-srwe-practice-final-exam-answers.html",
+  "questionCount": 55,
+  "questions": [
+    {
+      "id": "final-practice-q1",
+      "checkpointId": "final-practice",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is using the router-on-a-stick method to configure inter-VLAN routing. Switch port Gi1/1 is used to connect to the router. Which command should be entered to prepare this port for the task?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Switch(config)# interface gigabitethernet 1/1\n\nSwitch(config-if)# spanning-tree vlan 1"
+        },
+        {
+          "id": "opt-1",
+          "text": "Switch(config)# interface gigabitethernet 1/1\n\nSwitch(config-if)# spanning-tree portfast"
+        },
+        {
+          "id": "opt-2",
+          "text": "Switch(config)# interface gigabitethernet 1/1\n\nSwitch(config-if)# switchport mode trunk"
+        },
+        {
+          "id": "opt-3",
+          "text": "Switch(config)# interface gigabitethernet 1/1\n\nSwitch(config-if)# switchport access vlan 1"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 4.2.2\n\nWith the router-on-a-stick method, the switch port that connects to the router must be configured as trunk mode. This can be done with the command Switch(config-if)# switchport mode trunk. The other options do not put the switch port into trunk mode.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q2",
+      "checkpointId": "final-practice",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. The configuration shows commands entered by a network administrator for inter-VLAN routing. However, host H1 cannot communicate with H2. Which part of the inter-VLAN configuration causes the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q2-1-ccna3final-1-e453dd.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2017/03/ccna3final-1.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "trunking"
+        },
+        {
+          "id": "opt-1",
+          "text": "port mode on the two switch FastEthernet ports"
+        },
+        {
+          "id": "opt-2",
+          "text": "VLAN configuration"
+        },
+        {
+          "id": "opt-3",
+          "text": "router port configuration"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 4.4.5\n\nAll Cisco switch ports are assigned to VLAN 1 by default. For VLAN implementation, ports Fa0/1 and Fa0/2 should be assigned to VLAN 10 and VLAN 20, respectively. The missing commands on S1 are as follows: switchport access vlan 10 and switchport access vlan 20 .",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q3",
+      "checkpointId": "final-practice",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Inter-VLAN communication between VLAN 10, VLAN 20, and VLAN 30 is not successful. What is the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q3-1-Inter-VLAN-communication-between-VLAN-10-VLAN-20-a98daf.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2020/06/Inter-VLAN-communication-between-VLAN-10-VLAN-20-and-VLAN-30-is-not-successful.-What-is-the-problem.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The access interfaces do not have IP addresses and each should be configured with an IP address."
+        },
+        {
+          "id": "opt-1",
+          "text": "The switch interface FastEthernet0/1 is configured as an access interface and should be configured as a trunk interface."
+        },
+        {
+          "id": "opt-2",
+          "text": "The switch interface FastEthernet0/1 is configured to not negotiate and should be configured to negotiate.​"
+        },
+        {
+          "id": "opt-3",
+          "text": "The switch interfaces FastEthernet0/2, FastEthernet0/3, and FastEthernet0/4 are configured to not negotiate and should be configured to negotiate."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 4.4.4\n\nTo forward all VLANs to the router, the switch interface Fa0/1 must be configured as a trunk interface with the switchport mode trunk command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q4",
+      "checkpointId": "final-practice",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An employee connects wirelessly to the company network using a cell phone. The employee then configures the cell phone to act as a wireless access point that will allow new employees to connect to the company network. Which type of security threat best describes this situation?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "cracking"
+        },
+        {
+          "id": "opt-1",
+          "text": "denial of service"
+        },
+        {
+          "id": "opt-2",
+          "text": "rogue access point"
+        },
+        {
+          "id": "opt-3",
+          "text": "spoofing"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.6.4\n\nConfiguring the cell phone to act as a wireless access point means that the cell phone is now a rogue access point. The employee unknowingly breached the security of the company network by allowing a user to access the network without connecting through the company access point. Cracking is the process of obtaining passwords from data stored or transmitted on a network. Denial of service attacks refer to sending large amounts of data to a networked device, such as a server, to prevent legitimate access to the server. Spoofing refers to access gained to a network or data by an attacker appearing to be a legitimate network device or user.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q5",
+      "checkpointId": "final-practice",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which combination of WLAN authentication and encryption is recommended as a best practice for home users?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "WPA2 and AES"
+        },
+        {
+          "id": "opt-1",
+          "text": "WEP and RC4"
+        },
+        {
+          "id": "opt-2",
+          "text": "WPA and PSK"
+        },
+        {
+          "id": "opt-3",
+          "text": "EAP and AES"
+        },
+        {
+          "id": "opt-4",
+          "text": "WEP and TKIP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 12.7.4\n\nWPA2 is the Wi-Fi alliance version of 802.11i, the industry standard for authentication. Neither WEP nor WPA possess the level of authentication provided by WPA2. AES aligns with WPA2 as an encryption standard, and is stronger than TKIP or RC4. PSK refers to pre-shared passwords, an authentication method that can be used by either WPA or WPA2. EAP is intended for use with enterprise networks which use a RADIUS server.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q6",
+      "checkpointId": "final-practice",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are the two methods that a wireless NIC can use to discover an AP? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "transmitting a probe request"
+        },
+        {
+          "id": "opt-1",
+          "text": "sending an ARP request broadcast"
+        },
+        {
+          "id": "opt-2",
+          "text": "receiving a broadcast beacon frame"
+        },
+        {
+          "id": "opt-3",
+          "text": "initiating a three-way handshake"
+        },
+        {
+          "id": "opt-4",
+          "text": "sending a multicast frame"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.7\n\nTwo methods can be used by a wireless device to discover and register with an access point: passive mode and active mode. In passive mode, the AP sends a broadcast beacon frame that contains the SSID and other wireless settings. In active mode, the wireless device must be manually configured for the SSID, and then the device broadcasts a probe request.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q7",
+      "checkpointId": "final-practice",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What address and prefix length is used when configuring an IPv6 default static route?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "::/0"
+        },
+        {
+          "id": "opt-1",
+          "text": "::1/128"
+        },
+        {
+          "id": "opt-2",
+          "text": "0.0.0.0/0"
+        },
+        {
+          "id": "opt-3",
+          "text": "FF02::1/8"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 15.3.1\n\nThe IPv6 address and prefix for a default static route is ::/0. This represents all zeros in the address and a prefix length of zero.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q8",
+      "checkpointId": "final-practice",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Refer to the exhibit. Match the description with the routing table entries. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q8-1-i283589v1n1_209391-1-12a95e.gif",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2017/06/i283589v1n1_209391-1.gif",
+          "alt": "CCNA: Switching, Routing, and Wireless Essentials Practice Final Exam Q8",
+          "caption": ""
+        },
+        {
+          "localSrc": "/images/checkpoints/final-practice/q8-2-1905334003-848b8e.webp",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/1905334003.webp",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 14.4.3\n\nroute source protocol = D (which is EIGRP)\n\ndestination network = 10.3.0.0\n\nmetric = 21024000\n\nadministrative distance = 1\n\nnext hop = 172.16.2.2\n\nroute timestamp = 00:22:15",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q9",
+      "checkpointId": "final-practice",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 172.18.109.152?",
+      "promptCodeBlocks": [
+        "Gateway of last resort is not set.\n172.18.109.0/26 is variously subnetted, 7 subnets, 3 masks\nO 172.18.109.0/26 [110/10] via 172.18.32.1, 00:00:24, Serial0/0/0\nO 172.18.109.64/26 [110/20] via 172.18.32.6, 00:00:56, Serial 0/0/1\nO 172.18.109.128/26 [110/10] via 172.18.32.1, 00:00:24, Serial 0/0/0\nC 172.18.109.192/27 is directly connected, GigabitEthernet0/0\nL 172.18.109.193/27 is directly connected, GigabitEthernet0/0\nC 172.18.109.224/27 is directly connected, GigabitEthernet0/1\nL 172.18.109.225/27 is directly connected, GigabitEthernet0/1\n172.18.32.0/24 is variably subnetted, 4 subnets, 2 masks\nC 172.18.32.0/30 is directly connected, Serial0/0/0\nL 172.18.32.2/32 is directly connected, Serial0/0/0\nC 172.18.32.4/30 is directly connected, Serial0/0/1\nL 172.18.32.5/32 is directly connected, Serial0/0/1\nS 172.18.33.0/26 [1/0] via 172.18.32.1, 00:00:24, Serial0/0/0\nR1#"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "GigabitEthernet0/0"
+        },
+        {
+          "id": "opt-1",
+          "text": "GigabitEthernet0/1"
+        },
+        {
+          "id": "opt-2",
+          "text": "Serial0/0/0"
+        },
+        {
+          "id": "opt-3",
+          "text": "None, the packet will be dropped."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q10",
+      "checkpointId": "final-practice",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the dynamic routing protocol component to the characteristic. (Not all options are used.)\n\ndata structures - tables or databases that are stored in RAM\n\nrouting protocol messages - exchanges routing information and maintains accurate information about networks\n\nalgorithm - a finite list of steps used to determine the best path",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q10-1-1905334004-884365.webp",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/1905334004.webp",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 14.5.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q11",
+      "checkpointId": "final-practice",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement describes the behavior of a switch when the MAC address table is full?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It treats frames as unknown unicast and floods all incoming frames to all ports on the switch."
+        },
+        {
+          "id": "opt-1",
+          "text": "It treats frames as unknown unicast and floods all incoming frames to all ports across multiple switches."
+        },
+        {
+          "id": "opt-2",
+          "text": "It treats frames as unknown unicast and floods all incoming frames to all ports within the local VLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "It treats frames as unknown unicast and floods all incoming frames to all ports within the collision domain."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.4.2\n\nWhen the MAC address table is full, the switch treats the frame as an unknown unicast and begins to flood all incoming traffic to all ports only within the local VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q12",
+      "checkpointId": "final-practice",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which term describes the role of a Cisco switch in the 802.1X port-based access control?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "agent"
+        },
+        {
+          "id": "opt-1",
+          "text": "supplicant"
+        },
+        {
+          "id": "opt-2",
+          "text": "authenticator"
+        },
+        {
+          "id": "opt-3",
+          "text": "authentication server"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.6\n\n802.1X port-based authentication defines specific roles for the devices in the network: Client (Supplicant) – The device that requests access to LAN and switch services\n\nSwitch (Authenticator) – Controls physical access to the network based on the authentication status of the client\n\nAuthentication server – Performs the actual authentication of the client",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q13",
+      "checkpointId": "final-practice",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a result of connecting two or more switches together?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The number of broadcast domains is increased."
+        },
+        {
+          "id": "opt-1",
+          "text": "The size of the broadcast domain is increased."
+        },
+        {
+          "id": "opt-2",
+          "text": "The number of collision domains is reduced."
+        },
+        {
+          "id": "opt-3",
+          "text": "The size of the collision domain is increased."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 2.2.2\n\nWhen two or more switches are connected together, the size of the broadcast domain is increased and so is the number of collision domains. The number of broadcast domains is increased only when routers are added.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q14",
+      "checkpointId": "final-practice",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A small publishing company has a network design such that when a broadcast is sent on the LAN, 200 devices receive the transmitted broadcast. How can the network administrator reduce the number of devices that receive broadcast traffic?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Add more switches so that fewer devices are on a particular switch."
+        },
+        {
+          "id": "opt-1",
+          "text": "Replace the switches with switches that have more ports per switch. This will allow more devices on a particular switch."
+        },
+        {
+          "id": "opt-2",
+          "text": "Segment the LAN into smaller LANs and route between them."
+        },
+        {
+          "id": "opt-3",
+          "text": "Replace at least half of the switches with hubs to reduce the size of the broadcast domain."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 2.2.2\n\nBy dividing the one big network into two smaller network, the network administrator has created two smaller broadcast domains. When a broadcast is sent on the network now, the broadcast will only be sent to the devices on the same Ethernet LAN. The other LAN will not receive the broadcast.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q15",
+      "checkpointId": "final-practice",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. How is a frame sent from PCA forwarded to PCC if the MAC address table on switch SW1 is empty?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q15-1-2020-01-31_202702-2635cc.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2020/01/2020-01-31_202702.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "SW1 forwards the frame directly to SW2. SW2 floods the frame to all ports connected to SW2, excluding the port through which the frame entered the switch."
+        },
+        {
+          "id": "opt-1",
+          "text": "SW1 floods the frame on all ports on the switch, excluding the interconnected port to switch SW2 and the port through which the frame entered the switch."
+        },
+        {
+          "id": "opt-2",
+          "text": "SW1 floods the frame on all ports on SW1, excluding the port through which the frame entered the switch."
+        },
+        {
+          "id": "opt-3",
+          "text": "SW1 drops the frame because it does not know the destination MAC address."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 2.1.3\n\nWhen a switch powers on, the MAC address table is empty. The switch builds the MAC address table by examining the source MAC address of incoming frames. The switch forwards based on the destination MAC address found in the frame header. If a switch has no entries in the MAC address table or if the destination MAC address is not in the switch table, the switch will forward the frame out all ports except the port that brought the frame into the switch.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q16",
+      "checkpointId": "final-practice",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two switch characteristics that could help alleviate network congestion? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "fast internal switching"
+        },
+        {
+          "id": "opt-1",
+          "text": "large frame buffers"
+        },
+        {
+          "id": "opt-2",
+          "text": "store-and-forward switching"
+        },
+        {
+          "id": "opt-3",
+          "text": "low port density"
+        },
+        {
+          "id": "opt-4",
+          "text": "frame check sequence (FCS) check"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 2.2.3\n\nSwitch characteristics that help alleviate network congestion include fast port speeds, fast internal switching, large frame buffers, and high port density.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q17",
+      "checkpointId": "final-practice",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network engineer is configuring a LAN with a redundant first hop to make better use of the available network resources. Which protocol should the engineer implement?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "FHRP"
+        },
+        {
+          "id": "opt-1",
+          "text": "GLBP"
+        },
+        {
+          "id": "opt-2",
+          "text": "HSRP"
+        },
+        {
+          "id": "opt-3",
+          "text": "VRRP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nGateway Load Balancing Protocol (GLBP) provides load sharing between a group of redundant routers while also protecting data traffic from a failed router or circuit.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q18",
+      "checkpointId": "final-practice",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the FHRP protocols to the appropriate description. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [
+        {
+          "headers": [],
+          "rows": [
+            [
+              "GLBP",
+              "a Cisco proprietary FHRP that provides load sharing in addition to redundancy"
+            ],
+            [
+              "HSRP",
+              "a Cisco proprietary FHRP that provides redundancy through use of an active device and standby device"
+            ],
+            [
+              "VRRP",
+              "an open standard FHRP that provides redundancy through use of a virtual routers master and one or more backups"
+            ]
+          ]
+        }
+      ],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q18-1-19053340033-01c3bf.webp",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/19053340033.webp",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nGLBP, A Cisco proprietary FHRP that provides load sharing in addition to redundancy. HSRP A Cisco proprietary FHRP that provides redundancy through use of an active device and standby device. VRRP, An open standard FHRP that provides redundancy through use of a virtual routers master and one or more backups. Distractor, A legacy open standard FHRP that allows IPv4 hosts to discover gateway routers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q19",
+      "checkpointId": "final-practice",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "After sticky learning of MAC addresses is enabled, what action is needed to prevent dynamically learned MAC addresses from being lost in the event that an associated interface goes down?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Reboot the switch."
+        },
+        {
+          "id": "opt-1",
+          "text": "Copy the running configuration to the startup configuration."
+        },
+        {
+          "id": "opt-2",
+          "text": "Shut down the interface then enable it again with the no shutdown command."
+        },
+        {
+          "id": "opt-3",
+          "text": "Configure port security for violation protect mode."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.4\n\nWhen sticky learning is enabled, dynamically learned MAC addresses are stored in the running configuration in RAM and will be lost if the switch is rebooted or an interface goes down. To prevent the loss of learned MAC addresses, an administrator can save the running configuration into the startup configuration in NVRAM.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q20",
+      "checkpointId": "final-practice",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A small coffee shop is offering free Wi-Fi to customers. The network includes a wireless router and a DSL modem that is connected to the local phone company. What method is typically used to configure the connection to the phone company?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Set the WAN connection in the wireless router as a DHCP client."
+        },
+        {
+          "id": "opt-1",
+          "text": "Set the connection between the wireless router and the DSL modem as a private IP network."
+        },
+        {
+          "id": "opt-2",
+          "text": "Set the DSL modem as a DHCP client to get a public IP address from the wireless router."
+        },
+        {
+          "id": "opt-3",
+          "text": "Set the DSL modem as a DHCP client to the phone company and a DHCP server for the internal connection."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 7.3.3\n\nIn a SOHO environment, a wireless router connects to an ISP via a DSL or cable modem. The IP address between the wireless router and ISP site is typically assigned by the ISP through DHCP. The DSL modem does not manage IP address allocation.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q21",
+      "checkpointId": "final-practice",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the purpose with its DHCP message type. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q21-1-1905334006-6f388b.webp",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/1905334006.webp",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 7.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [
+          {
+            "headers": [],
+            "rows": [
+              [
+                "DHCPREQUEST",
+                "A message that is used to locate any available DHCP server on a network"
+              ],
+              [
+                "DHCPOFFER",
+                "A message that is used to suggest a lease to a client"
+              ],
+              [
+                "DHCPDISCOVER",
+                "A message that is used to identify the explicit server and lease offer to accept"
+              ],
+              [
+                "DHCPNAK",
+                "A message that is used to acknowledge that the lease is successful"
+              ],
+              [
+                "DHCPACK",
+                "A message is used by a server to finalize a successful lease with a client"
+              ]
+            ]
+          }
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q22",
+      "checkpointId": "final-practice",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the spanning-tree feature with the protocol type. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q22-1-1905334005-845d2e.webp",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/1905334005.webp",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 5.3.1\n\nPlace the options in the following order:",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [
+          {
+            "headers": [],
+            "rows": [
+              [
+                "RSTP",
+                "Cisco implementation of IEEE 802.1D"
+              ],
+              [
+                "MSTP",
+                "Fast converging enhancement of IEEE 802.1D"
+              ],
+              [
+                "MST",
+                "IEEE standard that reduces the number of STP instances"
+              ],
+              [
+                "PVST+",
+                "Proprietary per VLAN implementation of IEEE 802.1w"
+              ]
+            ]
+          }
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q23",
+      "checkpointId": "final-practice",
+      "originalNumber": 24,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is an advantage of PVST+?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "PVST+ requires fewer CPU cycles for all the switches in the network."
+        },
+        {
+          "id": "opt-1",
+          "text": "PVST+ reduces bandwidth consumption compared to traditional implementations of STP that use CST."
+        },
+        {
+          "id": "opt-2",
+          "text": "PVST+ optimizes performance on the network through autoselection of the root bridge."
+        },
+        {
+          "id": "opt-3",
+          "text": "PVST+ optimizes performance on the network through load sharing."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 5.3.1\n\nPVST+ results in optimum load balancing. However, this is accomplished by manually configuring switches to be elected as root bridges for different VLANs on the network. The root bridges are not automatically selected. Furthermore, having spanning-tree instances for each VLAN actually consumes more bandwidth and it increases the CPU cycles for all the switches in the network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q24",
+      "checkpointId": "final-practice",
+      "originalNumber": 25,
+      "sequenceNumber": 24,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which problem is evident if the show ip interface command shows that the interface is down and the line protocol is down?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "An encapsulation mismatch has occurred."
+        },
+        {
+          "id": "opt-1",
+          "text": "A cable has not been attached to the port."
+        },
+        {
+          "id": "opt-2",
+          "text": "The no shutdown command has not been issued on the interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "There is an IP address conflict with the configured address on the interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.6\n\nIf an interface has not been brought up with the no shutdown command, the interface status shows administratively down. A duplicate IP address will not bring an interface down. An encapsulation error is normally found using the show interfaces command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q25",
+      "checkpointId": "final-practice",
+      "originalNumber": 26,
+      "sequenceNumber": 25,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw(config)#interface VLAN88 command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It updates the MAC address table for the associated port."
+        },
+        {
+          "id": "opt-1",
+          "text": "It applies an IPv4 address to the virtual interface."
+        },
+        {
+          "id": "opt-2",
+          "text": "It permits an IPv6 address to be configured on a switch physical interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "It applies an IPv6 address to the virtual interface."
+        },
+        {
+          "id": "opt-4",
+          "text": "It enters configuration mode for a switch virtual interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.6",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q26",
+      "checkpointId": "final-practice",
+      "originalNumber": 27,
+      "sequenceNumber": 26,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "In what situation would a Layer 2 switch have an IP address configured?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "when the Layer 2 switch is using a routed port"
+        },
+        {
+          "id": "opt-1",
+          "text": "when the Layer 2 switch needs to be remotely managed"
+        },
+        {
+          "id": "opt-2",
+          "text": "when the Layer 2 switch is the default gateway of user traffic"
+        },
+        {
+          "id": "opt-3",
+          "text": "when the Layer 2 switch needs to forward user traffic to another device"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.5\n\nLayer 2 switches can be configured with an IP address so that they can be remotely managed by an administrator. Layer 3 switches can use an IP address on routed ports. Layer 2 switches do not need a configured IP address to forward user traffic or act as a default gateway.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q27",
+      "checkpointId": "final-practice",
+      "originalNumber": 28,
+      "sequenceNumber": 27,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command would create a valid IPv6 default route?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ipv6 route ::/0 2001:db8:acad:2::a"
+        },
+        {
+          "id": "opt-1",
+          "text": "ipv6 route ::/0 fe80::1"
+        },
+        {
+          "id": "opt-2",
+          "text": "ipv6 route ::/128 2001:db8:acad:1::1"
+        },
+        {
+          "id": "opt-3",
+          "text": "ipv6 route 2001:db8:acad:1::/64 ::1"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 15.3.1\n\nThe correct prefix and prefix length for a default route is ::/0, which matches any address. ::/128 matches only the specific address of all zeros. When creating a static route that uses a link-local address as the next hop, an exit interface must also be specified for the route to be valid.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q28",
+      "checkpointId": "final-practice",
+      "originalNumber": 29,
+      "sequenceNumber": 28,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. The routing table for R2 is as follows:\n\nWhat will router R2 do with a packet destined for 192.168.10.129?",
+      "promptCodeBlocks": [
+        "Gateway of last resort is not set\n10.0.0.0/30 is subnetted, 2 subnets\nC 10.0.0.0 is directly connected, Serial0/0/0\nC 10.0.0.4 is directly connected, Serial0/0/1\n192.168.10.0/26 is subnetted, 3 subnets\nS 192.168.10.0 is directly connected, Serial0/0/0\nC 192.168.10.64 is directly connected, FastEthernet0/0\nS 192.168.10.128 [1/0] via 10.0.0.6"
+      ],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q28-1-i282908v1n1_282908-a9c5f8.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2016/02/i282908v1n1_282908.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "drop the packet"
+        },
+        {
+          "id": "opt-1",
+          "text": "send the packet out interface Serial0/0/0"
+        },
+        {
+          "id": "opt-2",
+          "text": "send the packet out interface Serial0/0/1"
+        },
+        {
+          "id": "opt-3",
+          "text": "send the packet out interface FastEthernet0/0"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 14.4.3\n\nWhen a static route is configured with the next hop address (as in the case of the 192.168.10.128 network), the output of the show ip route command lists the route as \"via\" a particular IP address. The router has to look up that IP address to determine which interface to send the packet out. Because the IP address of 10.0.0.6 is part of network 10.0.0.4, the router sends the packet out interface Serial0/0/1.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q29",
+      "checkpointId": "final-practice",
+      "originalNumber": 30,
+      "sequenceNumber": 29,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Router R1 has an OSPF neighbor relationship with the ISP router over the 192.168.0.32 network. The 192.168.0.36 network link should serve as a backup when the OSPF link goes down. The floating static route command ip route 0.0.0.0 0.0.0.0 S0/0/1 100 was issued on R1 and now traffic is using the backup link even when the OSPF link is up and functioning. Which change should be made to the static route command so that traffic will only use the OSPF link when it is up?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q29-1-7-1-27695e.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2017/06/7-1.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Add the next hop neighbor address of 192.168.0.36."
+        },
+        {
+          "id": "opt-1",
+          "text": "Change the administrative distance to 1."
+        },
+        {
+          "id": "opt-2",
+          "text": "Change the destination network to 192.168.0.34."
+        },
+        {
+          "id": "opt-3",
+          "text": "Change the administrative distance to 120."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.4.1\n\nThe problem with the current floating static route is that the administrative distance is set too low. The administrative distance will need to be higher than that of OSPF, which is 110, so that the router will only use the OSPF link when it is up.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q30",
+      "checkpointId": "final-practice",
+      "originalNumber": 31,
+      "sequenceNumber": 30,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A junior technician was adding a route to a LAN router. A traceroute to a device on the new network revealed a wrong path and unreachable status. What should be done or checked?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Create a floating static route to that network."
+        },
+        {
+          "id": "opt-1",
+          "text": "Check the configuration on the floating static route and adjust the AD."
+        },
+        {
+          "id": "opt-2",
+          "text": "Check the configuration of the exit interface on the new static route."
+        },
+        {
+          "id": "opt-3",
+          "text": "Verify that the static route to the server is present in the routing table. ?"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.2\n\nWhen a traceroute reveals a wrong path or unreachable status immediately after adding a static route, it typically indicates that the route was configured with an incorrect egress point; therefore, checking the exit interface is essential to ensure the router is forwarding packets toward the intended network segment rather than misdirecting them out a different physical or logical interface.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q31",
+      "checkpointId": "final-practice",
+      "originalNumber": 32,
+      "sequenceNumber": 31,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Refer to the exhibit. When a packet arrives on interface Serial0/0/0 on R1, with a destination IP address of PC1, which two events occur? (Choose two)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q31-1-2017-07-05_183005-1-f9b185.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2017/07/2017-07-05_183005-1.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Router R1 will de-encapsulate the packet and encapsulate it in a PPP frame."
+        },
+        {
+          "id": "opt-1",
+          "text": "Router R1 will forward the packet out Gig0/1."
+        },
+        {
+          "id": "opt-2",
+          "text": "Router R1 will forward the packet out Gig0/0."
+        },
+        {
+          "id": "opt-3",
+          "text": "Router R1 will de-encapsulate the packet and encapsulate it in an Ethernet frame."
+        },
+        {
+          "id": "opt-4",
+          "text": "Router R1 will forward the packet out S0/0/0."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 14.2.1\n\nRouting and Switching Essentials\n\n1.1.1 Router Functions\n\n1.2.2 Path Determination\n\nA router will look in the routing table for a destination network and locate an exit interface to forward a packet to a destination. After the exit interface is determined, the router will encapsulate a packet into the correct frame type.\n\n(PPP) is a data link (layer 2) protocol used to establish a direct connection between two nodes. (from wikipedia)",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q32",
+      "checkpointId": "final-practice",
+      "originalNumber": 33,
+      "sequenceNumber": 32,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. How was the host route 2001:DB8:CAFE:4::1/128 installed in the routing table?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q32-1-i282903v1n1_Routing5-0b9c9b.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i282903v1n1_Routing5.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The route was dynamically created by router R1."
+        },
+        {
+          "id": "opt-1",
+          "text": "The route was dynamically learned from another router."
+        },
+        {
+          "id": "opt-2",
+          "text": "The route was manually entered by an administrator."
+        },
+        {
+          "id": "opt-3",
+          "text": "The route was automatically installed when an IP address was configured on an active interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 15.5.3\n\nA host route is an IPv6 route with a 128-bit mask. A host route can be installed in a routing table automatically when an IP address is configured on a router interface or manually if a static route is created.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q33",
+      "checkpointId": "final-practice",
+      "originalNumber": 34,
+      "sequenceNumber": 33,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command will start the process to bundle two physical interfaces to create an EtherChannel group via LACP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "channel-group 2 mode auto"
+        },
+        {
+          "id": "opt-1",
+          "text": "interface port-channel 2"
+        },
+        {
+          "id": "opt-2",
+          "text": "channel-group 1 mode desirable"
+        },
+        {
+          "id": "opt-3",
+          "text": "interface range GigabitEthernet 0/4 - 5"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 6.2.2\n\nTo specify the interfaces in an EtherChannel group, use the interface range interface global configuration command for the range of interfaces used. The interface range GigabitEthernet 0/4 – 5 command is the correct option because it specifies two interfaces for the EtherChannel group.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q34",
+      "checkpointId": "final-practice",
+      "originalNumber": 35,
+      "sequenceNumber": 34,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Based on the command output shown, what is the status of the EtherChannel?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q34-1-i284503v1n1_284503-4d901d.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2016/02/i284503v1n1_284503.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The EtherChannel is dynamic and is using ports Fa0/10 and Fa0/11 as passive ports."
+        },
+        {
+          "id": "opt-1",
+          "text": "The EtherChannel is down as evidenced by the protocol field being empty."
+        },
+        {
+          "id": "opt-2",
+          "text": "The EtherChannel is partially functional as indicated by the P flags for the FastEthernet ports."
+        },
+        {
+          "id": "opt-3",
+          "text": "The EtherChannel is in use and functional as indicated by the SU and P flags in the command output."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 6.3.1\n\nThe command output shows the port channel as SU, which means Layer 2 and in use; and the FastEthernet 0/10 and 0/11 interfaces are bundled in port-channel as indicated by the P flag. Configuring the EtherChannel using the channel-group 1 mode on command will cause the Protocol field in the command output to be empty.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q35",
+      "checkpointId": "final-practice",
+      "originalNumber": 36,
+      "sequenceNumber": 35,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. DLS1 is connected to another switch, DLS2, via a trunk link. A host that is connected to DLS1 is not able to communicate to a host that is connected to DLS2, even though they are both in VLAN 99. Which command should be added to Fa0/1 on DLS1 to correct the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q35-1-i211587v1n1_211587-1-d9ed59.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2016/02/i211587v1n1_211587-1.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "switchport nonegotiate"
+        },
+        {
+          "id": "opt-1",
+          "text": "switchport mode dynamic auto"
+        },
+        {
+          "id": "opt-2",
+          "text": "switchport trunk native vlan 66"
+        },
+        {
+          "id": "opt-3",
+          "text": "switchport trunk allowed vlan add 99"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 3.4.2\n\nWhen configuring 802.1Q trunk links, the native VLAN must match on both sides of the link, or else CDP error messages will be generated, and traffic that is coming from or going to the native VLAN will not be handled correctly.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q36",
+      "checkpointId": "final-practice",
+      "originalNumber": 37,
+      "sequenceNumber": 36,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of traffic is designed for a native VLAN?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "management"
+        },
+        {
+          "id": "opt-1",
+          "text": "user-generated"
+        },
+        {
+          "id": "opt-2",
+          "text": "tagged"
+        },
+        {
+          "id": "opt-3",
+          "text": "untagged"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.2.5\n\nA native VLAN carries untagged traffic, which is traffic that does not come from a VLAN. A data VLAN carries user-generated traffic. A management VLAN carries management traffic.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q37",
+      "checkpointId": "final-practice",
+      "originalNumber": 38,
+      "sequenceNumber": 37,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. PC-A and PC-B are both in VLAN 60. PC-A is unable to communicate with PC-B. What is the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q37-1-i211586v1n1_Question-5-86e9c9.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2016/02/i211586v1n1_Question-5.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The native VLAN should be VLAN 60."
+        },
+        {
+          "id": "opt-1",
+          "text": "The native VLAN is being pruned from the link."
+        },
+        {
+          "id": "opt-2",
+          "text": "The trunk has been configured with the switchport nonegotiate command."
+        },
+        {
+          "id": "opt-3",
+          "text": "The VLAN that is used by PC-A is not in the list of allowed VLANs on the trunk."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.4.1\n\nBecause PC-A and PC-B are connected to different switches, traffic between them must flow over the trunk link. Trunks can be configured so that they only allow traffic for particular VLANs to cross the link. In this scenario, VLAN 60, the VLAN that is associated with PC-A and PC-B, has not been allowed across the link, as shown by the output of show interfaces trunk.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q38",
+      "checkpointId": "final-practice",
+      "originalNumber": 39,
+      "sequenceNumber": 38,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Question as presented: Match the DTP mode with its function. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q38-1-19053340031-91439a.webp",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/19053340031.webp",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 3.5.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [
+          {
+            "headers": [],
+            "rows": [
+              [
+                "Nonegotiate",
+                "Requires manual configuration of trunking or nontrunking"
+              ],
+              [
+                "Dynamic auto",
+                "Passively waits for the neighbor to initiate trunking"
+              ],
+              [
+                "Trunk",
+                "Permanent trunking mode"
+              ],
+              [
+                "Dynamic desirable",
+                "Actively attempts to convert the link to a trunk"
+              ]
+            ]
+          }
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q39",
+      "checkpointId": "final-practice",
+      "originalNumber": 40,
+      "sequenceNumber": 39,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of VLAN is configured specifically for network traffic such as SSH, Telnet, HTTPS, HTTP, and SNMP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "management VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "security VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "trunk VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "voice VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q40",
+      "checkpointId": "final-practice",
+      "originalNumber": 41,
+      "sequenceNumber": 40,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. The users on the LAN network of R1 cannot receive an IPv6 address from the configured stateful DHCPv6 server. What is missing from the stateful DHCPv6 configuration on router R1?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q40-1-i215830v1n1_215830-96b989.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2016/02/i215830v1n1_215830.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The FA0/0 interface is missing the command that informs the clients to use stateful DHCPv6."
+        },
+        {
+          "id": "opt-1",
+          "text": "IPv6 has not been enabled globally on router R1."
+        },
+        {
+          "id": "opt-2",
+          "text": "The DHCPv6 pool has not been bound to the LAN interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "The DHCPv6 pool does not match the IPv6 address configured on interface FA0/0."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 8.3.5\n\nWhen configuring a router interface for stateful DHCPv6, the router must be able to inform the host PC's to receive IPv6 addressing from a stateful DHCPv6 server. The interface command is ipv6 nd managed-config-flag",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q41",
+      "checkpointId": "final-practice",
+      "originalNumber": 42,
+      "sequenceNumber": 41,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is implementing DHCPv6 for the company. The administrator configures a router to send RA messages with M flag as 1 by using the interface command ipv6 nd managed-config-flag. What effect will this configuration have on the operation of the clients?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Clients must use the information that is contained in RA messages."
+        },
+        {
+          "id": "opt-1",
+          "text": "Clients must use all configuration information that is provided by a DHCPv6 server."
+        },
+        {
+          "id": "opt-2",
+          "text": "Clients must use the prefix and prefix length that are provided by a DHCPv6 server and generate a random interface ID."
+        },
+        {
+          "id": "opt-3",
+          "text": "Clients must use the prefix and prefix length that are provided by RA messages and obtain additional information from a DHCPv6 server."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 8.3.4\n\nUnder stateful DHCPv6 configuration, which is indicated by setting M flag as 1 (through the interface command ipv6 nd managed-config-flag ), the dynamic IPv6 address assignments are managed by the DHCPv6 server. Clients must obtain all configuration information from a DHCPv6 server.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q42",
+      "checkpointId": "final-practice",
+      "originalNumber": 43,
+      "sequenceNumber": 42,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator is troubleshooting a problem with EtherChannel. What command was used to produce the exhibited output?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q42-1-What-command-was-used-to-produce-the-exhibited-o-d65feb.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2020/06/What-command-was-used-to-produce-the-exhibited-output.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "show etherchannel Port-channel"
+        },
+        {
+          "id": "opt-1",
+          "text": "show interfaces Port-channel11"
+        },
+        {
+          "id": "opt-2",
+          "text": "show interfaces fastethernet 0/11 etherchannel"
+        },
+        {
+          "id": "opt-3",
+          "text": "show etherchannel summary"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 6.3.1\n\nThe show interfaces fastethernet 0/11 etherchannel command will show the EtherChannel information for the FastEthernet 0/11 interface. The displayed information includes the port channel it belongs to, the current mode, and the channel group, among other information.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q43",
+      "checkpointId": "final-practice",
+      "originalNumber": 44,
+      "sequenceNumber": 43,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. The administrator wants to enable port security on an interface on switch S1, but the command was rejected. Which conclusion can be drawn?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q43-1-The-administrator-wants-to-enable-port-security--c778c8.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2020/06/The-administrator-wants-to-enable-port-security-on-an-interface-on-switch-S1.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The interface must be initially configured with the switchport mode trunk command."
+        },
+        {
+          "id": "opt-1",
+          "text": "The interface needs to be configured initially with an IP address."
+        },
+        {
+          "id": "opt-2",
+          "text": "The interface needs to be previously configured with the no shutdown command."
+        },
+        {
+          "id": "opt-3",
+          "text": "The interface must be initially configured with the switchport mode access command."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.3\n\nTo enable port security, use the switchport port-security interface configuration command on an access port. By default, Layer 2 switch ports are set to dynamic auto (trunking on); therefore, the port must be initially configured as an access port before port security can be enabled.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q44",
+      "checkpointId": "final-practice",
+      "originalNumber": 45,
+      "sequenceNumber": 44,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "On which port should Dynamic ARP Inspection (DAI) be configured on a switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "access ports only"
+        },
+        {
+          "id": "opt-1",
+          "text": "any untrusted port"
+        },
+        {
+          "id": "opt-2",
+          "text": "an uplink port to another switch"
+        },
+        {
+          "id": "opt-3",
+          "text": "on any port where DHCP snooping is disabled"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.4.2\n\nDHCP snooping must be enabled on a port where DAI is configured, because DAI requires the DHCP snooping table to operate. Only a trusted interface, such as an uplink port between switches, is configured to implement DAI. All access ports are untrusted.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q45",
+      "checkpointId": "final-practice",
+      "originalNumber": 46,
+      "sequenceNumber": 45,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator is configuring DAI on switch SW1. What is the result of entering the exhibited commands?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/final-practice/q45-1-What-is-the-result-of-entering-the-exhibited-com-4e752b.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2020/06/What-is-the-result-of-entering-the-exhibited-commands.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DAI will validate both source and destination MAC addresses as well as the IP addresses in the order specified. If all parameters are valid then the ARP packet is allowed to pass."
+        },
+        {
+          "id": "opt-1",
+          "text": "DAI will validate both source and destination MAC addresses as well as the IP addresses in the order specified. When one set of parameters are valid, the ARP packet is allowed to pass."
+        },
+        {
+          "id": "opt-2",
+          "text": "DAI will validate only the destination MAC addresses."
+        },
+        {
+          "id": "opt-3",
+          "text": "DAI will validate only the IP addresses."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.4.3\n\nDAI can be configured to check for destination MAC, source MAC, and IP addresses. However, only one ip arp inspection validate command can be configured. Entering multiple ip arp inspection validate commands overwrites the previous command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q46",
+      "checkpointId": "final-practice",
+      "originalNumber": 47,
+      "sequenceNumber": 46,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which Cisco solution helps prevent ARP spoofing and ARP poisoning attacks?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Dynamic ARP Inspection"
+        },
+        {
+          "id": "opt-1",
+          "text": "IP Source Guard"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCP Snooping"
+        },
+        {
+          "id": "opt-3",
+          "text": "Port Security"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 11.4.1\n\nCisco provides solutions to help mitigate Layer 2 attacks. The solutions include the following:\n\nIP Source Guard (IPSG) – prevents MAC and IP address spoofing attacks\n\nDynamic ARP Inspection (DAI) – prevents ARP spoofing and ARP poisoning attacks\n\nDHCP Snooping – prevents DHCP starvation and SHCP spoofing attacks\n\nPort Security – prevents many types of attacks including MAC table overflow attacks and DHCP starvation attacks",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q47",
+      "checkpointId": "final-practice",
+      "originalNumber": 48,
+      "sequenceNumber": 47,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the reason for disabling SSID broadcasting and changing the default SSID on a wireless access point?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Wireless clients must then have the SSID manually configured to connect to the wireless network."
+        },
+        {
+          "id": "opt-1",
+          "text": "Disabling SSID broadcasting frees up radio frequency bandwidth and increases the data throughput of the access point."
+        },
+        {
+          "id": "opt-2",
+          "text": "Anyone with the default SSID can gain access to the access point and change the configuration."
+        },
+        {
+          "id": "opt-3",
+          "text": "The access point stops broadcasting its own MAC address, thus preventing unauthorized wireless clients from connecting to the network."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 12.7.2\n\nThe SSID is the name of the wireless network. Changing the default SSID forces device users to manually enter the SSID in order to gain access to the network. Broadcasting the SSID does not allow other devices to access the configuration, or to discover the MAC address of the device. SSID broadcasts do not affect radio frequency bandwidth.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q48",
+      "checkpointId": "final-practice",
+      "originalNumber": 49,
+      "sequenceNumber": 48,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two characteristics of Cisco Express Forwarding (CEF)? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "When a packet arrives on a router interface, it is forwarded to the control plane where the CPU searches for a match in the fast-switching cache."
+        },
+        {
+          "id": "opt-1",
+          "text": "This is the fastest forwarding mechanism on Cisco routers and multilayer switches."
+        },
+        {
+          "id": "opt-2",
+          "text": "With this switching method, flow information for a packet is stored in the fast-switching cache to forward future packets to the same destination without CPU intervention."
+        },
+        {
+          "id": "opt-3",
+          "text": "When a packet arrives on a router interface, it is forwarded to the control plane where the CPU matches the destination address with a matching routing table entry."
+        },
+        {
+          "id": "opt-4",
+          "text": "Packets are forwarded based on information in the FIB and an adjacency table."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 14.2.3\n\nCisco Express Forwarding (CEF) builds a forwarding information base (FIB) and an adjacency table to be able to route packets quicker than traditional packet forwarding methods can.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q49",
+      "checkpointId": "final-practice",
+      "originalNumber": 50,
+      "sequenceNumber": 49,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator of a college is configuring WLAN security with WPA2 Enterprise authentication. Which server is required when deploying this type of authentication?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "AAA"
+        },
+        {
+          "id": "opt-1",
+          "text": "RADIUS"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCP"
+        },
+        {
+          "id": "opt-3",
+          "text": "SNMP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.7.7\n\nWAP2 Enterprise provides stronger secure user authentication than WPA2 PSK does. Instead of using a pre-shared key for all users to access a WLAN, WPA2 Enterprise requires that users enter their own username and password credentials to be authenticated before they can access the WLAN. The RADIUS server is required for deploying WPA2 Enterprise authentication.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q50",
+      "checkpointId": "final-practice",
+      "originalNumber": 51,
+      "sequenceNumber": 50,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a potential issue when using the WLC to upgrade and deploy the latest firmware image to all APs?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Usernames and passwords must be manually entered into the AP so that WLAN authentication continues during the upgrade."
+        },
+        {
+          "id": "opt-1",
+          "text": "Only one of the two bands would work at a time."
+        },
+        {
+          "id": "opt-2",
+          "text": "Users will not be able to use the WLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "Old 802.11 standards may not be supported anymore."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.4\n\nWhen APs are performing a firmware upgrade, users will be disconnected from the WLAN and the internet until the upgrade finishes. The wireless router may need to reboot several times before normal network operations are restored.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q51",
+      "checkpointId": "final-practice",
+      "originalNumber": 52,
+      "sequenceNumber": 51,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is configuring a WLC to provide WLAN access to users in an office building. When testing the newly created WLAN, the administrator does not see the SSID from a wireless device. What is a possible cause?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The WLAN security setting is incorrect."
+        },
+        {
+          "id": "opt-1",
+          "text": "The APs have not been configured for the new WLAN."
+        },
+        {
+          "id": "opt-2",
+          "text": "The new WLAN needs to be enabled."
+        },
+        {
+          "id": "opt-3",
+          "text": "The RADUIS server is not operational."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.2.6\n\nAfter a new WLAN is created and configured on a WLC, it should be enabled before it can be accessed by users.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q52",
+      "checkpointId": "final-practice",
+      "originalNumber": 53,
+      "sequenceNumber": 52,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the best way to prevent a VLAN hopping attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Disable trunk negotiation for trunk ports and statically set nontrunk ports as access ports."
+        },
+        {
+          "id": "opt-1",
+          "text": "Disable STP on all nontrunk ports."
+        },
+        {
+          "id": "opt-2",
+          "text": "Use VLAN 1 as the native VLAN on trunk ports."
+        },
+        {
+          "id": "opt-3",
+          "text": "Use ISL encapsulation on all trunk links."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 11.2.2\n\nVLAN hopping attacks rely on the attacker being able to create a trunk link with a switch. Disabling DTP and configuring user-facing ports as static access ports can help prevent these types of attacks. Disabling the Spanning Tree Protocol (STP) will not eliminate VLAN hopping attacks.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q53",
+      "checkpointId": "final-practice",
+      "originalNumber": 54,
+      "sequenceNumber": 53,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An administrator has configured a DHCPv4 relay router and issued these commands:\n\nThe clients are not receiving IP parameters from the DHCPv4 server. What is a possible cause?",
+      "promptCodeBlocks": [
+        "Router(config)# interface g0/0 \nRouter(config-if)# ip address 10.0.1.1 255.255.255.0 \nRouter(config-if)# no shutdown \nRouter(config-if)# exit \nRouter(config)# ip dhcp pool RELAY \nRouter(dhcp-config)# end"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The IP address is incorrect for the subnet mask that is used."
+        },
+        {
+          "id": "opt-1",
+          "text": "The pool cannot be named 'RELAY'."
+        },
+        {
+          "id": "opt-2",
+          "text": "The ip helper-address command is missing."
+        },
+        {
+          "id": "opt-3",
+          "text": "The router is configured as a DHCPv4 client."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.8\n\nThis router should be configured with the ip helper-address command, followed with the IP address of the DHCPv4 server, because the router is meant to be used as a relay agent. The ip dhcp pool RELAY command just names the DHCPv4 pool, and it does not enable the relay function.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q54",
+      "checkpointId": "final-practice",
+      "originalNumber": 55,
+      "sequenceNumber": 54,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Consider the following command:\n\nWhat does the 5 at the end of the command signify?",
+      "promptCodeBlocks": [
+        "ip route 192.168.10.0 255.255.255.0 10.10.10.2 5"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "exit interface"
+        },
+        {
+          "id": "opt-1",
+          "text": "maximum number of hops to the 192.168.10.0/24 network"
+        },
+        {
+          "id": "opt-2",
+          "text": "metric"
+        },
+        {
+          "id": "opt-3",
+          "text": "administrative distance"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 15.4.2\n\nThe 5 at the end of the command signifies administrative distance. This value is added to floating static routes or routes that only appear in the routing table when the preferred route has gone down. The 5 at the end of the command signifies administrative distance configured for the static route. This value indicates that the floating static route will appear in the routing table when the preferred route (with an administrative distance less than 5) is down.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "final-practice-q55",
+      "checkpointId": "final-practice",
+      "originalNumber": 56,
+      "sequenceNumber": 55,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three components are combined to form a bridge ID? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "extended system ID"
+        },
+        {
+          "id": "opt-1",
+          "text": "cost"
+        },
+        {
+          "id": "opt-2",
+          "text": "IP address"
+        },
+        {
+          "id": "opt-3",
+          "text": "bridge priority"
+        },
+        {
+          "id": "opt-4",
+          "text": "MAC address"
+        },
+        {
+          "id": "opt-5",
+          "text": "port ID"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 5.2.1\n\nThe three components that are combined to form a bridge ID are bridge priority, extended system ID, and MAC address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

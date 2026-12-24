@@ -1,0 +1,641 @@
+{
+  "id": "mod-17",
+  "slug": "mod17",
+  "category": "module",
+  "order": 24,
+  "moduleRange": "Module 17 • 17.3.2",
+  "title": "CCNA 200-301 Exam v1.1 Supplemental Module",
+  "sourceUrl": "https://itexamanswers.net/17-3-2-module-quiz-answers-ccna-200-301-exam-v1-1-supplemental-module.html",
+  "questionCount": 15,
+  "questions": [
+    {
+      "id": "mod17-q1",
+      "checkpointId": "mod-17",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the port role to its description.",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/mod17/q1-1-2026-02-28_173653-948aec.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2026/02/2026-02-28_173653.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [
+          {
+            "headers": [],
+            "rows": [
+              [
+                "Root",
+                "Forwards traffic to the root bridge."
+              ],
+              [
+                "Designated",
+                "Forwards traffic from a segment to the root bridge."
+              ],
+              [
+                "Backup",
+                "Immediately transitions to a forwarding port if an error occurs with the current forwarding port."
+              ],
+              [
+                "Alternate",
+                "Discarding state that quickly transitions to forwarding if needed."
+              ]
+            ]
+          }
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q2",
+      "checkpointId": "mod-17",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the main benefit of RSTP over STP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "RSTP has less port roles than STP."
+        },
+        {
+          "id": "opt-1",
+          "text": "RSTP achieves faster convergence than STP."
+        },
+        {
+          "id": "opt-2",
+          "text": "RSTP has more port states than STP."
+        },
+        {
+          "id": "opt-3",
+          "text": "BPDUs are only initiated by the root bridge in RSTP, whereas in STP all switches initiate BPDUs."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "RSTP can achieve much faster convergence than STP in a properly configured network, sometimes in as little as a few hundred milliseconds. All switches in an RSTP network send BPDUs as a \"keepalive\" mechanism. RSTP has fewer port states but more port roles making it leaner and quicker to converge and reconverge after issues. RSTP minimizes downtime and ensures efficient data transmission.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q3",
+      "checkpointId": "mod-17",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A port on an RSTP switch is not forwarding frames, is blocked to prevent loops but is still able to listen to BPDUs to learn the network topology. What type of port state is being described?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Listening"
+        },
+        {
+          "id": "opt-1",
+          "text": "Disabled"
+        },
+        {
+          "id": "opt-2",
+          "text": "Discarding"
+        },
+        {
+          "id": "opt-3",
+          "text": "Learning"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "In RSTP, a port that is in the discarding state is blocked to prevent loops, does not forward frames, and listens to BPDUs to learn the topology.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q4",
+      "checkpointId": "mod-17",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What does RSTP use to select the root bridge?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The switch with the lowest BID."
+        },
+        {
+          "id": "opt-1",
+          "text": "The switch with the highest BID."
+        },
+        {
+          "id": "opt-2",
+          "text": "The switch with the lowest MAC address."
+        },
+        {
+          "id": "opt-3",
+          "text": "The switch with the highest extended system ID."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "RSTP selects the root bridge based on the lowest bridge ID. The bridge ID is a combination of the bridge priority (i.e., 32,768), the MAC address of the bridge, and the VLAN ID.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q5",
+      "checkpointId": "mod-17",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "In RSTP, a switch with four interfaces that connects to other RSTP switches has been selected as the root bridge. What port type will be associated with the root bridge interfaces?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "all will be designated ports"
+        },
+        {
+          "id": "opt-1",
+          "text": "all will be root ports"
+        },
+        {
+          "id": "opt-2",
+          "text": "some will be root ports and some of them will be alternate ports"
+        },
+        {
+          "id": "opt-3",
+          "text": "all will be alternate ports"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Since the switch is the root bridge, it does not need root ports. Therefore, all ports on a root bridge that are connected to other STP switches are designated ports.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q6",
+      "checkpointId": "mod-17",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator configures PortFast on access ports that are connected to end devices. What does the configuration accomplish?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It ensures that an unauthorized switch cannot connect to those access ports."
+        },
+        {
+          "id": "opt-1",
+          "text": "The access ports will transition directly to the forwarding state."
+        },
+        {
+          "id": "opt-2",
+          "text": "It prevents the forwarding of BPDUs to and from those access ports."
+        },
+        {
+          "id": "opt-3",
+          "text": "The access ports are temporarily put into a loop-inconsistent state."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "The PortFast feature enables access ports connecting to end devices to transition directly to the forwarding state, thereby bypassing the listening and learning states.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q7",
+      "checkpointId": "mod-17",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the RSTP term with the description.",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/mod17/q7-1-2026-02-28_174125-ffed3b.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2026/02/2026-02-28_174125.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [
+          {
+            "headers": [],
+            "rows": [
+              [
+                "Loop Guard",
+                "Monitors BPDUs and puts port into an inconsistent state if BPDUs stop on port."
+              ],
+              [
+                "Bridge Assurance",
+                "Transitions ports to blocking state if no BPDUs are received on designated ports in a certain period."
+              ],
+              [
+                "BPDU Filter",
+                "Controls the propagation of BPDU packets into or out of a port."
+              ],
+              [
+                "Root Guard",
+                "Ensures that no unauthorized switches can become the root bridge."
+              ],
+              [
+                "BPDU Guard",
+                "Prevents unauthorized switched or devices from introducing loops in the network."
+              ]
+            ]
+          }
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q8",
+      "checkpointId": "mod-17",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What happens if a BPDU is received on a port that has BPDU Guard configured?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The BPDU is sent to the closest root port."
+        },
+        {
+          "id": "opt-1",
+          "text": "The port is disabled."
+        },
+        {
+          "id": "opt-2",
+          "text": "The BPDU is ignored."
+        },
+        {
+          "id": "opt-3",
+          "text": "The BPDU is returned to the sender."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "If a BPDU Guard-enabled port receives a BPDU, it triggers a security mechanism that puts the port into an error-disabled state and immediately disables (shuts down) the port.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q9",
+      "checkpointId": "mod-17",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two statements are correct concerning RSTP features? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "BPDU Guard and BPDU Filter should not be configured on the same port."
+        },
+        {
+          "id": "opt-1",
+          "text": "Only one RSTP feature should be configured on a port at the same time."
+        },
+        {
+          "id": "opt-2",
+          "text": "Loop Guard and Root Guard should be configured on the same port."
+        },
+        {
+          "id": "opt-3",
+          "text": "PortFast and Root Guard must be configured on the same port."
+        },
+        {
+          "id": "opt-4",
+          "text": "PortFast should be configured on an interface that is configured as a trunk."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "BPDU Guard and BPDU Filter: Do not configure a port with both commands since enabling both on the same interface effectively cancels the BPDU Guard feature.\n\nLoop Guard and Root Guard should be configured together. While Root Guard protects against unauthorized switches attempting to become the root bridge, Loop Guard protects against unintended loops caused by link failures.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q10",
+      "checkpointId": "mod-17",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Where is the best place to configure BPDU filtering?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "on access ports that connect to end devices"
+        },
+        {
+          "id": "opt-1",
+          "text": "on designated ports that connect to other switches"
+        },
+        {
+          "id": "opt-2",
+          "text": "on all root and trunking ports"
+        },
+        {
+          "id": "opt-3",
+          "text": "on all ports within the network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "BPDU Filter is best configured on access ports connecting to end devices to avoid unnecessary BPDU processing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q11",
+      "checkpointId": "mod-17",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the function of a root port?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It provides backup to a designated port."
+        },
+        {
+          "id": "opt-1",
+          "text": "It connects to an end device."
+        },
+        {
+          "id": "opt-2",
+          "text": "Every port on a root bridge is a root port."
+        },
+        {
+          "id": "opt-3",
+          "text": "It forwards traffic to the root bridge."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "The root port forwards traffic to the root bridge.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q12",
+      "checkpointId": "mod-17",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What RSTP solution prevents the connection of unauthorized switches to the network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "BPDU Filter"
+        },
+        {
+          "id": "opt-1",
+          "text": "BPDU Guard"
+        },
+        {
+          "id": "opt-2",
+          "text": "Root Guard"
+        },
+        {
+          "id": "opt-3",
+          "text": "Loop Guard"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Implement BPDU Guard on access ports to prevent the connection of unauthorized switches. Configuring Root Guard on the root bridge ports as well protects an unauthorized switch from becoming the root bridge selection.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q13",
+      "checkpointId": "mod-17",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network technician enters the following global command: spanning-tree portfast bpduguard enable. What is accomplished with this command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It does nothing since the command is only used in interface mode."
+        },
+        {
+          "id": "opt-1",
+          "text": "It enables PortFast and BPDU Guard on all enabled access ports."
+        },
+        {
+          "id": "opt-2",
+          "text": "It enables BPDU Guard on all PortFast enabled access ports."
+        },
+        {
+          "id": "opt-3",
+          "text": "It enables PortFast on all BPDU Guard enabled access ports."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "The spanning-tree portfast bpduguard enable global config mode command enables BPDU Guard on all PortFast-enabled access ports.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q14",
+      "checkpointId": "mod-17",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What occurs if a BPDU is received on a port enabled with BPDU Filter?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The port is placed into the loop-inconsistent state."
+        },
+        {
+          "id": "opt-1",
+          "text": "The port is placed in an error-disabled state."
+        },
+        {
+          "id": "opt-2",
+          "text": "The BPDU is ignored and the port remains functional."
+        },
+        {
+          "id": "opt-3",
+          "text": "The port is immediately disabled."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "If a BPDU filter-enabled port receives a BPDU, it ignores it, and the port remains functional.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod17-q15",
+      "checkpointId": "mod-17",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "How are root ports selected?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "All ports on the root bridge become root ports."
+        },
+        {
+          "id": "opt-1",
+          "text": "The non-root switches find the port with the shortest path to the root bridge."
+        },
+        {
+          "id": "opt-2",
+          "text": "The port with the lowest interface number on each non-root switch becomes the root port."
+        },
+        {
+          "id": "opt-3",
+          "text": "The port with the lowest BID on each non-root switch becomes the root port."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Non-root switches calculate the path cost to the root bridge by comparing the BPDU information received from neighboring switches. They use the cumulative path cost, which is based on the speed of the link, to select the port with the lowest path cost as its root port. The root port offers the shortest path to the root bridge.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

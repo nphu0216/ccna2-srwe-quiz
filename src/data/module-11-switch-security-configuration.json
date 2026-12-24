@@ -1,0 +1,1150 @@
+{
+  "id": "mod-11",
+  "slug": "mod11",
+  "category": "module",
+  "order": 18,
+  "moduleRange": "Module 11 • 11.6.4",
+  "title": "Switch Security Configuration",
+  "sourceUrl": "https://itexamanswers.net/11-6-4-module-quiz-switch-security-configuration-answers.html",
+  "questionCount": 27,
+  "questions": [
+    {
+      "id": "mod11-q1",
+      "checkpointId": "mod-11",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a recommended best practice when dealing with the native VLAN?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Use port security."
+        },
+        {
+          "id": "opt-1",
+          "text": "Turn off DTP."
+        },
+        {
+          "id": "opt-2",
+          "text": "Assign it to an unused VLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "Assign the same VLAN number as the management VLAN."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.2.2\n\nPort security cannot be enabled on a trunk and trunks are the only types of ports that have a nativeVLAN. Even though turning DTP off on a trunk is a best practice, it does not have anything to do with native VLAN risks. To prevent security breaches that take advantage of the native VLAN, place the native VLAN in an unused VLAN other than VLAN 1. The management VLAN should also be an unused VLAN that is different from the native VLAN and something other than VLAN 1.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q2",
+      "checkpointId": "mod-11",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "On what switch ports should PortFast be enabled to enhance STP stability?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "only ports that are elected as designated ports"
+        },
+        {
+          "id": "opt-1",
+          "text": "all trunk ports that are not root ports"
+        },
+        {
+          "id": "opt-2",
+          "text": "all end-user ports"
+        },
+        {
+          "id": "opt-3",
+          "text": "only ports that attach to a neighboring switch"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.5.1\n\nPortFast will immediately bring an interface configured as an access or trunk port to the forwarding state from a blocking state, bypassing the listening and learning states. If configured on a trunk link, immediately transitioning to the forwarding state could lead to the formation of Layer 2 loops.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q3",
+      "checkpointId": "mod-11",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command would be best to use on an unused switch port if a company adheres to the best practices as recommended by Cisco?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "switchport port-security mac-address sticky mac-address"
+        },
+        {
+          "id": "opt-1",
+          "text": "ip dhcp snooping"
+        },
+        {
+          "id": "opt-2",
+          "text": "shutdown"
+        },
+        {
+          "id": "opt-3",
+          "text": "switchport port-security violation shutdown"
+        },
+        {
+          "id": "opt-4",
+          "text": "switchport port-security mac-address sticky"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.1\n\nUnlike router Ethernet ports, switch ports are enabled by default. Cisco recommends disabling any port that is not used. The ip dhcp snooping command globally enables DHCP snooping on a switch. Further configuration allows defining ports that can respond to DHCP requests. The switchport port-security command is used to protect the network from unidentified or unauthorized attachment of network devices.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q4",
+      "checkpointId": "mod-11",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two features on a Cisco Catalyst switch can be used to mitigate DHCP starvation and DHCP spoofing attacks? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCP server failover"
+        },
+        {
+          "id": "opt-1",
+          "text": "extended ACL"
+        },
+        {
+          "id": "opt-2",
+          "text": "port security"
+        },
+        {
+          "id": "opt-3",
+          "text": "DHCP snooping"
+        },
+        {
+          "id": "opt-4",
+          "text": "strong password on DHCP servers"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.3.1\n\nIn DHCP starvation attacks, an attacker floods the DHCP server with DHCP requests to use up all the available IP addresses that the DHCP server can issue. In DHCP spoofing attacks, an attacker configures a fake DHCP server on the network so that it provides clients with false DNS server addresses. The port security feature can limit the number of dynamically learned MAC addresses per port or allow only known valid NICs to be connected via their specific MAC addresses. The DHCP snooping feature can identify the legitimate DHCP servers and block fake DHCP servers from issuing IP address information. These two features can help fight against DHCP attacks.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q5",
+      "checkpointId": "mod-11",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the best way to prevent a VLAN hopping attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Use ISL encapsulation on all trunk links."
+        },
+        {
+          "id": "opt-1",
+          "text": "Disable STP on all nontrunk ports."
+        },
+        {
+          "id": "opt-2",
+          "text": "Use VLAN 1 as the native VLAN on trunk ports."
+        },
+        {
+          "id": "opt-3",
+          "text": "Disable trunk negotiation for trunk ports and statically set nontrunk ports as access ports."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.2.2\n\nVLAN hopping attacks rely on the attacker being able to create a trunk link with a switch. Disabling DTP and configuring user-facing ports as static access ports can help prevent these types of attacks. Disabling the Spanning Tree Protocol (STP) will not eliminate VLAN hopping attacks.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q6",
+      "checkpointId": "mod-11",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which procedure is recommended to mitigate the chances of ARP spoofing?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Enable port security globally."
+        },
+        {
+          "id": "opt-1",
+          "text": "Enable DHCP snooping on selected VLANs."
+        },
+        {
+          "id": "opt-2",
+          "text": "Enable IP Source Guard on trusted ports."
+        },
+        {
+          "id": "opt-3",
+          "text": "Enable DAI on the management VLAN."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 11.4.2\n\nTo mitigate the chances of ARP spoofing, these procedures are recommended:",
+        "bullets": [
+          "Implement protection against DHCP spoofing by enabling DHCP snooping globally.",
+          "Enable DHCP snooping on selected VLANs.",
+          "Enable DAI on selected VLANs.",
+          "Configure trusted interfaces for DHCP snooping and ARP inspection. Untrusted ports are configured by default.​"
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q7",
+      "checkpointId": "mod-11",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two types of switch ports that are used on Cisco switches as part of the defense against DHCP spoofing attacks? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "unknown port"
+        },
+        {
+          "id": "opt-1",
+          "text": "trusted DHCP port"
+        },
+        {
+          "id": "opt-2",
+          "text": "unauthorized port"
+        },
+        {
+          "id": "opt-3",
+          "text": "established DHCP port"
+        },
+        {
+          "id": "opt-4",
+          "text": "untrusted port"
+        },
+        {
+          "id": "opt-5",
+          "text": "authorized DHCP port"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 11.3.2\n\nDHCP snooping recognizes two types of ports on Cisco switches:",
+        "bullets": [
+          "Trusted DHCP ports – switch ports connecting to upstream DHCP servers",
+          "Untrusted ports – switch ports connecting to hosts that should not be providing DHCP server messages"
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q8",
+      "checkpointId": "mod-11",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two commands can be used to enable PortFast on a switch? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "S1(config-if)# enable spanning-tree portfast"
+        },
+        {
+          "id": "opt-1",
+          "text": "S1(config-if)# spanning-tree portfast"
+        },
+        {
+          "id": "opt-2",
+          "text": "S1(config)# enable spanning-tree portfast default"
+        },
+        {
+          "id": "opt-3",
+          "text": "S1(config)# spanning-tree portfast default"
+        },
+        {
+          "id": "opt-4",
+          "text": "S1(config-line)# spanning-tree portfast"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.5.2\n\nPortFast can be configured on all nontrunking ports using the spanning-tree portfast default global configuration command. Alternatively, PortFast can be enabled on an interface using the spanning-tree portfast interface configuration command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q9",
+      "checkpointId": "mod-11",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An administrator who is troubleshooting connectivity issues on a switch notices that a switch port configured for port security is in the err-disabled state. After verifying the cause of the violation, how should the administrator re-enable the port without disrupting network operation?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Reboot the switch."
+        },
+        {
+          "id": "opt-1",
+          "text": "Issue the shutdown command followed by the no shutdown command on the interface."
+        },
+        {
+          "id": "opt-2",
+          "text": "Issue the no switchport port-security command, then re-enable port security."
+        },
+        {
+          "id": "opt-3",
+          "text": "Issue the no switchport port-security violation shutdown command on the interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.7\n\nIf an interface that has been protected with port security goes into the err-disabled state, then a violation has occurred and the administrator should investigate the cause of the violation. Once the cause is determined, the administrator can issue the shutdown command followed by the no shutdown command to enable the interface.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q10",
+      "checkpointId": "mod-11",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is configuring DHCP snooping on a switch. Which configuration command should be used first?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ip dhcp snooping"
+        },
+        {
+          "id": "opt-1",
+          "text": "ip dhcp snooping limit rate"
+        },
+        {
+          "id": "opt-2",
+          "text": "ip dhcp snooping vlan"
+        },
+        {
+          "id": "opt-3",
+          "text": "ip dhcp snooping trust"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 11.3.3\n\nThe steps to enable DHCP snooping include these:",
+        "bullets": [
+          "Step 1. Enable DHCP snooping using the ip dhcp snooping global configuration command.",
+          "Step 2. On trusted ports, use the ip dhcp snooping trust interface configuration command.",
+          "Step 3. Enable DHCP snooping by VLAN, or by a range of VLANs."
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q11",
+      "checkpointId": "mod-11",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is configuring DAI on a switch with the command ip arp inspection validate dst-mac. What is the purpose of this configuration command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "to check the destination MAC address in the Ethernet header against the MAC address table"
+        },
+        {
+          "id": "opt-1",
+          "text": "to check the destination MAC address in the Ethernet header against the source MAC address in the ARP body"
+        },
+        {
+          "id": "opt-2",
+          "text": "to check the destination MAC address in the Ethernet header against the user-configured ARP ACLs"
+        },
+        {
+          "id": "opt-3",
+          "text": "to check the destination MAC address in the Ethernet header against the target MAC address in the ARP body"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.4.3\n\nDAI can be configured to check for both destination or source MAC and IP addresses:",
+        "bullets": [
+          "Destination MAC - Checks the destination MAC address in the Ethernet header against the target MAC address in the ARP body.",
+          "Source MAC - Checks the source MAC address in the Ethernet header against the sender MAC address in the ARP body.",
+          "IP address - Checks the ARP body for invalid and unexpected IP addresses including addresses 0.0.0.0, 255.255.255.255, and all IP multicast addresses."
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q12",
+      "checkpointId": "mod-11",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which security feature should be enabled in order to prevent an attacker from overflowing the MAC address table of a switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "storm control"
+        },
+        {
+          "id": "opt-1",
+          "text": "port security"
+        },
+        {
+          "id": "opt-2",
+          "text": "BPDU filter"
+        },
+        {
+          "id": "opt-3",
+          "text": "root guard"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.2\n\nPort security limits the number of source MAC addresses allowed through a switch port. This feature can prevent an attacker from flooding a switch with many spoofed MAC addresses.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q13",
+      "checkpointId": "mod-11",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What Layer 2 attack is mitigated by disabling Dynamic Trunking Protocol?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "VLAN hopping"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCP spoofing"
+        },
+        {
+          "id": "opt-2",
+          "text": "ARP poisoning"
+        },
+        {
+          "id": "opt-3",
+          "text": "ARP spoofing"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 11.2.2\n\nMitigating a VLAN hopping attack can be done by disabling Dynamic Trunking Protocol (DTP) and by setting the native VLAN of trunk links to VLANs not in use.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q14",
+      "checkpointId": "mod-11",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is configuring DAI on a switch. Which command should be used on the uplink interface that connects to a router?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ip arp inspection trust"
+        },
+        {
+          "id": "opt-1",
+          "text": "ip dhcp snooping"
+        },
+        {
+          "id": "opt-2",
+          "text": "ip arp inspection vlan"
+        },
+        {
+          "id": "opt-3",
+          "text": "spanning-tree portfast"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 11.4.2\n\nIn general, a router serves as the default gateway for the LAN or VLAN on the switch. Therefore, the uplink interface that connects to a router should be a trusted port for forwarding ARP requests.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q15",
+      "checkpointId": "mod-11",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Where are dynamically learned MAC addresses stored when sticky learning is enabled with the switchport port-security mac-address sticky command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "flash"
+        },
+        {
+          "id": "opt-1",
+          "text": "NVRAM"
+        },
+        {
+          "id": "opt-2",
+          "text": "RAM"
+        },
+        {
+          "id": "opt-3",
+          "text": "ROM"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.4\n\nWhen MAC addresses are automatically learned by using the sticky command option, the learned MAC addresses are added to the running configuration, which is stored in RAM.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q16",
+      "checkpointId": "mod-11",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which method would mitigate a MAC address flooding attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Configuring port security"
+        },
+        {
+          "id": "opt-1",
+          "text": "Increasing the size of the CAM table"
+        },
+        {
+          "id": "opt-2",
+          "text": "Increasing the speed of switch ports"
+        },
+        {
+          "id": "opt-3",
+          "text": "Using ACLs to filter broadcast traffic on the switch"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.2\n\nPort security can be configured on switches to assist in preventing the MAC address table from being overwhelmed with invalid MAC addresses. ACLs will not assist a switch in filtering broadcast traffic, and increasing the size of the CAM table or the speed of switch ports will not resolve this issue.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q17",
+      "checkpointId": "mod-11",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which action will bring an error-disabled switch port back to an operational state?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Clear the MAC address table on the switch."
+        },
+        {
+          "id": "opt-1",
+          "text": "Issue the shutdown and no shutdown interface config commands."
+        },
+        {
+          "id": "opt-2",
+          "text": "Issue the switchport mode access interface config command."
+        },
+        {
+          "id": "opt-3",
+          "text": "Remove and reconfigure port security on the interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.7\n\nWhen a violation occurs on a switch port that is configured for port security with the shutdown violation action, it is put into the error-disabled state. It can be brought back up by shutting down the interface and then issuing the no shutdown command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q18",
+      "checkpointId": "mod-11",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two statements are true regarding switch port security? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "After entering the sticky parameter, only MAC addresses subsequently learned are converted to secure MAC addresses."
+        },
+        {
+          "id": "opt-1",
+          "text": "Dynamically learned secure MAC addresses are lost when the switch reboots."
+        },
+        {
+          "id": "opt-2",
+          "text": "If fewer than the maximum number of MAC addresses for a port are configured statically, dynamically learned addresses are added to CAM until the maximum number is reached."
+        },
+        {
+          "id": "opt-3",
+          "text": "The three configurable violation modes all log violations via SNMP."
+        },
+        {
+          "id": "opt-4",
+          "text": "The three configurable violation modes all require user intervention to reenable ports."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.4\n\nDynamically learned secure MAC addresses are lost when the switch reboots. Sticky MAC addresses are learned and added to the running config. These addressess can be retained if the configuration is saved and then rebooted. MAC addresses may also be configured statically (that is, manually). If fewer than the maximum number of MAC addresses for a port are configured statically, dynamically learned addresses are added to CAM until the maximum number is reached.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q19",
+      "checkpointId": "mod-11",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Port security has been enabled on access ports to allow a maximum of two MAC addresses. Which port security violation would drop the frame and send a notification to the syslog server if the maximum number of MAC addresses is exceeded?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Protect"
+        },
+        {
+          "id": "opt-1",
+          "text": "Restrict"
+        },
+        {
+          "id": "opt-2",
+          "text": "Shutdown"
+        },
+        {
+          "id": "opt-3",
+          "text": "Warning"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.6\n\nIn port security implementation, an interface can be configured for one of three violation modes: Protect-a port security violation causes the interface to drop packets with unknown source addresses and no notification is sent that a security violation has occurred. Restrict-a port security violation causes the interface to drop packets with unknown source addresses and to send a notification that a security violation has occurred. Shutdown-a port security violation causes the interface to immediately become error-disabled and turns off the port LED. No notification is sent that a security violation has occurred.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q20",
+      "checkpointId": "mod-11",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which feature should be configured on PortFast enabled switches to prevent rogue switches from being added to a network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "BPDU guard"
+        },
+        {
+          "id": "opt-1",
+          "text": "DAI"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCP snooping"
+        },
+        {
+          "id": "opt-3",
+          "text": "Port security"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 11.5.1\n\nBPDU guard immediately error-disables a port that receives a BPDU. This prevents rogue switches from being added to the network. BPDU guard should be applied only to all end-user ports.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q21",
+      "checkpointId": "mod-11",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which port security feature enables switches to automatically learn and retain MAC addresses for each port?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Auto secure MAC addresses"
+        },
+        {
+          "id": "opt-1",
+          "text": "Dynamic secure MAC addresses"
+        },
+        {
+          "id": "opt-2",
+          "text": "Static secure MAC addresses"
+        },
+        {
+          "id": "opt-3",
+          "text": "Sticky secure MAC addresses"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.4\n\nWith sticky secure MAC addressing, the MAC addresses can be either dynamically learned or manually configured and then stored in the address table and added to the running configuration file. In contrast, dynamic secure MAC addressing provides for dynamically learned MAC addressing that is stored only in the address table.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q22",
+      "checkpointId": "mod-11",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Assume that BPDU Guard has been enabled globally on all access ports. However, one port must not be configured with the feature. Which command would explicitly disable BPDU Guard on that switch port?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "S1(config)# no spanning-tree bpduguard default"
+        },
+        {
+          "id": "opt-1",
+          "text": "S1(config)# no spanning-tree portfast bpduguard default"
+        },
+        {
+          "id": "opt-2",
+          "text": "S1(config-if)# no enable spanning-tree bpduguard"
+        },
+        {
+          "id": "opt-3",
+          "text": "S1(config-if)# no spanning-tree bpduguard enable"
+        },
+        {
+          "id": "opt-4",
+          "text": "S1(config-if)# no spanning-tree portfast bpduguard"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.5.3\n\nBPDU guard can be enabled on all PortFast-enabled ports by using the spanning-tree portfast bpduguard default global configuration command. Alternatively, BPDU guard can be enabled on a PortFast-enabled port through the use of the spanning-tree bpduguard enable interface configuration command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q23",
+      "checkpointId": "mod-11",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which DAI command checks the source MAC address in the Ethernet header against the target MAC address in the ARP body?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ip arp inspection validate dst-mac"
+        },
+        {
+          "id": "opt-1",
+          "text": "ip arp inspection validate dst-mac ip"
+        },
+        {
+          "id": "opt-2",
+          "text": "ip arp inspection validate ip"
+        },
+        {
+          "id": "opt-3",
+          "text": "ip arp inspection validate src-mac"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.4.3\n\nDAI can be configured to check for both destination or source MAC and IPv4 addresses. Destination MAC checks the destination MAC address in the Ethernet header against the target MAC address in the ARP body. Source MAC checks the source MAC address in the Ethernet header against the sender MAC address in the ARP body. IP address checks the ARP body for invalid and unexpected IP addresses including addresses 0.0.0.0, 255.255.255.255, and all IP multicast addresses.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q24",
+      "checkpointId": "mod-11",
+      "originalNumber": 24,
+      "sequenceNumber": 24,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the result of entering the ip dhcp snooping limit rate 4 interface configuration command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The port can receive up to 4 DHCP discovery messages per second."
+        },
+        {
+          "id": "opt-1",
+          "text": "The port can receive up to 4 DHCP offer messages per second."
+        },
+        {
+          "id": "opt-2",
+          "text": "The port can send up to 4 DHCP messages per second."
+        },
+        {
+          "id": "opt-3",
+          "text": "The port can send up to 4 DHCP offer discovery messages per second."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 11.3.3\n\nWhen DHCP snooping is being configured, the number of DHCP discovery messages that untrusted ports can receive per second should be rate-limited by using the ip dhcp snooping limit rate interface configuration command. When a port receives more messages than the rate allows, the extra messages will be dropped.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q25",
+      "checkpointId": "mod-11",
+      "originalNumber": 25,
+      "sequenceNumber": 25,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Port security has been enabled on a switch port. What is the default violation mode in use by default?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Restrict"
+        },
+        {
+          "id": "opt-1",
+          "text": "Disabled"
+        },
+        {
+          "id": "opt-2",
+          "text": "Protect"
+        },
+        {
+          "id": "opt-3",
+          "text": "Shutdown"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.6\n\nIf no violation mode is specified when port security is enabled on a switch port, the security violation mode defaults to “shutdown”.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q26",
+      "checkpointId": "mod-11",
+      "originalNumber": 26,
+      "sequenceNumber": 26,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "What techniques should be done to mitigate VLAN attacks? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Disable DTP."
+        },
+        {
+          "id": "opt-1",
+          "text": "Enable BPDU guard."
+        },
+        {
+          "id": "opt-2",
+          "text": "Enable Source Guard."
+        },
+        {
+          "id": "opt-3",
+          "text": "Enable trunking manually."
+        },
+        {
+          "id": "opt-4",
+          "text": "Set the native VLAN to an unused VLAN."
+        },
+        {
+          "id": "opt-5",
+          "text": "Use private VLANs."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 11.2.2\n\nMitigating a VLAN attack can be done by disabling Dynamic Trunking Protocol (DTP), manually setting ports to trunking mode, and by setting the native VLAN of trunk links to VLANs not in use.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod11-q27",
+      "checkpointId": "mod-11",
+      "originalNumber": 27,
+      "sequenceNumber": 27,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Port security has been enabled on interface Fa0/1 and the show port-security interface fa0/1 command has been entered. What does the Port Status “Secure-up” message indicate?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The Fa0/1 port is currently error-disabled."
+        },
+        {
+          "id": "opt-1",
+          "text": "The Fa0/1 port violation mode is “protect”."
+        },
+        {
+          "id": "opt-2",
+          "text": "There are no hosts connected to the secured Fa0/1 port."
+        },
+        {
+          "id": "opt-3",
+          "text": "There is a host connected to the secured Fa0/1 port."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.3\n\nA Port Status of Secure-down means there are no hosts connected. Secure-up means there is at least one host connected to the port. Secure-shutdown means the port is error-disabled.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

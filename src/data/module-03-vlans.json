@@ -1,0 +1,1016 @@
+{
+  "id": "mod-03",
+  "slug": "mod03",
+  "category": "module",
+  "order": 10,
+  "moduleRange": "Module 3 • 3.6.4",
+  "title": "VLANs",
+  "sourceUrl": "https://itexamanswers.net/3-6-4-module-quiz-vlans-answers.html",
+  "questionCount": 24,
+  "questions": [
+    {
+      "id": "mod03-q1",
+      "checkpointId": "mod-03",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What happens to a port that is associated with VLAN 10 when the administrator deletes VLAN 10 from the switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The port creates the VLAN again."
+        },
+        {
+          "id": "opt-1",
+          "text": "The port goes back to the default VLAN."
+        },
+        {
+          "id": "opt-2",
+          "text": "The port automatically associates itself with the native VLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "The port becomes inactive."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.10\n\nIf the VLAN that is associated with a port is deleted, the port becomes inactive and cannot communicate with the network any more. To verify that a port is in an inactive state, use the show interfaces switchport command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q2",
+      "checkpointId": "mod-03",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "In which memory location are the VLAN configurations of normal range VLANs stored on a Catalyst switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "flash"
+        },
+        {
+          "id": "opt-1",
+          "text": "ROM"
+        },
+        {
+          "id": "opt-2",
+          "text": "RAM"
+        },
+        {
+          "id": "opt-3",
+          "text": "NVRAM"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.1\n\nWhen a normal range VLAN is created the configuration information of the VLAN is stored in flash in the vlan.dat file.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q3",
+      "checkpointId": "mod-03",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An administrator is investigating a failure on a trunk link between a Cisco switch and a switch from another vendor. After a few show commands, the administrator notices that the switches are not negotiating a trunk. What is a probable cause for this issue?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Both switches are in nonegotiate mode."
+        },
+        {
+          "id": "opt-1",
+          "text": "Switches from other vendors do not support DTP."
+        },
+        {
+          "id": "opt-2",
+          "text": "Both switches are in trunk mode."
+        },
+        {
+          "id": "opt-3",
+          "text": "DTP frames are flooding the entire network."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 3.5.1\n\nDTP is a Cisco proprietary protocol. Non-Cisco switches do not support DTP.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q4",
+      "checkpointId": "mod-03",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the purpose of the vlan.dat file on a switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It holds the VLAN database."
+        },
+        {
+          "id": "opt-1",
+          "text": "It holds the running configuration."
+        },
+        {
+          "id": "opt-2",
+          "text": "It holds the operating system."
+        },
+        {
+          "id": "opt-3",
+          "text": "It holds the saved configuration."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.1\n\nThe VLAN database (vlan.dat) contains information about normal range VLANs such as the VLAN number, name, and VTP mode.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q5",
+      "checkpointId": "mod-03",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the purpose of setting the native VLAN separate from data VLANs?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A separate VLAN should be used to carry uncommon untagged frames to avoid bandwidth contention on data VLANS."
+        },
+        {
+          "id": "opt-1",
+          "text": "The security of management frames that are carried in the native VLAN can be enhanced."
+        },
+        {
+          "id": "opt-2",
+          "text": "The native VLAN is for carrying VLAN mnanagement traffic only."
+        },
+        {
+          "id": "opt-3",
+          "text": "The native VLAN is for routers and switches to exchange their management information, so it should be different from data VLANS."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.2.5\n\nWhen a Cisco switch trunk port receives untagged frames (unusual in well-designed networks), it forwards these frames to the native VLAN. When the native VLAN is moved away from data VLANs, those untagged frames will not compete for bandwidth in the data VLANs. The native VLAN is not designed for carrying management traffic, but rather it is for backward compatibility with legacy LAN scenarios.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q6",
+      "checkpointId": "mod-03",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When a Cisco switch receives untagged frames on a 802.1Q trunk port, which VLAN ID is the traffic switched to by default?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "management VLAN ID"
+        },
+        {
+          "id": "opt-1",
+          "text": "data VLAN ID"
+        },
+        {
+          "id": "opt-2",
+          "text": "native VLAN ID"
+        },
+        {
+          "id": "opt-3",
+          "text": "unused VLAN ID"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 3.2.5\n\nA native VLAN is used to forward untagged frames that are received on a Cisco switch 802.1Q trunk port. Untagged frames that are received on a trunk port are not forwarded to any other VLAN except the native VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q7",
+      "checkpointId": "mod-03",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "A network administrator is determining the best placement of VLAN trunk links. Which two types of point-to-point connections utilize VLAN trunking?​ (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "between two switches that utilize multiple VLANs"
+        },
+        {
+          "id": "opt-1",
+          "text": "between a switch and a server that has an 802.1Q NIC"
+        },
+        {
+          "id": "opt-2",
+          "text": "between a switch and a network printer"
+        },
+        {
+          "id": "opt-3",
+          "text": "between two switches that share a common VLAN"
+        },
+        {
+          "id": "opt-4",
+          "text": "between a switch and a client PC"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 3.2.1\n\nVLAN trunk links are used to allow all VLAN traffic to propagate between devices such as the link between a switch and a server that has an 802.1Q-capable NIC. Switches can also utilize trunk links to routers, servers, and to other switches.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q8",
+      "checkpointId": "mod-03",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "What are three primary benefits of using VLANs? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "security"
+        },
+        {
+          "id": "opt-1",
+          "text": "a reduction in the number of trunk links"
+        },
+        {
+          "id": "opt-2",
+          "text": "cost reduction"
+        },
+        {
+          "id": "opt-3",
+          "text": "end user satisfaction"
+        },
+        {
+          "id": "opt-4",
+          "text": "improved IT staff efficiency"
+        },
+        {
+          "id": "opt-5",
+          "text": "no required configuration"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-2",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.2\n\nSecurity, cost reduction, and improved IT staff efficiency are all benefits of using VLANs, along with higher performance, broadcast storm mitigation, and simpler project and application management. End users are not usually aware of VLANs, and VLANs do require configuration. Because VLANs are assigned to access ports, they do not reduce the number of trunk links.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q9",
+      "checkpointId": "mod-03",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "On a Cisco switch, where is extended range VLAN information stored?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "running configuration file"
+        },
+        {
+          "id": "opt-1",
+          "text": "NVRAM"
+        },
+        {
+          "id": "opt-2",
+          "text": "flash"
+        },
+        {
+          "id": "opt-3",
+          "text": "startup configuration file"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.1\n\nExtended range VLANs, 1006 through 4094, are not written to the vlan.dat file but are saved in the running configuration file.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q10",
+      "checkpointId": "mod-03",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "In which location are the normal range VLANs stored on a Cisco switch by default?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "RAM"
+        },
+        {
+          "id": "opt-1",
+          "text": "flash memory"
+        },
+        {
+          "id": "opt-2",
+          "text": "startup-config"
+        },
+        {
+          "id": "opt-3",
+          "text": "running-config"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.1\n\nNormal range VLANs are stored in a file called vlan.dat and located in the flash memory.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q11",
+      "checkpointId": "mod-03",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which distinct type of VLAN is used by an administrator to access and configure a switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "data VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "default VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "native VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "management VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.3\n\nA management VLAN is used to remotely access and configure a switch. Data VLANs are used to separate a network into groups of users or devices. The default VLAN is the initial VLAN all switch ports are placed in when loading the default configuration on a switch. The 802.1Q trunk port places untagged traffic on the native VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q12",
+      "checkpointId": "mod-03",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "For what reason would a network administrator use the show interfaces trunk command on a switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "to view the native VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "to examine DTP negotiation as it occurs"
+        },
+        {
+          "id": "opt-2",
+          "text": "to display an IP address for any existing VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "to verify port association with a particular VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.4.3\n\nThe show interfaces trunk command displays the ports that are trunk ports, the trunking mode, the encapsulation type, the trunk status, the native VLAN, and the allowed VLANs on the link.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q13",
+      "checkpointId": "mod-03",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Where is the vlan.dat file stored on a switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "in NVRAM"
+        },
+        {
+          "id": "opt-1",
+          "text": "in flash memory"
+        },
+        {
+          "id": "opt-2",
+          "text": "in RAM"
+        },
+        {
+          "id": "opt-3",
+          "text": "on the externally attached storage media or internal hard drive"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.1\n\nNormal range VLAN configurations are stored within a VLAN database file, called vlan.dat, which is located in the flash memory of the switch.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q14",
+      "checkpointId": "mod-03",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "If an organization is changing to include Cisco IP phones in its network, what design feature must be considered to ensure voice quality?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Voice traffic needs to be tagged with the native VLAN."
+        },
+        {
+          "id": "opt-1",
+          "text": "A separate VLAN is needed for voice traffic."
+        },
+        {
+          "id": "opt-2",
+          "text": "Voice traffic and data traffic require separate trunk links between switches."
+        },
+        {
+          "id": "opt-3",
+          "text": "Additional switch ports that are dedicated to Cisco IP phones are required."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 3.2.6\n\nA PC commonly connects to an IP phone and the IP phone, in turn, connects to a switch. The phone does not require a separate port. Because voice traffic cannot tolerate much packet delay, it needs to be in a separate VLAN. The voice VLAN can be configured to provide quality of service (QoS), which will ensure that the voice traffic has a higher priority than data traffic.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q15",
+      "checkpointId": "mod-03",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A Cisco switch currently allows traffic tagged with VLANs 10 and 20 across trunk port Fa0/5. What is the effect of issuing a switchport trunk allowed vlan 30 command on Fa0/5?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It allows a native VLAN of 30 to be implemented on Fa0/5."
+        },
+        {
+          "id": "opt-1",
+          "text": "It allows VLANs 10, 20, and 30 on Fa0/5."
+        },
+        {
+          "id": "opt-2",
+          "text": "It allows only VLAN 30 on Fa0/5."
+        },
+        {
+          "id": "opt-3",
+          "text": "It allows VLANs 1 to 30 on Fa0/5."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 3.4.1\n\nThe switchport trunk allowed vlan 30 command allows traffic that is tagged with VLAN 30 across the trunk port. Any VLAN that is not specified in this command will not be allowed on this trunk port.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q16",
+      "checkpointId": "mod-03",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three statements accurately describe VLAN types? (Choose three).",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A data VLAN is used to carry VLAN management data and user-generated traffic."
+        },
+        {
+          "id": "opt-1",
+          "text": "A management VLAN is any VLAN that is configured to access management features of the switch."
+        },
+        {
+          "id": "opt-2",
+          "text": "After the initial boot of an unconfigured switch, all ports are members of the default VLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "An 802.1Q trunk port, with a native VLAN assigned, supports both tagged and untagged traffic."
+        },
+        {
+          "id": "opt-4",
+          "text": "Voice VLANs are used to support user phone and email traffic on a network."
+        },
+        {
+          "id": "opt-5",
+          "text": "VLAN 1 is always used as the management VLAN."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.3\n\nA management VLAN is a VLAN that is configured to manage features of the switch. By default, all ports are members of the default VLAN. An 802.1Q trunk port supports both tagged and untagged traffic.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q17",
+      "checkpointId": "mod-03",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of VLAN is used to designate which traffic is untagged when crossing a trunk port?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Data"
+        },
+        {
+          "id": "opt-1",
+          "text": "Default"
+        },
+        {
+          "id": "opt-2",
+          "text": "Native"
+        },
+        {
+          "id": "opt-3",
+          "text": "Management"
+        },
+        {
+          "id": "opt-4",
+          "text": "VLAN 1"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.3\n\nA native VLAN is the VLAN that does not receive a VLAN tag in the IEEE 802.1Q frame header. Cisco best practices recommend the use of an unused VLAN (not a data VLAN, the default VLAN of VLAN 1, or the management VLAN) as the native VLAN whenever possible.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q18",
+      "checkpointId": "mod-03",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two primary benefits of using VLANs? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A reduction in the number of trunk links"
+        },
+        {
+          "id": "opt-1",
+          "text": "Cost reduction"
+        },
+        {
+          "id": "opt-2",
+          "text": "Improved IT staff efficiency"
+        },
+        {
+          "id": "opt-3",
+          "text": "No required configuration"
+        },
+        {
+          "id": "opt-4",
+          "text": "Reduced security"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.2\n\nCost reduction and improved IT staff efficiency are all benefits of using VLANs, along with higher performance, broadcast storm mitigation, and simpler project and application management. End users are not usually aware of VLANs, and VLANs do require configuration. Because VLANs are assigned to access ports, they do not reduce the number of trunk links. VLANs increase security by segmenting traffic.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q19",
+      "checkpointId": "mod-03",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command displays the encapsulation type, the voice VLAN ID, and the access mode VLAN for the Fa0/1 interface?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "show interfaces Fa0/1 switchport"
+        },
+        {
+          "id": "opt-1",
+          "text": "show interfaces trunk"
+        },
+        {
+          "id": "opt-2",
+          "text": "show mac address-table interface Fa0/1"
+        },
+        {
+          "id": "opt-3",
+          "text": "show vlan brief"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.8\n\nThe show interfaces switchport command displays the following information for a given port: Switchport, Administrative Mode, Operational Mode, Administrative Trunking Encapsulation, Operational Trunking Encapsulation, Negotiation of Trunking, Access Mode VLAN, Trunking Native Mode VLAN, Administrative Native VLAN tagging, Voice VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q20",
+      "checkpointId": "mod-03",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What must the network administrator do to remove FastEthernet 0/1 from VLAN 2 and assign it to VLAN 3?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Enter the no shutdown interface config command on Fa0/1."
+        },
+        {
+          "id": "opt-1",
+          "text": "Enter the no vlan 2 and the vlan 3 global config commands."
+        },
+        {
+          "id": "opt-2",
+          "text": "Enter the switchport access vlan 3 interface config command on Fa0/1."
+        },
+        {
+          "id": "opt-3",
+          "text": "Enter the switchport trunk native vlan 3 interface config command on Fa0/1."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.9\n\nEntering the switchport access vlan 3 interface config command on Fa0/1 replaces the current port VLAN assignment from VLAN 2 to VLAN 3.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q21",
+      "checkpointId": "mod-03",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A Cisco Catalyst switch has been added to support the use of multiple VLANs as part of an enterprise network. The network technician finds it necessary to clear all VLAN information from the switch in order to incorporate a new network design. What should the technician do to accomplish this task?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Delete the IP address that is assigned to the management VLAN and reboot the switch."
+        },
+        {
+          "id": "opt-1",
+          "text": "Delete the startup configuration and the vlan.dat file in the flash memory of the switch and reboot the switch."
+        },
+        {
+          "id": "opt-2",
+          "text": "Erase the running configuration and reboot the switch."
+        },
+        {
+          "id": "opt-3",
+          "text": "Erase the startup configuration and reboot the switch."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.10\n\nTo restore a Catalyst switch to its factory default condition, unplug all cables except the console and power cable from the switch. Then enter the erase startup-config privileged EXEC mode command followed by the delete vlan.dat command and reboot the switch.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q22",
+      "checkpointId": "mod-03",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two characteristics match extended range VLANs? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "CDP can be used to learn and store these VLANs."
+        },
+        {
+          "id": "opt-1",
+          "text": "They are commonly used in small networks."
+        },
+        {
+          "id": "opt-2",
+          "text": "They are saved in the running-config file by default."
+        },
+        {
+          "id": "opt-3",
+          "text": "VLAN IDs exist between 1006 to 4094."
+        },
+        {
+          "id": "opt-4",
+          "text": "VLANs are initialized from flash memory."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.1\n\nExtended range VLANs are stored in the running-configuration file by default and must be saved after being configured. Extended VLANs use the VLAN IDs from 1006 to 4094.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q23",
+      "checkpointId": "mod-03",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What happens to switch ports after the VLAN to which they are assigned is deleted?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The ports are assigned to VLAN 1, the default VLAN."
+        },
+        {
+          "id": "opt-1",
+          "text": "The ports are disabled and must be re-enabled using the no shutdown command."
+        },
+        {
+          "id": "opt-2",
+          "text": "The ports are placed in trunk mode."
+        },
+        {
+          "id": "opt-3",
+          "text": "The ports stop communicating with the attached devices."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.10\n\nAny ports that are not moved to an active VLAN cannot communicate with other hosts after the VLAN is deleted. They must be assigned to an active VLAN or their VLAN must be created.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod03-q24",
+      "checkpointId": "mod-03",
+      "originalNumber": 24,
+      "sequenceNumber": 24,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "You must configure a trunk link between a Cisco Catalyst 2960 switch to another vendor Layer 2 switch. Which two commands should be configured to enable the trunk link? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "switchport mode access"
+        },
+        {
+          "id": "opt-1",
+          "text": "switchport mode dynamic auto"
+        },
+        {
+          "id": "opt-2",
+          "text": "switchport mode dynamic desirable"
+        },
+        {
+          "id": "opt-3",
+          "text": "switchport mode trunk"
+        },
+        {
+          "id": "opt-4",
+          "text": "switchport nonegotiate"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 3.5.1\n\nTo enable trunking from a Cisco switch to a device that does not support DTP, use the switchport mode trunk and switchport nonegotiate interface configuration mode commands. This causes the interface to become a trunk, but it will not generate DTP frames.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

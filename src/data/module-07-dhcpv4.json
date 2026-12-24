@@ -1,0 +1,904 @@
+{
+  "id": "mod-07",
+  "slug": "mod07",
+  "category": "module",
+  "order": 14,
+  "moduleRange": "Module 7 • 7.4.4",
+  "title": "DHCPv4 Configuration",
+  "sourceUrl": "https://itexamanswers.net/7-4-4-module-quiz-dhcpv4-answers.html",
+  "questionCount": 22,
+  "questions": [
+    {
+      "id": "mod07-q1",
+      "checkpointId": "mod-07",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "A DHCP-enabled client PC has just booted. During which two steps will the client PC use broadcast messages when communicating with a DHCP server? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCPNAK"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCPREQUEST"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCPOFFER"
+        },
+        {
+          "id": "opt-3",
+          "text": "DHCPACK"
+        },
+        {
+          "id": "opt-4",
+          "text": "DHCPDISCOVER"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nAll DHCP messages between a DHCP-enabled client and a DHCP server are using broadcast messages until after the DHCPACK message. The DHCPDISCOVER and DHCPREQUEST messages are the only messages that are sent by a DHCP-enabled client. All DHCP messages between a DHCP-enabled client and a DHCP server use broadcast messages when the client is obtaining a lease for the first time.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q2",
+      "checkpointId": "mod-07",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An administrator issues the commands:\n\nWhat is the administrator trying to achieve?",
+      "promptCodeBlocks": [
+        "Router(config)# interface g0/1\nRouter(config-if)# ip address dhcp"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "configuring the router to act as a DHCPv4 server"
+        },
+        {
+          "id": "opt-1",
+          "text": "configuring the router to act as a relay agent"
+        },
+        {
+          "id": "opt-2",
+          "text": "configuring the router to resolve IP address conflicts"
+        },
+        {
+          "id": "opt-3",
+          "text": "configuring the router to obtain IP parameters from a DHCPv4 server"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.3.1\n\nThe ip address dhcp command activates the DHCPv4 client on a given interface. By doing this, the router will obtain the IP parameters from a DHCPv4 server.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q3",
+      "checkpointId": "mod-07",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When a client is requesting an initial address lease from a DHCP server, why is the DHCPREQUEST message sent as a broadcast?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The client does not yet know the IP address of the DHCP server that sent the offer."
+        },
+        {
+          "id": "opt-1",
+          "text": "The client may have received offers from multiple servers, and the broadcast serves to implicitly decline those other offers."
+        },
+        {
+          "id": "opt-2",
+          "text": "The client does not have a MAC address assigned yet, so it cannot send a unicast message at Layer 2."
+        },
+        {
+          "id": "opt-3",
+          "text": "The DHCP server may be on a different subnet, so the request must be sent as a broadcast."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nDuring the initial DHCP exchange between a client and server, the client broadcasts a DHCPDISCOVER message looking for DHCP servers. Multiple servers may be configured to respond to this request with DHCPOFFER messages. The client will choose the lease from one of the servers by sending a DHCPREQUEST message. It sends this message as a broadcast so that the other DHCP servers that sent offers will know that their offers were declined and the corresponding address can go back into the pool.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q4",
+      "checkpointId": "mod-07",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which DHCP IPv4 message contains the following information?\n\nDestination address: 255.255.255.255\n\nClient IPv4 address: 0.0.0.0\n\nDefault gateway address: 0.0.0.0\n\nSubnet mask: 0.0.0.0",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCPDISCOVER"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCPOFFER"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCPACK"
+        },
+        {
+          "id": "opt-3",
+          "text": "DHCPREQUEST"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nA client will first send the DHCPDISCOVER broadcast message to find DHCPv4 servers on the network. This message will have the limited broadcast address, 255.255.255.255, as the destination address. The client IPv4 address, the default gateway address, and subnet fields will all be 0.0.0.0 because these have not yet been configured on the client. When the DHCPv4 server receives a DHCPDISCOVER message, it reserves an available IPv4 address to lease to the client and sends the unicast DHCPOFFER message to the requesting client. When the client receives the DHCPOFFER from the server, it sends back a DHCPREQUEST broadcast message. On receiving the DHCPREQUEST message, the server replies with a unicast DHCPACK message.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q5",
+      "checkpointId": "mod-07",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What kind of message is sent by a DHCPv4 client requesting an IP address?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCPDISCOVER unicast message"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCPDISCOVER broadcast message"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCPOFFER unicast message"
+        },
+        {
+          "id": "opt-3",
+          "text": "DHCPACK unicast message"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nWhen the DHCPv4 client requests an IP address, it sends a DHCPDISCOVER broadcast message seeking a DHCPv4 server on the network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q6",
+      "checkpointId": "mod-07",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "As a DHCPv4 client lease is about to expire, what is the message that the client sends the DHCP server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCPDISCOVER"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCPREQUEST"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCPACK"
+        },
+        {
+          "id": "opt-3",
+          "text": "DHCPOFFER"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.4\n\nWhen a DHCP client lease is about to expire, the client sends a DHCPREQUEST message to the DHCPv4 server that originally provided the IPv4 address.​ This allows the client to request that the lease be extended.​",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q7",
+      "checkpointId": "mod-07",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the destination IP address when an IPv4 host sends a DHCPDISCOVER message?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "192.168.1.1"
+        },
+        {
+          "id": "opt-1",
+          "text": "255.255.255.255"
+        },
+        {
+          "id": "opt-2",
+          "text": "0.0.0.0"
+        },
+        {
+          "id": "opt-3",
+          "text": "224.0.0.1"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nBecause a DHCP client does not have a valid IPv4 address, it must use a broadcast IP address of 255.255.255.255 as the destination address to communicate with the DHCP server. The DHCPDISCOVER message sent by the client is the first message sent in order to make initial contact with a DHCP server.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q8",
+      "checkpointId": "mod-07",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "If more than one DHCP server is available on the local network, in which order will DHCP messages be sent between a host and a DHCP server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "acknowledgment, request, offer, discover"
+        },
+        {
+          "id": "opt-1",
+          "text": "request, discover, offer, acknowledgment"
+        },
+        {
+          "id": "opt-2",
+          "text": "discover, offer, request, acknowledgment"
+        },
+        {
+          "id": "opt-3",
+          "text": "request, acknowledgment, discover, offer"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nA DHCP host broadcasts a DHCP discover message to locate available servers. If more than one DHCP server is available, each server will respond to the host with a unicast DHCP offer message, which offers a lease to the client. The client then broadcasts a DHCP request message that identifies the specific server and offer that the client will accept. The identified server will unicast a DHCP acknowledgment message to finalize the offer.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q9",
+      "checkpointId": "mod-07",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the most likely scenario in which the WAN interface of a router would be configured as a DHCP client to be assigned a dynamic IP address from an ISP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "There is a web server for public access on the LAN that is attached to the router."
+        },
+        {
+          "id": "opt-1",
+          "text": "The router is configured as a DHCP server."
+        },
+        {
+          "id": "opt-2",
+          "text": "The router is also the gateway for a LAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "It is a SOHO or home broadband router."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.3.1\n\nSOHO and home broadband routers are typically set to acquire an IPv4 address automatically from the ISP. The IP address that is assigned is typically a dynamic address to reduce the cost, but a static IP address is possible with more cost. However, if the router is assigned a dynamic IP address, DNS issues will result in the web server behind the router not being easily accessible to the public. Routers are typically also gateways for LANs, but this has no bearing on whether the router is configured as a DHCP client on its WAN link or not. Likewise, a router can be configured to be a DHCP client in order to obtain an IP address from the ISP, but at the same time, it can be configured as a DHCP server to serve the IP addressing for the devices on its LAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q10",
+      "checkpointId": "mod-07",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which is a DHCPv4 address allocation method that assigns IPv4 addresses for a limited lease period?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "manual allocation"
+        },
+        {
+          "id": "opt-1",
+          "text": "dynamic allocation"
+        },
+        {
+          "id": "opt-2",
+          "text": "pre-allocation"
+        },
+        {
+          "id": "opt-3",
+          "text": "automatic allocation"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.1\n\nDynamic allocation is the most commonly implemented allocation mechanism. It leases the IP parameters for a predefined period of time.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q11",
+      "checkpointId": "mod-07",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the reason why the DHCPREQUEST message is sent as a broadcast during the DHCPv4 process?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "for routers to fill their routing tables with this new information"
+        },
+        {
+          "id": "opt-1",
+          "text": "to notify other hosts not to request the same IP address"
+        },
+        {
+          "id": "opt-2",
+          "text": "for hosts on other subnets to receive the information"
+        },
+        {
+          "id": "opt-3",
+          "text": "to notify other DHCP servers on the subnet that the IP address was leased"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nThe DHCPREQUEST message is broadcast to inform other DHCP servers that an IP address has been leased.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q12",
+      "checkpointId": "mod-07",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "How is a DHCPDISCOVER transmitted on a network to reach a DHCP server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A DHCPDISCOVER message is sent with the IP address of the default gateway as the destination address."
+        },
+        {
+          "id": "opt-1",
+          "text": "A DHCPDISCOVER message is sent with a multicast IP address that all DHCP servers listen to as the destination address."
+        },
+        {
+          "id": "opt-2",
+          "text": "A DHCPDISCOVER message is sent with the broadcast IP address as the destination address."
+        },
+        {
+          "id": "opt-3",
+          "text": "A DHCPDISCOVER message is sent with the IP address of the DHCP server as the destination address."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nThe DHCPDISCOVER message is sent by a DHCPv4 client and targets a broadcast IP along with the destination port 67. The DHCPv4 server or servers respond to the DHCPv4 clients by targeting port 68.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q13",
+      "checkpointId": "mod-07",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which destination IPv4 address does a DHCPv4 client use to send the initial DHCP Discover packet when the client is looking for a DHCP server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "224.0.0.1"
+        },
+        {
+          "id": "opt-1",
+          "text": "255.255.255.255"
+        },
+        {
+          "id": "opt-2",
+          "text": "127.0.0.1"
+        },
+        {
+          "id": "opt-3",
+          "text": "the IP address of the default gateway"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nBroadcast communications on a network may be directed or limited. A directed broadcast is sent to all hosts on a specific network. A limited broadcast is sent to 255.255.255.255. When a DHCP client needs to send a DHCP Discover packet in order to seek DHCP servers, the client will use this IP address of 255.255.255.255 as the destination in the IP header because it has no knowledge of the IP addresses of DHCP servers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q14",
+      "checkpointId": "mod-07",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Under which two circumstances would a router usually be configured as a DHCPv4 client? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "This is an ISP requirement."
+        },
+        {
+          "id": "opt-1",
+          "text": "The administrator needs the router to act as a relay agent."
+        },
+        {
+          "id": "opt-2",
+          "text": "The router is meant to provide IP addresses to the hosts."
+        },
+        {
+          "id": "opt-3",
+          "text": "The router is intended to be used as a SOHO gateway."
+        },
+        {
+          "id": "opt-4",
+          "text": "The router has a fixed IP address."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.3.1\n\nSOHO routers are frequently required by the ISP to be configured as DHCPv4 clients in order to be connected to the provider.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q15",
+      "checkpointId": "mod-07",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which address does a DHCPv4 server target when sending a DHCPOFFER message to a client that makes an address request?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "broadcast MAC address"
+        },
+        {
+          "id": "opt-1",
+          "text": "client hardware address"
+        },
+        {
+          "id": "opt-2",
+          "text": "gateway IP address"
+        },
+        {
+          "id": "opt-3",
+          "text": "client IP address"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nWhen a DHCPv4 client does not have an IPv4 address, a DHCPv4 server will send a DHCPOFFER message back to the client hardware address of the requesting DHCPv4 client.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q16",
+      "checkpointId": "mod-07",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which DHCPv4 message will a client send to accept an IPv4 address that is offered by a DHCP server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Broadcast DHCPACK"
+        },
+        {
+          "id": "opt-1",
+          "text": "Broadcast DHCPREQUEST"
+        },
+        {
+          "id": "opt-2",
+          "text": "Unicast DHCPACK"
+        },
+        {
+          "id": "opt-3",
+          "text": "Unicast DHCPREQUEST"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nWhen a DHCP client receives DHCPOFFER messages, it will send a broadcast DHCPREQUEST message for two purposes. First, it indicates to the offering DHCP server that it would like to accept the offer and bind the IPv4 address. Second, it notifies any other responding DHCP servers that their offers are declined.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q17",
+      "checkpointId": "mod-07",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is an advantage of configuring a Cisco router as a relay agent?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It can forward both broadcast and multicast messages on behalf of clients."
+        },
+        {
+          "id": "opt-1",
+          "text": "It can provide relay services for multiple UDP services."
+        },
+        {
+          "id": "opt-2",
+          "text": "It reduces the response time from a DHCP server."
+        },
+        {
+          "id": "opt-3",
+          "text": "It will allow DHCPDISCOVER messages to pass without alteration"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.9\n\nBy default, the ip helper-address command forwards the following eight UDP services:\n\nPort 37: Time\n\nPort 49: TACACS\n\nPort 53: DNS\n\nPort 67: DHCP/BOOTP client\n\nPort 68: DHCP/BOOTP server\n\nPort 69: TFTP\n\nPort 137: NetBIOS name service\n\nPort 138: NetBIOS datagram service",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q18",
+      "checkpointId": "mod-07",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A host on the 10.10.100.0/24 LAN is not being assigned an IPv4 address by an enterprise DHCP server with the address 10.10.200.10/24. What is the best way for the network engineer to resolve this problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Issue the default-router 10.10.200.10 command at the DHCP configuration prompt on the 10.10.100.0/24 LAN gateway router."
+        },
+        {
+          "id": "opt-1",
+          "text": "Issue the ip helper-address 10.10.100.0 command on the router interface that is the 10.10.200.0/24 gateway."
+        },
+        {
+          "id": "opt-2",
+          "text": "Issue the ip helper-address 10.10.200.10 command on the router interface that is the 10.10.100.0/24 gateway."
+        },
+        {
+          "id": "opt-3",
+          "text": "Issue the network 10.10.200.0 255.255.255.0 command at the DHCP configuration prompt on the 10.10.100.0/24 LAN gateway router."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.8\n\nThe DHCP server is not on the same network as the hosts, so DHCP relay agent is required. This is achieved by issuing the ip helper-address command on the interface of the router that contains the DHCPv4 clients, in order to direct DHCP messages to the DHCPv4 server IPv4 address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q19",
+      "checkpointId": "mod-07",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is accomplished by the ip dhcp excluded-address 10.10.4.1 10.10.4.5 command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The DHCP server will ignore all traffic from clients with IPv4 addresses 10.10.4.1 to 10.10.4.5."
+        },
+        {
+          "id": "opt-1",
+          "text": "The DHCP server will not issue IPv4 addresses ranging from 10.10.4.1 to 10.10.4.5."
+        },
+        {
+          "id": "opt-2",
+          "text": "Traffic destined for 10.10.4.1 to 10.10.4.5 will be denied."
+        },
+        {
+          "id": "opt-3",
+          "text": "Traffic from clients with IPv4 addresses 10.10.4.1 to 10.10.4.5 will be denied."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.2\n\nThe router functioning as the DHCPv4 server assigns all IPv4 addresses in a DHCPv4 address pool except addresses specified by the ip dhcp excluded-address low-address [high-address] global config command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q20",
+      "checkpointId": "mod-07",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which Windows command combination would enable a DHCPv4 client to reinstate its IPv4 configuration?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Enter ip config /release and then ip config /autonegotiate"
+        },
+        {
+          "id": "opt-1",
+          "text": "Enter ip config /release and then ip config /renew"
+        },
+        {
+          "id": "opt-2",
+          "text": "Enter ipconfig /release and then ipconfig /autonegotiate"
+        },
+        {
+          "id": "opt-3",
+          "text": "Enter ipconfig /release and then ipconfig /renew"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.8\n\nThe ipconfig /release Windows command releases the current host IPv4 configuration and the ipconfig /renew Windows command attempts to renew the IPv4 addressing with the DHCPv4 server.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q21",
+      "checkpointId": "mod-07",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command issued on R1 can be used to verify the current IPv4 address and MAC address binding?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "R1# show ip dhcp binding"
+        },
+        {
+          "id": "opt-1",
+          "text": "R1# show ip dhcp pool"
+        },
+        {
+          "id": "opt-2",
+          "text": "R1# show ip dhcp server statistics"
+        },
+        {
+          "id": "opt-3",
+          "text": "R1# show running-config | section dhcp"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 7.2.4\n\nThe show ip dhcp binding command will show the leases, including IPv4 addresses, MAC addresses, lease expiration, type of lease, client ID, and username.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod07-q22",
+      "checkpointId": "mod-07",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which DHCP operation statement is true?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A DHCP client must wait for lease expiration before sending a new DHCPREQUEST message."
+        },
+        {
+          "id": "opt-1",
+          "text": "If a DHCP client receives several DHCPOFFER messages from different servers, it sends a unicast DHCPACK message to the selected server."
+        },
+        {
+          "id": "opt-2",
+          "text": "The DHCPDISCOVER message contains the IPv4 address and subnet mask to be assigned, the IPv4 address of the DNS server, and the IPv4 address of the default gateway."
+        },
+        {
+          "id": "opt-3",
+          "text": "When a DHCP client boots, it broadcasts a DHCPDISCOVER message to identify an available DHCP server on the network."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 7.1.3\n\nThe client broadcasts a DHCPDISCOVER message to identify any available DHCP servers on the network. A DHCP server replies with a DHCPOFFER message. This message offers to the client a lease that contains such information as the IPv4 address and subnet mask to be assigned, the IPv4 address of the DNS server, and the IPv4 address of the default gateway. After the client receives the lease, the received information must be renewed through another DHCPREQUEST message prior to the lease expiration.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

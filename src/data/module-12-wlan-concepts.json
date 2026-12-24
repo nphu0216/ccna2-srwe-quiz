@@ -1,0 +1,1036 @@
+{
+  "id": "mod-12",
+  "slug": "mod12",
+  "category": "module",
+  "order": 19,
+  "moduleRange": "Module 12 • 12.8.2",
+  "title": "WLAN Concepts",
+  "sourceUrl": "https://itexamanswers.net/12-8-2-module-quiz-wlan-concepts-answers.html",
+  "questionCount": 24,
+  "questions": [
+    {
+      "id": "mod12-q1",
+      "checkpointId": "mod-12",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "In the context of mobile devices, what does the term tethering involve?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "connecting a mobile device to a USB port on a computer in order to charge the mobile device"
+        },
+        {
+          "id": "opt-1",
+          "text": "connecting a mobile device to another mobile device or computer to share a network connection"
+        },
+        {
+          "id": "opt-2",
+          "text": "connecting a mobile device to a 4G cellular network"
+        },
+        {
+          "id": "opt-3",
+          "text": "connecting a mobile device to a hands-free headset"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.2\n\nTethering allows a laptop or PC to use the Internet connection of a mobile device such as a cell phone, usually through a cellular data connection. This allows devices to connect to the Internet in locations where there is no Wi-Fi or cabled connection, but where there is still a cellular data connection.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q2",
+      "checkpointId": "mod-12",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which feature of 802.11n wireless access points allows them to transmit data at faster speeds than previous versions of 802.11 Wi-Fi standards did?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "SPS"
+        },
+        {
+          "id": "opt-1",
+          "text": "WPS"
+        },
+        {
+          "id": "opt-2",
+          "text": "MITM"
+        },
+        {
+          "id": "opt-3",
+          "text": "MIMO"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.4\n\nMultiple-input multiple-output (MIMO) technology allows 802.11n devices to use multiple antennas in order to increase the available bandwidth for the wireless network. Single Point Setup (SPS) is a Cisco technology that makes AP deployment easier by supporting clustering from a single management interface. Wi-Fi Protected Setup (WPS) is used to simplify connecting clients to secure wireless networks. Man-in-the-middle (MITM) is a type of security attack where the attacker attempts to insert themselves into the middle of a data stream.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q3",
+      "checkpointId": "mod-12",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which method of wireless authentication is currently considered to be the strongest?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "open"
+        },
+        {
+          "id": "opt-1",
+          "text": "WPA"
+        },
+        {
+          "id": "opt-2",
+          "text": "WPA2"
+        },
+        {
+          "id": "opt-3",
+          "text": "WEP"
+        },
+        {
+          "id": "opt-4",
+          "text": "shared key"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.7.4\n\nWPA2 can use the AES encryption standard, which is currently the strongest method of encrypting wireless data.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q4",
+      "checkpointId": "mod-12",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which parameter is commonly used to identify a wireless network name when a home wireless AP is being configured?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "SSID"
+        },
+        {
+          "id": "opt-1",
+          "text": "BESS"
+        },
+        {
+          "id": "opt-2",
+          "text": "ad hoc"
+        },
+        {
+          "id": "opt-3",
+          "text": "ESS"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.6\n\nThe SSID is used to name a wireless network. This parameter is required in order for a wireless client to attach to a wireless AP.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q5",
+      "checkpointId": "mod-12",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which characteristic describes a wireless client operating in active mode?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ability to dynamically change channels"
+        },
+        {
+          "id": "opt-1",
+          "text": "must be configured for security before attaching to an AP"
+        },
+        {
+          "id": "opt-2",
+          "text": "must know the SSID to connect to an AP"
+        },
+        {
+          "id": "opt-3",
+          "text": "broadcasts probes that request the SSID"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.7\n\nA wireless client operating in active mode must know the name of the SSID. Probe requests are broadcast by a client across multiple channels and include the SSID name and supported standards. Active mode is used if an AP is configured to not broadcast beacon frames.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q6",
+      "checkpointId": "mod-12",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which IEEE standard operates at wireless frequencies in both the 5 GHz and 2.4 GHz ranges?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "802.11a"
+        },
+        {
+          "id": "opt-1",
+          "text": "802.11g"
+        },
+        {
+          "id": "opt-2",
+          "text": "802.11b"
+        },
+        {
+          "id": "opt-3",
+          "text": "802.11n"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.4\n\nThe 802.11n standard is backwards compatible with both the 802.11a and 802.11b standards and therefore operates at both 5 GHz and 2.4 GHz.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q7",
+      "checkpointId": "mod-12",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement describes an autonomous access point?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It is a standalone access point."
+        },
+        {
+          "id": "opt-1",
+          "text": "It is managed by a WLAN controller."
+        },
+        {
+          "id": "opt-2",
+          "text": "It is server-dependent."
+        },
+        {
+          "id": "opt-3",
+          "text": "It is used for networks that require a large number of access points."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 12.2.5\n\nAn autonomous access point is used in environments that require a small number of access points. As network demands increase, more access points can be added to the environment with each access point acting independently of another. An autonomous access point can be configured using either a GUI or CLI.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q8",
+      "checkpointId": "mod-12",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two roles are typically performed by a wireless router that is used in a home or small business? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Ethernet switch"
+        },
+        {
+          "id": "opt-1",
+          "text": "RADIUS authentication server"
+        },
+        {
+          "id": "opt-2",
+          "text": "repeater"
+        },
+        {
+          "id": "opt-3",
+          "text": "WLAN controller"
+        },
+        {
+          "id": "opt-4",
+          "text": "access point"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 12.2.3\n\nIn addition to its roles as router, a typical SOHO wireless router acts as both a wireless access point and an Ethernet switch. RADIUS authentication is provided by an external server. A WLAN controller is used in enterprise deployments to manage groups of lightweight access points. A repeater is a device that enhances an incoming signal and retransmits it.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q9",
+      "checkpointId": "mod-12",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which protocol and port numbers are used by both IPv4 and IPv6 CAPWAP tunnels? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "TCP"
+        },
+        {
+          "id": "opt-1",
+          "text": "ICMP"
+        },
+        {
+          "id": "opt-2",
+          "text": "UDP"
+        },
+        {
+          "id": "opt-3",
+          "text": "17 and 163"
+        },
+        {
+          "id": "opt-4",
+          "text": "5246 and 5247"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 12.4.2\n\nCAPWAP can operate either over IPv4 or IPv6 and can use UDP ports 5246 and 5247.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q10",
+      "checkpointId": "mod-12",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "If three 802.11b access points need to be deployed in close proximity, which three frequency channels should be used? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "8"
+        },
+        {
+          "id": "opt-1",
+          "text": "1"
+        },
+        {
+          "id": "opt-2",
+          "text": "3"
+        },
+        {
+          "id": "opt-3",
+          "text": "11"
+        },
+        {
+          "id": "opt-4",
+          "text": "6"
+        },
+        {
+          "id": "opt-5",
+          "text": "5"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-3",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 12.5.2\n\nIn order to minimize interference, one of the three non-overlapping channels should be used in 2.4GHz Wi-Fi networks: 1, 6, or 11.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q11",
+      "checkpointId": "mod-12",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of telecommunication technology is used to provide Internet access to vessels at sea?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "satellite"
+        },
+        {
+          "id": "opt-1",
+          "text": "cellular"
+        },
+        {
+          "id": "opt-2",
+          "text": "WiMax"
+        },
+        {
+          "id": "opt-3",
+          "text": "municipal WiFi"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.3\n\nInternet access by means of satellites is available across the world. Temporary installations, airplanes in flight, and naval vessels benefit from the use of satellite internet. Municipal Wi-Fi, WiMax, and cellular technology are not able to support the mobile requirements of naval vessels and airplanes in transit.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q12",
+      "checkpointId": "mod-12",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which wireless network topology is being configured by a technician who is installing a keyboard, a mouse, and headphones, each of which uses Bluetooth?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "hotspot"
+        },
+        {
+          "id": "opt-1",
+          "text": "ad hoc mode"
+        },
+        {
+          "id": "opt-2",
+          "text": "infrastructure mode"
+        },
+        {
+          "id": "opt-3",
+          "text": "mixed mode"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.2\n\nTethering enables a wireless device such as a phone to provide wireless Internet connectivity to other devices, thus creating a hotspot. Infrastructure mode is the type of wireless network that is created when an access point is being used. Mixed mode allows older wireless NICs to attach to an access point that can use a newer wireless standard.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q13",
+      "checkpointId": "mod-12",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless topology is created when two or more Basic Service Sets are interconnected by Ethernet?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "BSS"
+        },
+        {
+          "id": "opt-1",
+          "text": "ESS"
+        },
+        {
+          "id": "opt-2",
+          "text": "ad hoc WLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "IBISS"
+        },
+        {
+          "id": "opt-4",
+          "text": "WiFi Direct"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.3\n\nWireless devices operate in either ad hoc or infrastructure modes. An ad hoc WLAN, also referred to as an independent basic service set (IBISS), operates on a peer-to-peer basis without a network. Infrastructure modes can consist of a single Basic Service Set (BSS) with an AP interconnecting associated stations, or an Extended Service Set (ESS), with two or more BSSes interconnected over a wire distribution system such as Ethernet. WiFi Direct is a compatibility certification unrelated to WLAN topologies.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q14",
+      "checkpointId": "mod-12",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What Wi-Fi management frame is regularly broadcast by APs to announce their presence?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "association"
+        },
+        {
+          "id": "opt-1",
+          "text": "beacon"
+        },
+        {
+          "id": "opt-2",
+          "text": "probe"
+        },
+        {
+          "id": "opt-3",
+          "text": "authentication"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.7\n\nBeacon frames are broadcast periodically by the AP to advertise its wireless networks to potential clients. Probing, association, and authentication frames are only sent when a client is associating to the AP.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q15",
+      "checkpointId": "mod-12",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An AP regularly broadcasts which type of management frame?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Authentication"
+        },
+        {
+          "id": "opt-1",
+          "text": "Beacon"
+        },
+        {
+          "id": "opt-2",
+          "text": "Probe request"
+        },
+        {
+          "id": "opt-3",
+          "text": "Probe response"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.7\n\nBeacons are the only management frame that may regularly be broadcast by an AP. Probing, authentication, and association frames are used only during the association (or reassociation) process.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q16",
+      "checkpointId": "mod-12",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of wireless antenna is best suited for providing coverage in large open spaces, such as hallways or large conference rooms?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Directional"
+        },
+        {
+          "id": "opt-1",
+          "text": "Omnidirectional"
+        },
+        {
+          "id": "opt-2",
+          "text": "Parabolic dish"
+        },
+        {
+          "id": "opt-3",
+          "text": "Yagi"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.2.6\n\nOmnidirectional antennas send the radio signals in a 360 degree pattern around the antenna. This provides coverage to devices situated anywhere around the access point. Dishes, directional, and Yagi antennas focus the radio signals in a single direction, making them less suitable for covering large, open areas.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q17",
+      "checkpointId": "mod-12",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which wireless security method requires clients to manually identify the SSID to connect to the WLAN?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "MAC Address Filtering"
+        },
+        {
+          "id": "opt-1",
+          "text": "IP Address Filtering"
+        },
+        {
+          "id": "opt-2",
+          "text": "SSID cloaking"
+        },
+        {
+          "id": "opt-3",
+          "text": "SSID disclosing"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.7.2\n\nSSID cloaking is a weak security feature that is performed by APs and some wireless routers by allowing the SSID beacon frame to be disabled. Although clients have to manually identify the SSID to be connected to the network, the SSID can be easily discovered.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q18",
+      "checkpointId": "mod-12",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are the two methods that a wireless client can use to discover an AP? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Delivering a broadcast frame"
+        },
+        {
+          "id": "opt-1",
+          "text": "Initiating a three-way handshake"
+        },
+        {
+          "id": "opt-2",
+          "text": "Receiving a broadcast beacon frame probe response"
+        },
+        {
+          "id": "opt-3",
+          "text": "Sending an ARP request"
+        },
+        {
+          "id": "opt-4",
+          "text": "Transmitting a probe request"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.7\n\nTwo methods can be used by a wireless device to discover and register with an access point: passive mode and active mode. In passive mode, the AP sends a broadcast beacon frame that contains the SSID and other wireless settings. In active mode, the wireless device must be manually configured for the SSID, and then the device broadcasts a probe request.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q19",
+      "checkpointId": "mod-12",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of wireless network topology would be used in a medium to large organization?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Ad hoc"
+        },
+        {
+          "id": "opt-1",
+          "text": "Hotspot"
+        },
+        {
+          "id": "opt-2",
+          "text": "Infrastructure"
+        },
+        {
+          "id": "opt-3",
+          "text": "Mixed mode"
+        },
+        {
+          "id": "opt-4",
+          "text": "Tethering"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.2\n\nAd hoc mode (also known as independent basic service set or IBSS) is used in a peer-to-peer wireless network, such as when Bluetooth is used. A variation of the ad hoc topology exists when a smart phone or tablet with cellular data access is enabled to create a personal wireless hotspot. Mixed mode allows older wireless NICs to attach to an access point that can use a newer wireless standard.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q20",
+      "checkpointId": "mod-12",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What IEEE 802.11 wireless standards operate only in the 2.4 GHz range? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "802.11a"
+        },
+        {
+          "id": "opt-1",
+          "text": "802.11b"
+        },
+        {
+          "id": "opt-2",
+          "text": "802.11g"
+        },
+        {
+          "id": "opt-3",
+          "text": "802.11n"
+        },
+        {
+          "id": "opt-4",
+          "text": "802.11ac"
+        },
+        {
+          "id": "opt-5",
+          "text": "802.11ad"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.4\n\nThe 802.11a and 802.11ac standards operate only in the 5 GHZ range. The 802.11b and 802.11g standards operate only in the 2.4 GHz range. The 802.11n standard operates in both the 2.4 and 5 GHz ranges. The 802.11ad standard operates in the 2.4, 5, and 60 GHz ranges.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q21",
+      "checkpointId": "mod-12",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which IEEE wireless standard is backward compatible with older wireless protocols and supports data rates up to 1.3 Gb/s?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "802.11"
+        },
+        {
+          "id": "opt-1",
+          "text": "802.11a"
+        },
+        {
+          "id": "opt-2",
+          "text": "802.11ac"
+        },
+        {
+          "id": "opt-3",
+          "text": "802.11g"
+        },
+        {
+          "id": "opt-4",
+          "text": "802.11n"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.4\n\n802.11ac provides data rates up to 1.3 Gbps and is still backward compatible with 802.11a/b/g/n devices. 802.11g and 802.11n are older standards that cannot reach speeds over 1 Gbps.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q22",
+      "checkpointId": "mod-12",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "In a 2.4 GHz wireless network, which three channels should be used to avoid interference from nearby wireless devices? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "0"
+        },
+        {
+          "id": "opt-1",
+          "text": "1"
+        },
+        {
+          "id": "opt-2",
+          "text": "3"
+        },
+        {
+          "id": "opt-3",
+          "text": "6"
+        },
+        {
+          "id": "opt-4",
+          "text": "9"
+        },
+        {
+          "id": "opt-5",
+          "text": "11"
+        },
+        {
+          "id": "opt-6",
+          "text": "14"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-3",
+        "opt-5"
+      ],
+      "explanation": {
+        "text": "Topic 12.5.2\n\nInterference occurs when one signal overlaps a channel reserved for another signal, causing possible distortion. The best practice for 2.4 GHz WLANs that require multiple APs is to use the non-overlapping channels 1, 6, and 11. These are selected because they are 5 channels apart and therefore minimize the interference with adjacent channels.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q23",
+      "checkpointId": "mod-12",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which authentication method is more secure but requires the services of a RADIUS server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "WEP Enterprise"
+        },
+        {
+          "id": "opt-1",
+          "text": "WPA Personal"
+        },
+        {
+          "id": "opt-2",
+          "text": "WPA Enterprise"
+        },
+        {
+          "id": "opt-3",
+          "text": "WPA2 Personal"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.7.5\n\nWPA and WPA2 Personal are intended for home or small office networks where users authenticate using a pre-shared key (PSK). WPA and WPA2 Enterprise is intended for enterprise networks but requires a RADIUS authentication server which provides additional security. WEP Enterprise is not a valid option.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod12-q24",
+      "checkpointId": "mod-12",
+      "originalNumber": 24,
+      "sequenceNumber": 24,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which option correctly describes when an AP openly advertises its service by periodically sending broadcast beacon frames containing the SSID, supported standards, and security settings?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Active mode"
+        },
+        {
+          "id": "opt-1",
+          "text": "Mixed mode"
+        },
+        {
+          "id": "opt-2",
+          "text": "Open authentication mode"
+        },
+        {
+          "id": "opt-3",
+          "text": "Passive mode"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.7\n\nWhen an access point is configured in passive mode, the SSID is broadcast so that the name of wireless network will appear in the listing of available networks for clients. Active is a mode used to configure an access point so that clients must know the SSID to connect to the access point. APs and wireless routers can operate in a mixed mode, meaning that that multiple wireless standards are supported. Open is an authentication mode for an access point that has no impact on the listing of available wireless networks for a client.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,3402 @@
+{
+  "id": "cp4-modules-10-13",
+  "slug": "cp4",
+  "category": "checkpoint",
+  "order": 4,
+  "moduleRange": "Modules 10 – 13",
+  "title": "L2 Security and WLANs",
+  "sourceUrl": "https://itexamanswers.net/ccna-2-v7-modules-10-13-l2-security-and-wlans-exam-answers.html",
+  "questionCount": 81,
+  "questions": [
+    {
+      "id": "cp4-q1",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which Layer 2 attack will result in legitimate users not getting valid IP addresses?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ARP spoofing"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCP starvation"
+        },
+        {
+          "id": "opt-2",
+          "text": "IP address spoofing"
+        },
+        {
+          "id": "opt-3",
+          "text": "MAC address flooding"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.5\n\nThe DHCP starvation attack causes the exhaustion of the IP address pool of a DHCP server before legitimate users can obtain valid IP addresses.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q2",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What mitigation plan is best for thwarting a DoS attack that is creating a MAC address table overflow?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Disable DTP."
+        },
+        {
+          "id": "opt-1",
+          "text": "Disable STP."
+        },
+        {
+          "id": "opt-2",
+          "text": "Enable port security."
+        },
+        {
+          "id": "opt-3",
+          "text": "Place unused ports in an unused VLAN."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.2\n\nA MAC address (CAM) table overflow attack, buffer overflow, and MAC address spoofing can all be mitigated by configuring port security. A network administrator would typically not want to disable STP because it prevents Layer 2 loops. DTP is disabled to prevent VLAN hopping. Placing unused ports in an unused VLAN prevents unauthorized wired connectivity.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q3",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three Cisco products focus on endpoint security solutions? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "IPS Sensor Appliance"
+        },
+        {
+          "id": "opt-1",
+          "text": "Web Security Appliance"
+        },
+        {
+          "id": "opt-2",
+          "text": "Email Security Appliance"
+        },
+        {
+          "id": "opt-3",
+          "text": "SSL/IPsec VPN Appliance"
+        },
+        {
+          "id": "opt-4",
+          "text": "Adaptive Security Appliance"
+        },
+        {
+          "id": "opt-5",
+          "text": "NAC Appliance"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-2",
+        "opt-5"
+      ],
+      "explanation": {
+        "text": "Topic 10.1.3\n\nThe primary components of endpoint security solutions are Cisco Email and Web Security appliances, and Cisco NAC appliance. ASA, SSL/IPsec VPN, and IPS sensor appliances all provide security solutions that focus on the enterprise network, not on endpoint devices.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q4",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "True or False?\n\nIn the 802.1X standard, the client attempting to access the network is referred to as the supplicant.",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "true"
+        },
+        {
+          "id": "opt-1",
+          "text": "false"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.6",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q5",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which authentication method stores usernames and passwords in the router and is ideal for small networks?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "server-based AAA over TACACS+"
+        },
+        {
+          "id": "opt-1",
+          "text": "local AAA over RADIUS"
+        },
+        {
+          "id": "opt-2",
+          "text": "server-based AAA"
+        },
+        {
+          "id": "opt-3",
+          "text": "local AAA over TACACS+"
+        },
+        {
+          "id": "opt-4",
+          "text": "local AAA"
+        },
+        {
+          "id": "opt-5",
+          "text": "server-based AAA over RADIUS"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.3\n\nIn a small network with a few network devices, AAA authentication can be implemented with the local database and with usernames and passwords stored on the network devices. Authentication using the TACACS+ or RADIUS protocol will require dedicated ACS servers although this authentication solution scales well in a large network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q6",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What represents a best practice concerning discovery protocols such as CDP and LLDP on network devices?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Enable CDP on edge devices, and enable LLDP on interior devices."
+        },
+        {
+          "id": "opt-1",
+          "text": "Use the open standard LLDP rather than CDP."
+        },
+        {
+          "id": "opt-2",
+          "text": "Use the default router settings for CDP and LLDP."
+        },
+        {
+          "id": "opt-3",
+          "text": "Disable both protocols on all interfaces where they are not required."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.10\n\nBoth discovery protocols can provide hackers with sensitive network information. They should not be enabled on edge devices, and should be disabled globally or on a per-interface basis if not required. CDP is enabled by default.​",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q7",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which protocol should be used to mitigate the vulnerability of using Telnet to remotely manage network devices?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "SNMP"
+        },
+        {
+          "id": "opt-1",
+          "text": "TFTP"
+        },
+        {
+          "id": "opt-2",
+          "text": "SSH"
+        },
+        {
+          "id": "opt-3",
+          "text": "SCP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.3.3\n\nTelnet uses plain text to communicate in a network. The username and password can be captured if the data transmission is intercepted. SSH encrypts data communications between two network devices. TFTP and SCP are used for file transfer over the network. SNMP is used in network management solutions.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q8",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement describes the behavior of a switch when the MAC address table is full?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It treats frames as unknown unicast and floods all incoming frames to all ports on the switch."
+        },
+        {
+          "id": "opt-1",
+          "text": "It treats frames as unknown unicast and floods all incoming frames to all ports across multiple switches."
+        },
+        {
+          "id": "opt-2",
+          "text": "It treats frames as unknown unicast and floods all incoming frames to all ports within the local VLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "It treats frames as unknown unicast and floods all incoming frames to all ports within the collision domain."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.4.2\n\nWhen the MAC address table is full, the switch treats the frame as an unknown unicast and begins to flood all incoming traffic to all ports only within the local VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q9",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What device is considered a supplicant during the 802.1X authentication process?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "the router that is serving as the default gateway"
+        },
+        {
+          "id": "opt-1",
+          "text": "the authentication server that is performing client authentication"
+        },
+        {
+          "id": "opt-2",
+          "text": "the client that is requesting authentication"
+        },
+        {
+          "id": "opt-3",
+          "text": "the switch that is controlling network access"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.6\n\nThe devices involved in the 802.1X authentication process are as follows:",
+        "bullets": [
+          "The supplicant, which is the client that is requesting network access",
+          "The authenticator, which is the switch that the client is connecting to and that is actually controlling physical network access",
+          "The authentication server, which performs the actual authentication"
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q10",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Port Fa0/2 has already been configured appropriately. The IP phone and PC work properly. Which switch configuration would be most appropriate for port Fa0/2 if the network administrator has the following goals?\n\nNo one is allowed to disconnect the IP phone or the PC and connect some other wired device.\n\nIf a different device is connected, port Fa0/2 is shut down.\n\nThe switch should automatically detect the MAC address of the IP phone and the PC and add those addresses to the running configuration.",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp4/q10-1-i211261v1n1_211261-177417.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i211261v1n1_211261.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "SWA(config-if)# switchport port-security\n\nSWA(config-if)# switchport port-security mac-address sticky"
+        },
+        {
+          "id": "opt-1",
+          "text": "SWA(config-if)# switchport port-security\n\nSWA(config-if)# switchport port-security maximum 2\n\nSWA(config-if)# switchport port-security mac-address sticky\n\nSWA(config-if)# switchport port-security violation restrict"
+        },
+        {
+          "id": "opt-2",
+          "text": "SWA(config-if)# switchport port-security mac-address sticky\n\nSWA(config-if)# switchport port-security maximum 2"
+        },
+        {
+          "id": "opt-3",
+          "text": "SWA(config-if)# switchport port-security\n\nSWA(config-if)# switchport port-security maximum 2\n\nSWA(config-if)# switchport port-security mac-address sticky"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.4\n\nThe default mode for a port security violation is to shut down the port so the switchport port-security violation command is not necessary. The switchport port-security command must be entered with no additional options to enable port security for the port. Then, additional port security options can be added.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q11",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. Port security has been configured on the Fa 0/12 interface of switch S1. What action will occur when PC1 is attached to switch S1 with the applied configuration?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp4/q11-1-i235949v1n1_updated94485-2d784e.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i235949v1n1_updated94485.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Frames from PC1 will be forwarded since the switchport port-security violation command is missing."
+        },
+        {
+          "id": "opt-1",
+          "text": "Frames from PC1 will be forwarded to its destination, and a log entry will be created."
+        },
+        {
+          "id": "opt-2",
+          "text": "Frames from PC1 will be forwarded to its destination, but a log entry will not be created."
+        },
+        {
+          "id": "opt-3",
+          "text": "Frames from PC1 will cause the interface to shut down immediately, and a log entry will be made."
+        },
+        {
+          "id": "opt-4",
+          "text": "Frames from PC1 will be dropped, and there will be no log of the violation."
+        },
+        {
+          "id": "opt-5",
+          "text": "Frames from PC1 will be dropped, and a log message will be created."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.6\n\nManual configuration of the single allowed MAC address has been entered for port fa0/12. PC1 has a different MAC address and when attached will cause the port to shut down (the default action), a log message to be automatically created, and the violation counter to increment. The default action of shutdown is recommended because the restrict option might fail if an attack is underway.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q12",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of VLAN-hopping attack may be prevented by designating an unused VLAN as the native VLAN?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCP spoofing"
+        },
+        {
+          "id": "opt-1",
+          "text": "DHCP starvation"
+        },
+        {
+          "id": "opt-2",
+          "text": "VLAN double-tagging"
+        },
+        {
+          "id": "opt-3",
+          "text": "DTP spoofing"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.3\n\nSpoofing DTP messages forces a switch into trunking mode as part of a VLAN-hopping attack, but VLAN double tagging works even if trunk ports are disabled. Changing the native VLAN from the default to an unused VLAN reduces the possibility of this type of attack. DHCP spoofing and DHCP starvation exploit vulnerabilities in the DHCP message exchange.​",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q13",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is configuring DAI on a switch with the command ip arp inspection validate src-mac. What is the purpose of this configuration command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It checks the source MAC address in the Ethernet header against the user-configured ARP ACLs."
+        },
+        {
+          "id": "opt-1",
+          "text": "It checks the source MAC address in the Ethernet header against the MAC address table."
+        },
+        {
+          "id": "opt-2",
+          "text": "It checks the source MAC address in the Ethernet header against the sender MAC address in the ARP body."
+        },
+        {
+          "id": "opt-3",
+          "text": "It checks the source MAC address in the Ethernet header against the target MAC address in the ARP body."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.4.3\n\nDAI can be configured to check for both destination or source MAC and IP addresses:",
+        "bullets": [
+          "Destination MAC - Checks the destination MAC address in the Ethernet header against the target MAC address in the ARP body.",
+          "Source MAC - Checks the source MAC address in the Ethernet header against the sender MAC address in the ARP body.",
+          "IP address - Checks the ARP body for invalid and unexpected IP addresses including addresses 0.0.0.0, 255.255.255.255, and all IP multicast addresses."
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q14",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two commands can be used to enable BPDU guard on a switch? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "S1(config)# spanning-tree bpduguard default"
+        },
+        {
+          "id": "opt-1",
+          "text": "S1(config-if)# spanning-tree portfast bpduguard"
+        },
+        {
+          "id": "opt-2",
+          "text": "S1(config)# spanning-tree portfast bpduguard default"
+        },
+        {
+          "id": "opt-3",
+          "text": "S1(config-if)# enable spanning-tree bpduguard"
+        },
+        {
+          "id": "opt-4",
+          "text": "S1(config-if)# spanning-tree bpduguard enable"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 11.5.3\n\nBPDU guard can be enabled on all PortFast-enabled ports by using the spanning-tree portfast bpduguard default global configuration command. Alternatively, BPDU guard can be enabled on a PortFast-enabled port through the use of the spanning-tree bpduguard enable interface configuration command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q15",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "As part of the new security policy, all switches on the network are configured to automatically learn MAC addresses for each port. All running configurations are saved at the start and close of every business day. A severe thunderstorm causes an extended power outage several hours after the close of business. When the switches are brought back online, the dynamically learned MAC addresses are retained. Which port security configuration enabled this?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "auto secure MAC addresses"
+        },
+        {
+          "id": "opt-1",
+          "text": "dynamic secure MAC addresses"
+        },
+        {
+          "id": "opt-2",
+          "text": "static secure MAC addresses"
+        },
+        {
+          "id": "opt-3",
+          "text": "sticky secure MAC addresses"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.4\n\nWith sticky secure MAC addressing, the MAC addresses can be either dynamically learned or manually configured and then stored in the address table and added to the running configuration file. In contrast, dynamic secure MAC addressing provides for dynamically learned MAC addressing that is stored only in the address table.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q16",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of management frame may regularly be broadcast by an AP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "authentication"
+        },
+        {
+          "id": "opt-1",
+          "text": "probe request"
+        },
+        {
+          "id": "opt-2",
+          "text": "probe response"
+        },
+        {
+          "id": "opt-3",
+          "text": "beacon"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.7\n\nBeacons are the only management frame that may regularly be broadcast by an AP. Probing, authentication, and association frames are used only during the association (or reassociation) process.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q17",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are the two methods that are used by a wireless NIC to discover an AP? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "delivering a broadcast frame"
+        },
+        {
+          "id": "opt-1",
+          "text": "receiving a broadcast beacon frame"
+        },
+        {
+          "id": "opt-2",
+          "text": "initiating a three-way handshake"
+        },
+        {
+          "id": "opt-3",
+          "text": "sending an ARP request"
+        },
+        {
+          "id": "opt-4",
+          "text": "transmitting a probe request"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.7\n\nTwo methods can be used by a wireless device to discover and register with an access point: passive mode and active mode. In passive mode, the AP sends a broadcast beacon frame that contains the SSID and other wireless settings. In active mode, the wireless device must be manually configured for the SSID, and then the device broadcasts a probe request.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q18",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring the channel on a wireless router to either 1, 6, or 11. What is the purpose of adjusting the channel?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "to enable different 802.11 standards"
+        },
+        {
+          "id": "opt-1",
+          "text": "to avoid interference from nearby wireless devices"
+        },
+        {
+          "id": "opt-2",
+          "text": "to disable broadcasting of the SSID"
+        },
+        {
+          "id": "opt-3",
+          "text": "to provide stronger security modes"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.5.2\n\nChannels 1, 6, and 11 are selected because they are 5 channels apart. thus minimizing the interference with adjacent channels. A channel frequency can interfere with channels on either side of the main frequency. All wireless devices need to be used on nonadjacent channels.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q19",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "While attending a conference, participants are using laptops for network connectivity. When a guest speaker attempts to connect to the network, the laptop fails to display any available wireless networks. The access point must be operating in which mode?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "mixed"
+        },
+        {
+          "id": "opt-1",
+          "text": "passive"
+        },
+        {
+          "id": "opt-2",
+          "text": "active"
+        },
+        {
+          "id": "opt-3",
+          "text": "open"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.7\n\nActive is a mode used to configure an access point so that clients must know the SSID to connect to the access point. APs and wireless routers can operate in a mixed mode meaning that that multiple wireless standards are supported. Open is an authentication mode for an access point that has no impact on the listing of available wireless networks for a client. When an access point is configured in passive mode, the SSID is broadcast so that the name of wireless network will appear in the listing of available networks for clients.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q20",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is required to upgrade wireless access to end users in a building. To provide data rates up to 1.3 Gb/s and still be backward compatible with older devices, which wireless standard should be implemented?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "802.11n"
+        },
+        {
+          "id": "opt-1",
+          "text": "802.11ac"
+        },
+        {
+          "id": "opt-2",
+          "text": "802.11g"
+        },
+        {
+          "id": "opt-3",
+          "text": "802.11b"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.4\n\n802.11ac provides data rates up to 1.3 Gb/s and is still backward compatible with 802.11a/b/g/n devices. 802.11g and 802.11n are older standards that cannot reach speeds over 1Gb/s. 802.11ad is a newer standard that can offer theoretical speeds of up to 7 Gb/s.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q21",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is about to install and configure a wireless network at a small branch office. What is the first security measure the technician should apply immediately upon powering up the wireless router?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Enable MAC address filtering on the wireless router."
+        },
+        {
+          "id": "opt-1",
+          "text": "Configure encryption on the wireless router and the connected wireless devices."
+        },
+        {
+          "id": "opt-2",
+          "text": "Change the default user-name and password of the wireless router."
+        },
+        {
+          "id": "opt-3",
+          "text": "Disable the wireless network SSID broadcast."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.3\n\nThe first action a technician should do to secure a new wireless network is to change the default user-name and password of the wireless router. The next action would usually be to configure encryption. Then once the initial group of wireless hosts have connected to the network, MAC address filtering would be enabled and SSID broadcast disabled. This will prevent new unauthorized hosts from finding and connecting to the wireless network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q22",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "On a Cisco 3504 WLC dashboard, which option provides access to the full menu of features?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Access Points"
+        },
+        {
+          "id": "opt-1",
+          "text": "Network Summary"
+        },
+        {
+          "id": "opt-2",
+          "text": "Advanced"
+        },
+        {
+          "id": "opt-3",
+          "text": "Rogues"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.2.5\n\nThe Cisco 3504 WLC dashboard displays when a user logs into the WLC. It provides some basic settings and menus that users can quickly access to implement a variety of common configurations. By clicking the Advanced button, the user will access the advanced Summary page and access all the features of the WLC.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q23",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which step is required before creating a new WLAN on a Cisco 3500 series WLC?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Create a new SSID."
+        },
+        {
+          "id": "opt-1",
+          "text": "Build or have an SNMP server available."
+        },
+        {
+          "id": "opt-2",
+          "text": "Build or have a RADIUS server available."
+        },
+        {
+          "id": "opt-3",
+          "text": "Create a new VLAN interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.3.7\n\nEach new WLAN configured on a Cisco 3500 series WLC needs its own VLAN interface. Thus it is required that a new VLAN interface to be created first before a new WLAN can be created.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q24",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 24,
+      "sequenceNumber": 24,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network engineer is troubleshooting a newly deployed wireless network that is using the latest 802.11 standards. When users access high bandwidth services such as streaming video, the wireless network performance is poor. To improve performance the network engineer decides to configure a 5 Ghz frequency band SSID and train users to use that SSID for streaming media services. Why might this solution improve the wireless network performance for that type of service?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Requiring the users to switch to the 5 GHz band for streaming media is inconvenient and will result in fewer users accessing these services."
+        },
+        {
+          "id": "opt-1",
+          "text": "The 5 GHz band has more channels and is less crowded than the 2.4 GHz band, which makes it more suited to streaming multimedia."
+        },
+        {
+          "id": "opt-2",
+          "text": "The 5 GHz band has a greater range and is therefore likely to be interference-free."
+        },
+        {
+          "id": "opt-3",
+          "text": "The only users that can switch to the 5 GHz band will be those with the latest wireless NICs, which will reduce usage."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.3\n\nWireless range is determined by the access point antenna and output power, not the frequency band that is used. In this scenario it is stated that all users have wireless NICs that comply with the latest standard, and so all can access the 5 GHz band. Although some users may find it inconvenient to switch to the 5 Ghz band to access streaming services, it is the greater number of channels, not just fewer users, that will improve network performance.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q25",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 25,
+      "sequenceNumber": 25,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is configuring a RADIUS server connection on a Cisco 3500 series WLC. The configuration requires a shared secret password. What is the purpose for the shared secret password?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It is used by the RADIUS server to authenticate WLAN users."
+        },
+        {
+          "id": "opt-1",
+          "text": "It is used to authenticate and encrypt user data on the WLAN."
+        },
+        {
+          "id": "opt-2",
+          "text": "It is used to encrypt the messages between the WLC and the RADIUS server."
+        },
+        {
+          "id": "opt-3",
+          "text": "It allows users to authenticate and access the WLAN."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.3.4\n\nThe RADIUS protocol uses security features to protect communications between the RADIUS server and clients. A shared secret is the password used between the WLC and the RADIUS server. It is not for end users.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q26",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 26,
+      "sequenceNumber": 26,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three parameters would need to be changed if best practices are being implemented for a home wireless AP? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless client operating system password"
+        },
+        {
+          "id": "opt-1",
+          "text": "antenna frequency"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless network password"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless beacon time"
+        },
+        {
+          "id": "opt-4",
+          "text": "AP password"
+        },
+        {
+          "id": "opt-5",
+          "text": "SSID"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-4",
+        "opt-5"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.5\n\nAs soon as an AP is taken out of a box, the default device password, SSID, and security parameters (wireless network password) should be set. The frequency of a wireless antenna can be adjusted, but doing so is not required. The beacon time is not normally configured. The wireless client operating system password is not affected by the configuration of a home wireless network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q27",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 27,
+      "sequenceNumber": 27,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which access control component, implementation, or protocol is based upon usernames and passwords?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "802.1X"
+        },
+        {
+          "id": "opt-1",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-2",
+          "text": "authentication"
+        },
+        {
+          "id": "opt-3",
+          "text": "authorization"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q28",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 28,
+      "sequenceNumber": 28,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless network is based on the 802.11 standard and a 2.4-GHz or 5-GHz radio frequency?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless metropolitan-area network"
+        },
+        {
+          "id": "opt-1",
+          "text": "wireless wide-area network"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless local-area network"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless personal-area network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q29",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 29,
+      "sequenceNumber": 29,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two Cisco solutions help prevent DHCP starvation attacks? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCP Snooping"
+        },
+        {
+          "id": "opt-1",
+          "text": "IP Source Guard"
+        },
+        {
+          "id": "opt-2",
+          "text": "Dynamic ARP Inspection"
+        },
+        {
+          "id": "opt-3",
+          "text": "Port Security"
+        },
+        {
+          "id": "opt-4",
+          "text": "Web Security Appliance"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.3.3\n\nCisco provides solutions to help mitigate Layer 2 attacks including these:\n\nWeb Security Appliance (WSA) is a mitigation technology for web-based threats.",
+        "bullets": [
+          "IP Source Guard (IPSG) - prevents MAC and IP address spoofing attacks",
+          "Dynamic ARP Inspection (DAI) - prevents ARP spoofing and ARP poisoning attacks",
+          "DHCP Snooping - prevents DHCP starvation and SHCP spoofing attacks",
+          "Port Security - prevents many types of attacks including MAC table overflow attacks and DHCP starvation attacks"
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q30",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 30,
+      "sequenceNumber": 30,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "What are three techniques for mitigating VLAN attacks? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Enable trunking manually."
+        },
+        {
+          "id": "opt-1",
+          "text": "Disable DTP."
+        },
+        {
+          "id": "opt-2",
+          "text": "Enable Source Guard."
+        },
+        {
+          "id": "opt-3",
+          "text": "Set the native VLAN to an unused VLAN."
+        },
+        {
+          "id": "opt-4",
+          "text": "Use private VLANs."
+        },
+        {
+          "id": "opt-5",
+          "text": "Enable BPDU guard."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.2.2\n\nMitigating a VLAN attack can be done by disabling Dynamic Trunking Protocol (DTP), manually setting ports to trunking mode, and by setting the native VLAN of trunk links to VLANs not in use.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q31",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 31,
+      "sequenceNumber": 31,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. What can be determined about port security from the information that is shown?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp4/q31-1-i211262v1n1_211262_v2-aa05ed.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i211262v1n1_211262_v2.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The port has the maximum number of MAC addresses that is supported by a Layer 2 switch port which is configured for port security."
+        },
+        {
+          "id": "opt-1",
+          "text": "The port has been shut down."
+        },
+        {
+          "id": "opt-2",
+          "text": "The port violation mode is the default for any port that has port security enabled."
+        },
+        {
+          "id": "opt-3",
+          "text": "The port has two attached devices."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.6\n\nThe Port Security line simply shows a state of Enabled if the switchport port-security command (with no options) has been entered for a particular switch port. If a port security violation had occurred, a different error message appears such as Secure-shutdown. The maximum number of MAC addresses supported is 50. The Maximum MAC Addresses line is used to show how many MAC addresses can be learned (2 in this case). The Sticky MAC Addresses line shows that only one device has been attached and learned automatically by the switch. This configuration could be used when a port is shared by two cubicle-sharing personnel who bring in separate laptops.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q32",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 32,
+      "sequenceNumber": 32,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator of a college is configuring the WLAN user authentication process. Wireless users are required to enter username and password credentials that will be verified by a server. Which server would provide such service?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "AAA"
+        },
+        {
+          "id": "opt-1",
+          "text": "NAT"
+        },
+        {
+          "id": "opt-2",
+          "text": "RADIUS"
+        },
+        {
+          "id": "opt-3",
+          "text": "SNMP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.3.2\n\nRemote Authentication Dial-In User Service (RADIUS) is a protocol and server software that provides user-based authentication for an organization. When a WLAN is configured to use a RADIUS server, users will enter username and password credentials that are verified by the RADIUS server before allowing to the WLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q33",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 33,
+      "sequenceNumber": 33,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is troubleshooting a slow WLAN that consists of 802.11b and 802.11g devices. A new 802.11n/ac dual-band router has been deployed on the network to replace the old 802.11g router. What can the technician do to address the slow wireless speed?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Split the wireless traffic between the 802.11n 2.4 GHz band and the 5 GHz band."
+        },
+        {
+          "id": "opt-1",
+          "text": "Update the firmware on the new router."
+        },
+        {
+          "id": "opt-2",
+          "text": "Configure devices to use a different channel."
+        },
+        {
+          "id": "opt-3",
+          "text": "Change the SSID."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.3\n\nSplitting the wireless traffic between the 802.11n 2.4 GHz band and the 5 GHz band will allow for the 802.11n to use the two bands as two separate wireless networks to help manage the traffic, thus improving wireless performance.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q34",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 34,
+      "sequenceNumber": 34,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "The company handbook states that employees cannot have microwave ovens in their offices. Instead, all employees must use the microwave ovens located in the employee cafeteria. What wireless security risk is the company trying to avoid?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "improperly configured devices"
+        },
+        {
+          "id": "opt-1",
+          "text": "rogue access points"
+        },
+        {
+          "id": "opt-2",
+          "text": "accidental interference"
+        },
+        {
+          "id": "opt-3",
+          "text": "interception of data"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.6.3\n\nDenial of service attacks can be the result of improperly configured devices which can disable the WLAN. Accidental interference from devices such as microwave ovens and cordless phones can impact both the security and performance of a WLAN. Man-in-the-middle attacks can allow an attacker to intercept data. Rogue access points can allow unauthorized users to access the wireless network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q35",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 35,
+      "sequenceNumber": 35,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the function provided by CAPWAP protocol in a corporate wireless network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "CAPWAP creates a tunnel on Transmission Control Protocol (TCP) ports in order to allow a WLC to configure an autonomous access point."
+        },
+        {
+          "id": "opt-1",
+          "text": "CAPWAP provides the encapsulation and forwarding of wireless user traffic between an access point and a wireless LAN controller."
+        },
+        {
+          "id": "opt-2",
+          "text": "CAPWAP provides connectivity between an access point using IPv6 addressing and a wireless client using IPv4 addressing."
+        },
+        {
+          "id": "opt-3",
+          "text": "CAPWAP provides the encryption of wireless user traffic between an access point and a wireless client."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.4.2\n\nCAPWAP is an IEEE standard protocol that enables a WLC to manage multiple APs and WLANs. CAPWAP is also responsible for the encapsulation and forwarding of WLAN client traffic between an AP and a WLC.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q36",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 36,
+      "sequenceNumber": 36,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Open the PT Activity. Perform the tasks in the activity instructions and then answer the question.\n\nWhich event will take place if there is a port security violation on switch S1 interface Fa0/1?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp4/q36-1-10-13-e074ee.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/10-13.jpg",
+          "alt": "Modules 10 – 13: L2 Security and WLANs Exam Answers",
+          "caption": "Modules 10 – 13: L2 Security and WLANs Exam Answers"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A syslog message is logged."
+        },
+        {
+          "id": "opt-1",
+          "text": "The interface will go into error-disabled state."
+        },
+        {
+          "id": "opt-2",
+          "text": "Packets with unknown source addresses will be dropped."
+        },
+        {
+          "id": "opt-3",
+          "text": "A notification is sent."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.6\n\nThe violation mode can be viewed by issuing the show port-security interface <int>command. Interface FastEthernet 0/1 is configured with the violation mode of protect. If there is a violation, interface FastEthernet 0/1 will drop packets with unknown MAC addresses.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q37",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 37,
+      "sequenceNumber": 37,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match each functional component of AAA with its description. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [
+        {
+          "headers": [],
+          "rows": [
+            [
+              "Authorization",
+              "Determines what resources users can access or the operations they are allowed to perform"
+            ],
+            [
+              "Authentication",
+              "Proves that users are who they say they are"
+            ],
+            [
+              "Accounting",
+              "Records what users do and what they access"
+            ]
+          ]
+        }
+      ],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp4/q37-1-2020-01-21_003214-990cc6.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-21_003214.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        },
+        {
+          "localSrc": "/images/checkpoints/cp4/q37-2-2024-10-08_202445-104f26.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2024-10-08_202445.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 10.2.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q38",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 38,
+      "sequenceNumber": 38,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What are two protocols that are used by AAA to authenticate users against a central database of usernames and password? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "SSH"
+        },
+        {
+          "id": "opt-1",
+          "text": "HTTPS"
+        },
+        {
+          "id": "opt-2",
+          "text": "TACACS+"
+        },
+        {
+          "id": "opt-3",
+          "text": "RADIUS"
+        },
+        {
+          "id": "opt-4",
+          "text": "CHAP"
+        },
+        {
+          "id": "opt-5",
+          "text": "NTP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.3\n\nBy using TACACS+ or RADIUS, AAA can authenticate users from a database of usernames and passwords stored centrally on a server such as a Cisco ACS server.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q39",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 39,
+      "sequenceNumber": 39,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the result of a DHCP starvation attack?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The attacker provides incorrect DNS and default gateway information to clients."
+        },
+        {
+          "id": "opt-1",
+          "text": "The IP addresses assigned to legitimate clients are hijacked."
+        },
+        {
+          "id": "opt-2",
+          "text": "Clients receive IP address assignments from a rogue DHCP server."
+        },
+        {
+          "id": "opt-3",
+          "text": "Legitimate clients are unable to lease IP addresses."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.5\n\nDCHP starvation attacks are launched by an attacker with the intent to create a DoS for DHCP clients. To accomplish this goal, the attacker uses a tool that sends many DHCPDISCOVER messages to lease the entire pool of available IP addresses, thus denying them to legitimate hosts.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q40",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 40,
+      "sequenceNumber": 40,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which feature or configuration on a switch makes it vulnerable to VLAN double-tagging attacks?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "the limited size of content-addressable memory space"
+        },
+        {
+          "id": "opt-1",
+          "text": "the automatic trunking port feature enabled for all ports by default"
+        },
+        {
+          "id": "opt-2",
+          "text": "the native VLAN of the trunking port being the same as a user VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "mixed duplex mode enabled for all ports by default"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.3\n\nA double-tagging (or double-encapsulated) VLAN hopping attack takes advantage of the way that hardware on most switches operates. Most switches perform only one level of 802.1Q de-encapsulation, which allows an attacker to embed a hidden 802.1Q tag inside the frame. This tag allows the frame to be forwarded to a VLAN that the original 802.1Q tag did not specify. An important characteristic of the double-encapsulated VLAN hopping attack is that it works even if trunk ports are disabled, because a host typically sends a frame on a segment that is not a trunk link. This type of attack is unidirectional and works only when the attacker is connected to a port residing in the same VLAN as the native VLAN of the trunk port.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q41",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 41,
+      "sequenceNumber": 41,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which component of AAA allows an administrator to track individuals who access network resources and any changes that are made to those resources?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "authentication"
+        },
+        {
+          "id": "opt-1",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-2",
+          "text": "accessibility"
+        },
+        {
+          "id": "opt-3",
+          "text": "authorization"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.5\n\nOne of the components in AAA is accounting. After a user is authenticated through AAA, AAA servers keep a detailed log of exactly what actions the authenticated user takes on the device.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q42",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 42,
+      "sequenceNumber": 42,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. PC1 and PC2 should be able to obtain IP address assignments from the DHCP server. How many ports among switches should be assigned as trusted ports as part of the DHCP snooping configuration?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp4/q42-1-i279415v1n1_279415-426e05.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i279415v1n1_279415.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "1"
+        },
+        {
+          "id": "opt-1",
+          "text": "3"
+        },
+        {
+          "id": "opt-2",
+          "text": "5"
+        },
+        {
+          "id": "opt-3",
+          "text": "7"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.3.2\n\nThe DHCP snooping configuration includes building the DHCP Snooping Binding Database and assigning necessary trusted ports on switches. A trusted port points to the legitimate DHCP servers. In this network design, because the DHCP server is attached to AS3, seven switch ports should be assigned as trusted ports, one on AS3 toward the DHCP server, one on DS1 toward AS3, one on DS2 toward AS3, and two connections on both AS1 and AS2 (toward DS1 and DS2), for a total of seven.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q43",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 43,
+      "sequenceNumber": 43,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "An IT security specialist enables port security on a switch port of a Cisco switch. What is the default violation mode in use until the switch port is configured to use a different violation mode?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "shutdown"
+        },
+        {
+          "id": "opt-1",
+          "text": "disabled"
+        },
+        {
+          "id": "opt-2",
+          "text": "restrict"
+        },
+        {
+          "id": "opt-3",
+          "text": "protect"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.6\n\nIf no violation mode is specified when port security is enabled on a switch port, then the security violation mode defaults to shutdown.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q44",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 44,
+      "sequenceNumber": 44,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "A laptop cannot connect to a wireless access point. Which two troubleshooting steps should be taken first? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Ensure that the correct network media is selected."
+        },
+        {
+          "id": "opt-1",
+          "text": "Ensure that the laptop antenna is attached."
+        },
+        {
+          "id": "opt-2",
+          "text": "Ensure that the wireless NIC is enabled."
+        },
+        {
+          "id": "opt-3",
+          "text": "Ensure that the wireless SSID is chosen."
+        },
+        {
+          "id": "opt-4",
+          "text": "Ensure that the NIC is configured for the proper frequency."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.2\n\nA wireless laptop normally does not have an antenna attached unless a repair has recently been implemented. If the wireless NIC is enabled, the correct media, radio, will be used. When the NIC detects an access point, the correct frequency is automatically used.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q45",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 45,
+      "sequenceNumber": 45,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is an advantage of SSID cloaking?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Clients will have to manually identify the SSID to connect to the network.​"
+        },
+        {
+          "id": "opt-1",
+          "text": "It is the best way to secure a wireless network."
+        },
+        {
+          "id": "opt-2",
+          "text": "SSIDs are very difficult to discover because APs do not broadcast them.​"
+        },
+        {
+          "id": "opt-3",
+          "text": "It provides free Internet access in public locations where knowing the SSID is of no concern."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 12.7.2\n\nSSID cloaking is a weak security feature that is performed by APs and some wireless routers by allowing the SSID beacon frame to be disabled. Although clients have to manually identify the SSID to be connected to the network, the SSID can be easily discovered. The best way to secure a wireless network is to use authentication and encryption systems. SSID cloaking does not provide free Internet access in public locations, but an open system authentication could be used in that situation.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q46",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 46,
+      "sequenceNumber": 46,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a wireless security mode that requires a RADIUS server to authenticate wireless users?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "personal"
+        },
+        {
+          "id": "opt-1",
+          "text": "shared key"
+        },
+        {
+          "id": "opt-2",
+          "text": "enterprise"
+        },
+        {
+          "id": "opt-3",
+          "text": "WEP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.7.5\n\nWPA and WPA2 come in two types: personal and enterprise. Personal is used in home and small office networks. Shared key allows three different authentication techniques: (1) WEP, (2) WPA, and (3) 802.11i/WPA2. WEP is an encryption method.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q47",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 47,
+      "sequenceNumber": 47,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A company has recently implemented an 802.11n wireless network. Some users are complaining that the wireless network is too slow. Which solution is the best method to enhance the performance of the wireless network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Disable DHCP on the access point and assign static addresses to the wireless clients."
+        },
+        {
+          "id": "opt-1",
+          "text": "Upgrade the firmware on the wireless access point."
+        },
+        {
+          "id": "opt-2",
+          "text": "Split the traffic between the 2.4 GHz and 5 GHz frequency bands."
+        },
+        {
+          "id": "opt-3",
+          "text": "Replace the wireless NICs on the computers that are experiencing slow connections."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.3\n\nBecause some users are complaining about the network being too slow, the correct option would be to split the traffic so that there are two networks using different frequencies at the same time. Replacing the wireless NICs will not necessarily correct the network being slow and it could be expensive for the company. DHCP versus static addressing should have no impact of the network being slow and it would be a huge task to have all users assigned static addressing for their wireless connection. Upgrading the firmware on the wireless access point is always a good idea. However, if some of the users are experiencing a slow network connection, it is likely that this would not substantially improve network performance.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q48",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 48,
+      "sequenceNumber": 48,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which protocol can be used to monitor the network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCP"
+        },
+        {
+          "id": "opt-1",
+          "text": "SNMP"
+        },
+        {
+          "id": "opt-2",
+          "text": "RADIUS"
+        },
+        {
+          "id": "opt-3",
+          "text": "AAA"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 13.3.2\n\nSimple Network Management Protocol (SNMP) is used to monitor the network.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q49",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 49,
+      "sequenceNumber": 49,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator deploys a wireless router in a small law firm. Employee laptops join the WLAN and receive IP addresses in the 10.0.10.0/24 network. Which service is used on the wireless router to allow the employee laptops to access the internet?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "DHCP"
+        },
+        {
+          "id": "opt-1",
+          "text": "RADIUS"
+        },
+        {
+          "id": "opt-2",
+          "text": "DNS"
+        },
+        {
+          "id": "opt-3",
+          "text": "NAT"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.7\n\nAny address with the 10 in the first octet is a private IPv4 address and cannot be routed on the internet. The wireless router will use a service called Network Address Translation (NAT) to convert private IPv4 addresses to internet-routable IPv4 addresses for wireless devices to gain access to the internet.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q50",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 50,
+      "sequenceNumber": 50,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which service can be used on a wireless router to prioritize network traffic among different types of applications so that voice and video data are prioritized over email and web data?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "QoS"
+        },
+        {
+          "id": "opt-1",
+          "text": "DNS"
+        },
+        {
+          "id": "opt-2",
+          "text": "DHCP"
+        },
+        {
+          "id": "opt-3",
+          "text": "NAT"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 13.1.8\n\nMany wireless routers have an option for configuring quality of service (QoS). By configuring QoS, certain time-sensitive traffic types, such as voice and video, are prioritized over traffic that is not as time-sensitive, such as email and web browsing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q51",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 51,
+      "sequenceNumber": 51,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which access control component, implementation, or protocol is based on device roles of supplicant, authenticator, and authentication server?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-1",
+          "text": "authentication"
+        },
+        {
+          "id": "opt-2",
+          "text": "authorization"
+        },
+        {
+          "id": "opt-3",
+          "text": "802.1X"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.6",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q52",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 52,
+      "sequenceNumber": 52,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless network is suitable for national and global communications?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless metropolitan-area network"
+        },
+        {
+          "id": "opt-1",
+          "text": "wireless local-area network"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless personal-area network"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless wide-area network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q53",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 53,
+      "sequenceNumber": 53,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which feature on a switch makes it vulnerable to VLAN hopping attacks?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "the mixed duplex mode enabled for all ports by default"
+        },
+        {
+          "id": "opt-1",
+          "text": "the limited size of content-addressable memory space"
+        },
+        {
+          "id": "opt-2",
+          "text": "mixed port bandwidth support enabled for all ports by default"
+        },
+        {
+          "id": "opt-3",
+          "text": "the automatic trunking port feature enabled for all ports by default"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.5.2\n\nA VLAN hopping attack enables traffic from one VLAN to be seen by another VLAN without routing. In a basic VLAN hopping attack, the attacker takes advantage of the automatic trunking port feature enabled by default on most switch ports.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q54",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 54,
+      "sequenceNumber": 54,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which component of AAA is used to determine which resources a user can access and which operations the user is allowed to perform?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-1",
+          "text": "authentication"
+        },
+        {
+          "id": "opt-2",
+          "text": "auditing"
+        },
+        {
+          "id": "opt-3",
+          "text": "authorization"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.4\n\nOne of the components in AAA is authorization. After a user is authenticated through AAA, authorization services determine which resources the user can access and which operations the user is allowed to perform.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q55",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 55,
+      "sequenceNumber": 55,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. The Fa0/2 interface on switch S1 has been configured with the switchport port-security mac-address 0023.189d.6456 command and a workstation has been connected. What could be the reason that the Fa0/2 interface is shutdown?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp4/q55-1-i179950v1n1_updated179950-fce34f.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i179950v1n1_updated179950.png",
+          "alt": "CCNA 2 v7 Modules 10 - 13: L2 Security and WLANs Exam Answers 55",
+          "caption": "CCNA 2 v7 Modules 10 - 13: L2 Security and WLANs Exam Answers 55"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The Fa0/24 interface of S1 is configured with the same MAC address as the Fa0/2 interface."
+        },
+        {
+          "id": "opt-1",
+          "text": "The connection between S1 and PC1 is via a crossover cable."
+        },
+        {
+          "id": "opt-2",
+          "text": "S1 has been configured with a switchport port-security aging command."
+        },
+        {
+          "id": "opt-3",
+          "text": "The MAC address of PC1 that connects to the Fa0/2 interface is not the configured MAC address."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.6\n\nThe security violation counter for Fa0/2 has been incremented (evidenced by the 1 in the SecurityViolation column). The most secure addresses allowed on port Fa0/2 is 1 and that address was manually entered. Therefore, PC1 must have a different MAC address than the one configured for port Fa0/2. Connections between end devices and the switch, as well as connections between a router and a switch, are made with a straight-through cable.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q56",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 56,
+      "sequenceNumber": 56,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator enters the following commands on the switch SW1.\n\nWhat is the effect after these commands are entered?",
+      "promptCodeBlocks": [
+        "SW1(config)# interface range fa0/5 - 10\nSW1(config-if)# ip dhcp snooping limit rate 6"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "If any of the FastEthernet ports 5 through 10 receive more than 6 DHCP messages per second, the port will be shut down."
+        },
+        {
+          "id": "opt-1",
+          "text": "FastEthernet ports 5 through 10 can receive up to 6 DHCP messages per second of any type."
+        },
+        {
+          "id": "opt-2",
+          "text": "If any of the FastEthernet ports 5 through 10 receive more than 6 DHCP messages per second, the port will continue to operate and an error message will be sent to the network administrator."
+        },
+        {
+          "id": "opt-3",
+          "text": "FastEthernet ports 5 through 10 can receive up to 6 DHCP discovery messages per second."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 11.3.3\n\nWhen DHCP snooping is being configured, the number of DHCP discovery messages that untrusted ports can receive per second should be rate-limited by using the ip dhcp snooping limit rate interface configuration command. When a port receives more messages than the rate allows, the extra messages will be dropped.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q57",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 57,
+      "sequenceNumber": 57,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is configuring port security on a Cisco switch. The company security policy specifies that when a violation occurs, packets with unknown source addresses should be dropped and no notification should be sent. Which violation mode should be configured on the interfaces?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "off"
+        },
+        {
+          "id": "opt-1",
+          "text": "restrict"
+        },
+        {
+          "id": "opt-2",
+          "text": "protect"
+        },
+        {
+          "id": "opt-3",
+          "text": "shutdown"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.1.6\n\nOn a Cisco switch, an interface can be configured for one of three violation modes, specifying the action to be taken if a violation occurs:Protect – Packets with unknown source addresses are dropped until a sufficient number of secure MAC addresses are removed, or the number of maximum allowable addresses is increased. There is no notification that a security violation has occurred.\n\nRestrict – Packets with unknown source addresses are dropped until a sufficient number of secure MAC addresses are removed, or the number of maximum allowable addresses is increased. In this mode, there is a notification that a security violation has occurred.\n\nShutdown – The interface immediately becomes error-disabled and the port LED is turned off.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q58",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 58,
+      "sequenceNumber": 58,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is working to improve WLAN performance on a dual-band wireless router. What is a simple way to achieve a split-the-traffic result?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Add a Wi-Fi range extender to the WLAN and set the AP and the range extender to serve different bands."
+        },
+        {
+          "id": "opt-1",
+          "text": "Check and keep the firmware of the wireless router updated."
+        },
+        {
+          "id": "opt-2",
+          "text": "Make sure that different SSIDs are used for the 2.4 GHz and 5 GHz bands."
+        },
+        {
+          "id": "opt-3",
+          "text": "Require all wireless devices to use the 802.11n standard."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.3\n\nBy default, dual-band routers and APs use the same network name on both the 2.4 GHz band and the 5 GHz band. The simplest way to segment traffic is to rename one of the wireless networks.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q59",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 59,
+      "sequenceNumber": 59,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which access control component, implementation, or protocol controls what users can do on the network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-1",
+          "text": "802.1X"
+        },
+        {
+          "id": "opt-2",
+          "text": "authorization"
+        },
+        {
+          "id": "opt-3",
+          "text": "authentication"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q60",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 60,
+      "sequenceNumber": 60,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless network is suitable for providing wireless access to a city or district?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless wide-area network"
+        },
+        {
+          "id": "opt-1",
+          "text": "wireless personal-area network"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless local-area network"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless metropolitan-area network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q61",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 61,
+      "sequenceNumber": 61,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "On a Cisco 3504 WLC Summary page ( Advanced > Summary ), which tab allows a network administrator to access and configure a WLAN for a specific security option such as WPA2?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "MANAGEMENT"
+        },
+        {
+          "id": "opt-1",
+          "text": "WIRELESS"
+        },
+        {
+          "id": "opt-2",
+          "text": "WLANs"
+        },
+        {
+          "id": "opt-3",
+          "text": "SECURITY"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.2.6\n\nThe WLANs tab in the Cisco 3504 WLC advanced Summary page allows a user to access the configuration of WLANs including security, QoS, and policy-mapping.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q62",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 62,
+      "sequenceNumber": 62,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of wireless antenna is best suited for providing coverage in large open spaces, such as hallways or large conference rooms?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Yagi"
+        },
+        {
+          "id": "opt-1",
+          "text": "omnidirectional"
+        },
+        {
+          "id": "opt-2",
+          "text": "dish"
+        },
+        {
+          "id": "opt-3",
+          "text": "directional"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.2.6\n\nOmnidirectional antennas send the radio signals in a 360 degree pattern around the antenna. This provides coverage to devices situated anywhere around the access point. Dishes, directional, and Yagi antennas focus the radio signals in a single direction, making them less suitable for covering large, open areas.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q63",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 64,
+      "sequenceNumber": 63,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What security benefit is gained from enabling BPDU guard on PortFast enabled interfaces?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "preventing buffer overflow attacks"
+        },
+        {
+          "id": "opt-1",
+          "text": "preventing rogue switches from being added to the network"
+        },
+        {
+          "id": "opt-2",
+          "text": "protecting against Layer 2 loops"
+        },
+        {
+          "id": "opt-3",
+          "text": "enforcing the placement of root bridges"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 11.5.1\n\nBPDU guard immediately error-disables a port that receives a BPDU. This prevents rogue switches from being added to the network. BPDU guard should only be applied to all end-user ports.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q64",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 65,
+      "sequenceNumber": 64,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which access control component, implementation, or protocol logs EXEC and configuration commands configured by a user?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "authentication"
+        },
+        {
+          "id": "opt-1",
+          "text": "authorization"
+        },
+        {
+          "id": "opt-2",
+          "text": "802.1X"
+        },
+        {
+          "id": "opt-3",
+          "text": "accounting"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.5",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q65",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 66,
+      "sequenceNumber": 65,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless network uses transmitters to provide coverage over an extensive geographic area?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless metropolitan-area network"
+        },
+        {
+          "id": "opt-1",
+          "text": "wireless local-area network"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless personal-area network"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless wide-area network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q66",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 67,
+      "sequenceNumber": 66,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which access control component, implementation, or protocol controls who is permitted to access a network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "authorization"
+        },
+        {
+          "id": "opt-1",
+          "text": "802.1X"
+        },
+        {
+          "id": "opt-2",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-3",
+          "text": "authentication"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q67",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 68,
+      "sequenceNumber": 67,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "What two IEEE 802.11 wireless standards operate only in the 5 GHz range? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "802.11g"
+        },
+        {
+          "id": "opt-1",
+          "text": "802.11ad"
+        },
+        {
+          "id": "opt-2",
+          "text": "802.11ac"
+        },
+        {
+          "id": "opt-3",
+          "text": "802.11a"
+        },
+        {
+          "id": "opt-4",
+          "text": "802.11n"
+        },
+        {
+          "id": "opt-5",
+          "text": "802.11b"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.4\n\nThe 802.11a and 802.11ac standards operate only in the 5 GHZ range. The 802.11b and 802.11g standards operate only in the 2.4 GHz range. The 802.11n standard operates in both the 2.4 and 5 GHz ranges. The 802.11ad standard operates in the 2.4, 5, and 60 GHz ranges.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q68",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 69,
+      "sequenceNumber": 68,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless network uses low powered transmitters for a short-range network, usually 20 to 30 ft. (6 to 9 meters)?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless metropolitan-area network"
+        },
+        {
+          "id": "opt-1",
+          "text": "wireless personal-area network"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless local-area network"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless wide-area network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q69",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 70,
+      "sequenceNumber": 69,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which wireless network topology would be used by network engineers to provide a wireless network for an entire college building?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ad hoc"
+        },
+        {
+          "id": "opt-1",
+          "text": "hotspot"
+        },
+        {
+          "id": "opt-2",
+          "text": "infrastructure"
+        },
+        {
+          "id": "opt-3",
+          "text": "mixed mode"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.3.2\n\nAd hoc mode (also known as independent basic service set or IBSS) is used in a peer-to-peer wireless network such as when Bluetooth is used. A variation of the ad hoc topology exists when a smart phone or tablet with cellular data access is enabled to create a personal wireless hotspot. Mixed mode allows older wireless NICs to attach to an access point that can use a newer wireless standard.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q70",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 71,
+      "sequenceNumber": 70,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless network uses transmitters to provide wireless service over a large urban region?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless wide-area network"
+        },
+        {
+          "id": "opt-1",
+          "text": "wireless personal-area network"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless metropolitan-area network"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless local-area network."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q71",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 72,
+      "sequenceNumber": 71,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless network is suitable for use in a home or office?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless wide-area network"
+        },
+        {
+          "id": "opt-1",
+          "text": "wireless personal-area network"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless local-area network"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless metropolitan-area network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.1",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q72",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 73,
+      "sequenceNumber": 72,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which access control component, implementation, or protocol indicates success or failure of a client-requested service with a PASS or FAIL message?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-1",
+          "text": "authentication"
+        },
+        {
+          "id": "opt-2",
+          "text": "802.1X"
+        },
+        {
+          "id": "opt-3",
+          "text": "authorization"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q73",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 74,
+      "sequenceNumber": 73,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless network often makes use of devices mounted on buildings?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless local-area network"
+        },
+        {
+          "id": "opt-1",
+          "text": "wireless metropolitan-area network"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless personal-area network"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless wide-area network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q74",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 75,
+      "sequenceNumber": 74,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is configuring DAI on a switch with the command ip arp inspection validate src-mac. What is the purpose of this configuration command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It checks the source MAC address in the Ethernet header against the user-configured ARP ACLs."
+        },
+        {
+          "id": "opt-1",
+          "text": "It checks the source MAC address in the Ethernet header against the MAC address table."
+        },
+        {
+          "id": "opt-2",
+          "text": "It checks the source MAC address in the Ethernet header against the sender MAC address in the ARP body."
+        },
+        {
+          "id": "opt-3",
+          "text": "It checks the source MAC address in the Ethernet header against the target MAC address in the ARP body."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 11.4.3\n\nDAI can be configured to check for both destination or source MAC and IP addresses:\n\nDestination MAC - Checks the destination MAC address in the Ethernet header against the target MAC address in the ARP body.\n\nSource MAC - Checks the source MAC address in the Ethernet header against the sender MAC address in the ARP body.\n\nIP address - Checks the ARP body for invalid and unexpected IP addresses including addresses 0.0.0.0, 255.255.255.255, and all IP multicast addresses.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q75",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 76,
+      "sequenceNumber": 75,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which access control component, implementation, or protocol collects and reports usage data?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-1",
+          "text": "authentication"
+        },
+        {
+          "id": "opt-2",
+          "text": "authorization"
+        },
+        {
+          "id": "opt-3",
+          "text": "802.1X"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.5",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q76",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 77,
+      "sequenceNumber": 76,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless network uses transmitters to cover a medium-sized network, usually up to 300 feet (91.4 meters)?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless personal-area network"
+        },
+        {
+          "id": "opt-1",
+          "text": "wireless metropolitan-area network"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless wide-area network"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless local-area network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.2\n\nWireless local-area network (WLAN) - Uses transmitters to cover a medium-sized network, usually up to 300 feet. WLANs are suitable for use in a home, office, and even a campus environment. WLANs are based on the 802.11 standard and a 2.4-GHz or 5-GHz radio frequency.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q77",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 78,
+      "sequenceNumber": 77,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which access control component, implementation, or protocol audits what users actions are performed on the network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Accounting"
+        },
+        {
+          "id": "opt-1",
+          "text": "Authorization"
+        },
+        {
+          "id": "opt-2",
+          "text": "Authentication"
+        },
+        {
+          "id": "opt-3",
+          "text": "802.1X"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.5\n\nThe final plank in the AAA framework is accounting, which measures the resources a user consumes during access. This can include the amount of system time or the amount of data a user has sent and/or received during a session. Accounting is carried out by logging of session statistics and usage information and is used for authorization control, billing, trend analysis, resource utilization, and capacity planning activities.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q78",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 79,
+      "sequenceNumber": 78,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of wireless network commonly uses Bluetooth or ZigBee devices?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "wireless wide-area network"
+        },
+        {
+          "id": "opt-1",
+          "text": "wireless personal-area network"
+        },
+        {
+          "id": "opt-2",
+          "text": "wireless local-area network"
+        },
+        {
+          "id": "opt-3",
+          "text": "wireless metropolitan-area network"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 12.1.2",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q79",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 80,
+      "sequenceNumber": 79,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which access control component, implementation, or protocol is implemented either locally or as a server-based solution?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "authorization"
+        },
+        {
+          "id": "opt-1",
+          "text": "802.1X"
+        },
+        {
+          "id": "opt-2",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-3",
+          "text": "authentication"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q80",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 81,
+      "sequenceNumber": 80,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "A technician is troubleshooting a slow WLAN and decides to use the split-the-traffic approach. Which two parameters would have to be configured to do this? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Configure the 5 GHz band for streaming multimedia and time sensitive traffic."
+        },
+        {
+          "id": "opt-1",
+          "text": "Configure the security mode to WPA Personal TKIP/AES for one network and WPA2 Personal AES for the other network"
+        },
+        {
+          "id": "opt-2",
+          "text": "Configure the 2.4 GHz band for basic internet traffic that is not time sensitive."
+        },
+        {
+          "id": "opt-3",
+          "text": "Configure the security mode to WPA Personal TKIP/AES for both networks."
+        },
+        {
+          "id": "opt-4",
+          "text": "Configure a common SSID for both split networks."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 13.4.3\n\nThe \"split-the-traffic\" approach optimizes wireless performance by using the 2.4 GHz and 5 GHz bands as two separate networks to manage data flow more effectively. In this configuration, the 5 GHz band is dedicated to high-bandwidth, time-sensitive traffic like streaming multimedia because it is less crowded and has more interference-free channels, while the 2.4 GHz band is used for basic, non-time-sensitive tasks such as web browsing and email.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp4-q81",
+      "checkpointId": "cp4-modules-10-13",
+      "originalNumber": 82,
+      "sequenceNumber": 81,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which access control component, implementation, or protocol restricts LAN access through publicly accessible switch ports?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "802.1X"
+        },
+        {
+          "id": "opt-1",
+          "text": "authorization"
+        },
+        {
+          "id": "opt-2",
+          "text": "accounting"
+        },
+        {
+          "id": "opt-3",
+          "text": "authentication"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 10.2.6",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

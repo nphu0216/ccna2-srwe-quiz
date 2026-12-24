@@ -1,0 +1,877 @@
+{
+  "id": "mod-09",
+  "slug": "mod09",
+  "category": "module",
+  "order": 16,
+  "moduleRange": "Module 9 • 9.3.2",
+  "title": "FHRP Concepts",
+  "sourceUrl": "https://itexamanswers.net/9-3-2-module-quiz-fhrp-concepts-answers.html",
+  "questionCount": 21,
+  "questions": [
+    {
+      "id": "mod09-q1",
+      "checkpointId": "mod-09",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the purpose of HSRP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It prevents a rogue switch from becoming the STP root."
+        },
+        {
+          "id": "opt-1",
+          "text": "It provides a continuous network connection when a router fails."
+        },
+        {
+          "id": "opt-2",
+          "text": "It enables an access port to immediately transition to the forwarding state."
+        },
+        {
+          "id": "opt-3",
+          "text": "It prevents malicious hosts from connecting to trunk ports."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 9.2.1\n\nHSRP is a first hop redundancy protocol and allows hosts to use multiple gateways through the use of a single virtual router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q2",
+      "checkpointId": "mod-09",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which nonproprietary protocol provides router redundancy for a group of routers which support IPv4 LANs?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "SLB"
+        },
+        {
+          "id": "opt-1",
+          "text": "HSRP"
+        },
+        {
+          "id": "opt-2",
+          "text": "VRRPv2"
+        },
+        {
+          "id": "opt-3",
+          "text": "GLBP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nThe only nonproprietary FHRP used for router redundancy listed in the options is VRRPv2. HSRP and GLBP are both Cisco proprietary FHRPs. IOS SLB is a Cisco-based solution used to load balance traffic across multiple servers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q3",
+      "checkpointId": "mod-09",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is analyzing first-hop router redundancy protocols. What is a characteristic of VRRPv3?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It works together with HSRP."
+        },
+        {
+          "id": "opt-1",
+          "text": "It allows load balancing between routers."
+        },
+        {
+          "id": "opt-2",
+          "text": "VRRPv3 is Cisco proprietary."
+        },
+        {
+          "id": "opt-3",
+          "text": "It supports IPv6 and IPv4 addressing."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nVRRPv3 is a non-proprietary, first-hop router redundancy protocol. It provides features for both IPv4 and IPv6 addressing. HSRP and GLBP are both Cisco-proprietary protocols. GLBP provides load balancing between a group of redundant routers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q4",
+      "checkpointId": "mod-09",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a potential disadvantage when implementing HSRP as compared to GLBP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "HSRP provides default gateway failover only when the active router fails."
+        },
+        {
+          "id": "opt-1",
+          "text": "HSRP does not function in a multivendor environment."
+        },
+        {
+          "id": "opt-2",
+          "text": "HSRP does not provide load balancing with multiple active routers."
+        },
+        {
+          "id": "opt-3",
+          "text": "HSRP does not have the capability to support IPv6 addresses."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nHSRP is a first-hop redundancy protocol that can utilize a group of routers, where a single router is acting as the default gateway and all other HSRP routers will maintain a backup status. GLBP supports load balancing, where multiple active routers can share the traffic load at a single time. Both HSRP and GLBP are Cisco proprietary. HSRP provides default gateway failover when pre-set conditions are met or when the active router fails, and HSRP can support IPv6 addressing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q5",
+      "checkpointId": "mod-09",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network engineer is configuring a LAN with a redundant first hop to make better use of the available network resources. Which protocol should the engineer implement?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "HSRP"
+        },
+        {
+          "id": "opt-1",
+          "text": "GLBP"
+        },
+        {
+          "id": "opt-2",
+          "text": "FHRP"
+        },
+        {
+          "id": "opt-3",
+          "text": "VRRP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nGateway Load Balancing Protocol (GLBP) provides load sharing between a group of redundant routers while also protecting data traffic from a failed router or circuit.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q6",
+      "checkpointId": "mod-09",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "When first hop redundancy protocols are used, which two items will be shared by a set of routers that are presenting the illusion of being a single router? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "IP address"
+        },
+        {
+          "id": "opt-1",
+          "text": "BID"
+        },
+        {
+          "id": "opt-2",
+          "text": "hostname"
+        },
+        {
+          "id": "opt-3",
+          "text": "MAC address"
+        },
+        {
+          "id": "opt-4",
+          "text": "static route"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.2\n\nIn order for a set of routers to present the illusion of being a single router, they must share both an IP address and MAC address. A static route, BID, or hostname does not have to be shared in this context.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q7",
+      "checkpointId": "mod-09",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "In FHRP terminology, what represents a set of routers that present the illusion of a single router to hosts?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "virtual router"
+        },
+        {
+          "id": "opt-1",
+          "text": "default gateway"
+        },
+        {
+          "id": "opt-2",
+          "text": "forwarding router"
+        },
+        {
+          "id": "opt-3",
+          "text": "standby router"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.2\n\nIn FHRP multiple routers are configured to work together to present to hosts a single gateway router. This single gateway router is a virtual router which has a virtual IP address that is used by hosts as a default gateway.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q8",
+      "checkpointId": "mod-09",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "A user needs to add redundancy to the routers in a company. What are the three options the user can use? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "HSRP"
+        },
+        {
+          "id": "opt-1",
+          "text": "VRRP"
+        },
+        {
+          "id": "opt-2",
+          "text": "RAID"
+        },
+        {
+          "id": "opt-3",
+          "text": "STP"
+        },
+        {
+          "id": "opt-4",
+          "text": "GLBP"
+        },
+        {
+          "id": "opt-5",
+          "text": "IPFIX"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nThree protocols that provide default gateway redundancy include VRRP, GLBP, and HSRP.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q9",
+      "checkpointId": "mod-09",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two protocols provide gateway redundancy at Layer 3? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "HSRP"
+        },
+        {
+          "id": "opt-1",
+          "text": "PVST"
+        },
+        {
+          "id": "opt-2",
+          "text": "STP"
+        },
+        {
+          "id": "opt-3",
+          "text": "VRRP"
+        },
+        {
+          "id": "opt-4",
+          "text": "RSTP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nHSRP (Hot Standby Routing Protocol) and VRRP (Virtual Router Redundancy Protocol) are both Layer 3 redundancy protocols. Both protocols allow multiple physical routers to act as a single virtual gateway router for hosts.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q10",
+      "checkpointId": "mod-09",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "A network administrator is overseeing the implementation of first hop redundancy protocols. Which two protocols are Cisco proprietary? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "IRDP"
+        },
+        {
+          "id": "opt-1",
+          "text": "GLBP"
+        },
+        {
+          "id": "opt-2",
+          "text": "VRRP"
+        },
+        {
+          "id": "opt-3",
+          "text": "VRRPv2"
+        },
+        {
+          "id": "opt-4",
+          "text": "HSRP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nThe first hop redundancy protocols HSRP and GLBP are Cisco proprietary and will not function in a multivendor environment.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q11",
+      "checkpointId": "mod-09",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement describes a characteristic of GLBP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It provides automatic rerouting if any router in the group fails."
+        },
+        {
+          "id": "opt-1",
+          "text": "It does not provide support for IPv6."
+        },
+        {
+          "id": "opt-2",
+          "text": "It provides multiple virtual IP addresses and multiple virtual MAC addresses."
+        },
+        {
+          "id": "opt-3",
+          "text": "It provides load balancing for a maximum of four gateways."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nGLBP provides support for IPv6. It provides one virtual IP address and multiple virtual MAC addresses, and there is no such limit of four gateways to provide load balancing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q12",
+      "checkpointId": "mod-09",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is analyzing the features that are supported by different first-hop router redundancy protocols. Which statement is a feature that is associated with GLBP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "GLBP allows load balancing between routers."
+        },
+        {
+          "id": "opt-1",
+          "text": "It is nonproprietary."
+        },
+        {
+          "id": "opt-2",
+          "text": "It uses a virtual router master."
+        },
+        {
+          "id": "opt-3",
+          "text": "It works together with VRRP."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nThe GLBP first-hop router redundancy protocol is Ciscoproprietary and supports load balancing between a group of redundant routers. VRRPv2 and VRRPv3 are nonproprietary protocols and use a virtual router master.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q13",
+      "checkpointId": "mod-09",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement about HSRP operation is true?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "HSRP supports only clear-text authentication."
+        },
+        {
+          "id": "opt-1",
+          "text": "The active router responds to requests for the virtual MAC and virtual IP address."
+        },
+        {
+          "id": "opt-2",
+          "text": "The AVF responds to default gateway ARP requests."
+        },
+        {
+          "id": "opt-3",
+          "text": "The HSRP virtual IP address must be the same as one of the router’s interface addresses on the LAN."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nHosts send traffic to their default gateways, which is the virtual IP address and the virtual MAC address. The virtual IP address is assigned by the administrator, whereas the virtual MAC address is created automatically by HSRP. The virtual IPv4 and MAC addresses provide consistent default gateway addressing for the end devices. Only the HSRP active router responds to the virtual IP and virtual MAC address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q14",
+      "checkpointId": "mod-09",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which HSRP preemption statement is true?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It enables a router that boots first to become the active router."
+        },
+        {
+          "id": "opt-1",
+          "text": "It is enabled by default."
+        },
+        {
+          "id": "opt-2",
+          "text": "It is enabled using the standby preempt interface command."
+        },
+        {
+          "id": "opt-3",
+          "text": "It is enabled using the standby priority interface command."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 9.2.2\n\nTo force a new HSRP election process when a higher priority router comes online, preemption must be enabled using the standby preempt interface command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q15",
+      "checkpointId": "mod-09",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement regarding VRRP is true?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "VRRP elects a master router and one or more other routers as backup routers."
+        },
+        {
+          "id": "opt-1",
+          "text": "VRRP elects a master router, one backup router, and all other routers are standby routers."
+        },
+        {
+          "id": "opt-2",
+          "text": "VRRP elects an active router and a standby router, and all other routers are backup routers."
+        },
+        {
+          "id": "opt-3",
+          "text": "VRRP is a Cisco proprietary protocol."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nVRRP selects a master router and one or more other routers as backup router. Backup VRRP backup routers monitor the VRRP master router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q16",
+      "checkpointId": "mod-09",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is overseeing the implementation of first hop redundancy protocols. Which protocol is a Cisco proprietary protocol?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "HSRP"
+        },
+        {
+          "id": "opt-1",
+          "text": "IRDP"
+        },
+        {
+          "id": "opt-2",
+          "text": "Proxy ARP"
+        },
+        {
+          "id": "opt-3",
+          "text": "VRRP"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nHSRP and GLBP are Cisco proprietary protocols, and VRRP is an IEEE non-proprietary open standard protocol.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q17",
+      "checkpointId": "mod-09",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which is a characteristic of the HSRP Learn state?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The router actively participates in the active/standby election process."
+        },
+        {
+          "id": "opt-1",
+          "text": "The router has not determined the virtual IP address."
+        },
+        {
+          "id": "opt-2",
+          "text": "The router knows the virtual IP address."
+        },
+        {
+          "id": "opt-3",
+          "text": "The router sends periodic hello messages."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 9.2.3\n\nIn the Learn state, the router has not determined the virtual IP address and has not yet seen a hello message from the active router. In this state, the router waits to hear from the active router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q18",
+      "checkpointId": "mod-09",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator is analyzing the features that are supported by different first-hop router redundancy protocols. Which statement describes a feature that is associated with VRRP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "VRRP assigns active and standby routers."
+        },
+        {
+          "id": "opt-1",
+          "text": "VRRP assigns an IP address and default gateway to hosts."
+        },
+        {
+          "id": "opt-2",
+          "text": "VRRP enables load balancing between a group of redundant routers."
+        },
+        {
+          "id": "opt-3",
+          "text": "VRRP is a non-proprietary protocol."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nVRRP is a non-proprietary election protocol that dynamically assigns responsibility for one or more virtual routers to the VRRP routers on an IPv4 LAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q19",
+      "checkpointId": "mod-09",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When HSRP is used in a network, what destination MAC address is used in frames that are sent from the workstation to the default gateway?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "MAC address of the forwarding router"
+        },
+        {
+          "id": "opt-1",
+          "text": "MAC addresses of both the forwarding and standby routers"
+        },
+        {
+          "id": "opt-2",
+          "text": "MAC address of the standby router"
+        },
+        {
+          "id": "opt-3",
+          "text": "MAC address of the virtual router"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.2\n\nWhen frames are sent from HSRP host devices to the default gateway, the destination MAC address of the frame is the virtual router MAC address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q20",
+      "checkpointId": "mod-09",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What happens to a host in an HSRP network when the active router fails?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The host initiates a new ARP request."
+        },
+        {
+          "id": "opt-1",
+          "text": "The host stops seeing hello messages from the active router."
+        },
+        {
+          "id": "opt-2",
+          "text": "The host uses the standby router IP and MAC addresses."
+        },
+        {
+          "id": "opt-3",
+          "text": "The host will notice little or no disruption of service."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.3\n\nWhen the active router fails, the standby router stops seeing hello messages, assumes the role of the forwarding router, and the host devices see no disruption in service.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod09-q21",
+      "checkpointId": "mod-09",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which of the following correctly describes GLBP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It is a Cisco proprietary FHRP and provides redundancy and load sharing."
+        },
+        {
+          "id": "opt-1",
+          "text": "It is an open standard FHRP."
+        },
+        {
+          "id": "opt-2",
+          "text": "It uses virtual master routers and one or more backup routers."
+        },
+        {
+          "id": "opt-3",
+          "text": "It is a legacy open standard FHRP that allows IPv4 hosts to discover gateway routers."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 9.1.4\n\nGLBP is a Cisco proprietary FHRP protocol that provides redundancy and load balancing (also called load sharing) between a group of redundant routers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

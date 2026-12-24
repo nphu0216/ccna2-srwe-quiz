@@ -1,0 +1,553 @@
+{
+  "id": "mod-16",
+  "slug": "mod16",
+  "category": "module",
+  "order": 23,
+  "moduleRange": "Module 16 • 16.3.4",
+  "title": "Troubleshoot Static and Default Routes",
+  "sourceUrl": "https://itexamanswers.net/16-3-4-module-quiz-troubleshoot-static-and-default-routes-answers.html",
+  "questionCount": 13,
+  "questions": [
+    {
+      "id": "mod16-q1",
+      "checkpointId": "mod-16",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which sequence correctly identifies the order of the steps that a router will perform when it receives a packet on an Ethernet interface?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "1. The router examines the destination MAC address.\n\n2. The router identifies the Ethernet Type field.\n\n3. The router de-encapsulates the Ethernet frame.\n\n4. The router examines the destination IP address."
+        },
+        {
+          "id": "opt-1",
+          "text": "1. The router de-encapsulates the Ethernet frame.\n\n2. The router examines the destination MAC address.\n\n3. The router identifies the Ethernet Type field.\n\n4. The router examines the destination IP address."
+        },
+        {
+          "id": "opt-2",
+          "text": "1. The router examines the destination IP address.\n\n2. The router examines the destination MAC address.\n\n3. The router identifies the Ethernet Type field.\n\n4. The router de-encapsulates the Ethernet frame."
+        },
+        {
+          "id": "opt-3",
+          "text": "1. The router examines the destination MAC address.\n\n2. The router identifies the Ethernet Type field.\n\n3. The router examines the destination IP address.\n\n4. The router de-encapsulates the Ethernet frame."
+        },
+        {
+          "id": "opt-4",
+          "text": "1. The router examines the destination IP address.\n\n2. The router examines the destination MAC address.\n\n3. The router de-encapsulates the Ethernet frame.\n\n4. The router identifies the Ethernet Type field."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 16.1.1\n\nWhen a router receives a packet the first thing that happens is the destination MAC address is checked to verify that the rest of the packet should be processed. Assuming the destination MAC address matches the address on the router interface, the Ethernet Type field is checked to determine what Layer 3 protocol is encapsulated in the frame. The frame is then de-encapsulated and the destination IP address is examined to determine where the packet should be sent.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q2",
+      "checkpointId": "mod-16",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "multiple",
+      "requiredSelections": 3,
+      "prompt": "Which three IOS troubleshooting commands can help to isolate problems with a static route? (Choose three.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "show version"
+        },
+        {
+          "id": "opt-1",
+          "text": "show arp"
+        },
+        {
+          "id": "opt-2",
+          "text": "show ip interface brief"
+        },
+        {
+          "id": "opt-3",
+          "text": "show ip route"
+        },
+        {
+          "id": "opt-4",
+          "text": "tracert"
+        },
+        {
+          "id": "opt-5",
+          "text": "ping"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3",
+        "opt-5"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.2\n\nThe ping, show ip route, and show ip interface brief commands provide information to help troubleshoot static routes. Show version does not provide any routing information. The tracert command is used at the Windows command prompt and is not an IOS command. The show arp command displays learned IP address to MAC address mappings contained in the Address Resolution Protocol (ARP) table.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q3",
+      "checkpointId": "mod-16",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator has entered a static route to an Ethernet LAN that is connected to an adjacent router. However, the route is not shown in the routing table. Which command would the administrator use to verify that the exit interface is up?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "show ip interface brief"
+        },
+        {
+          "id": "opt-1",
+          "text": "tracert"
+        },
+        {
+          "id": "opt-2",
+          "text": "show ip protocols"
+        },
+        {
+          "id": "opt-3",
+          "text": "show ip route"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.2The network administrator should use the show ip interface brief command to verify that the exit interface or the interface connected to the next hop address is up and up. The show ip route command has already been issued by the administrator. The show ip protocols command is used when a routing protocol is enabled. The tracert command is used from a Windows PC.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q4",
+      "checkpointId": "mod-16",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A static route has been configured on a router. However, the destination network no longer exists. What should an administrator do to remove the static route from the routing table?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Remove the route using the no ip route command."
+        },
+        {
+          "id": "opt-1",
+          "text": "Change the routing metric for that route."
+        },
+        {
+          "id": "opt-2",
+          "text": "Change the administrative distance for that route."
+        },
+        {
+          "id": "opt-3",
+          "text": "Nothing. The static route will go away on its own."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.3\n\nWhen the destination network specified in a static route does not exist anymore, the static route stays in the routing table until it is manually removed by using the no ip route command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q5",
+      "checkpointId": "mod-16",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement describes the sequence of processes executed by a router when it receives a packet from a host to be delivered to a host on another network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It de-encapsulates the packet and forwards it toward the destination host."
+        },
+        {
+          "id": "opt-1",
+          "text": "It de-encapsulates the packet, selects the appropriate path, and encapsulates the packet to forward it toward the destination host."
+        },
+        {
+          "id": "opt-2",
+          "text": "It receives the packet and forwards it directly to the destination host."
+        },
+        {
+          "id": "opt-3",
+          "text": "It selects the path and forwards it toward the destination host."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 16.1.1\n\nThe router receives the packet, de-encapsulates it to select the appropriate path, encapsulates the packet, and then forwards it toward the destination host.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q6",
+      "checkpointId": "mod-16",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network engineer issues the show cdp neighbor command on several network devices during the process of network documentation. What is the purpose of performing this command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "to verify the network addresses that are attached to the network devices"
+        },
+        {
+          "id": "opt-1",
+          "text": "to obtain information about directly connected Cisco devices"
+        },
+        {
+          "id": "opt-2",
+          "text": "to check the networks that are advertised by the neighboring routers"
+        },
+        {
+          "id": "opt-3",
+          "text": "to check the connectivity of PCs that are connected to the network devices"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.2\n\nThe show cdp neighbor command is used to obtain detailed information about directly connected Cisco devices. The information does not include which networks are attached to the neighboring Cisco devices nor the connectivity of PCs that are attached to them. The show ip route command is used to view the networks that are advertised from neighboring routers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q7",
+      "checkpointId": "mod-16",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "A network administrator notices that a correctly entered static route is not in the routing table. What two router commands would an administrator use to determine if the exit interface was up and the next hop address is available? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "show ip interface brief"
+        },
+        {
+          "id": "opt-1",
+          "text": "ping"
+        },
+        {
+          "id": "opt-2",
+          "text": "show ip route"
+        },
+        {
+          "id": "opt-3",
+          "text": "show ip protocols"
+        },
+        {
+          "id": "opt-4",
+          "text": "tracert"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.2\n\nThe network administrator could use the show ip interface brief command to verify that the exit interface or the interface connected to the next hop address is up and up. The ping command can be used to see if the next hop address is reachable. The show ip route command displays the routing table. The show ip protocols command is used when a routing protocol is enabled. The tracert command is used from a Windows PC.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q8",
+      "checkpointId": "mod-16",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator has entered the following command:\n\nWhen the network administrator enters the command show ip route, the route is not in the routing table. What should the administrator do next?",
+      "promptCodeBlocks": [
+        "ip route 192.168.10.64 255.255.255.192 serial0/0/1"
+      ],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Re-enter the command using the correct mask."
+        },
+        {
+          "id": "opt-1",
+          "text": "Re-enter the command using a network number rather than a usable IP address."
+        },
+        {
+          "id": "opt-2",
+          "text": "Verify that the serial 0/0/1 interface is active and available."
+        },
+        {
+          "id": "opt-3",
+          "text": "Verify that the 192.168.10.64 network is active within the network infrastructure."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.2\n\nThe reason that a correctly typed static network would not go into the routing table is if the exit interface is not available. The 192.168.10.64 is a valid network number and that route does not have to be \"up and up\" in order for a static route to be configured on a remote router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q9",
+      "checkpointId": "mod-16",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What will a router do if it does not have a default route configured and a packet needs to be forwarded to a destination network that is not listed in the routing table?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "send it back to the source"
+        },
+        {
+          "id": "opt-1",
+          "text": "drop it"
+        },
+        {
+          "id": "opt-2",
+          "text": "forward it to another router"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 16.1.1\n\nA router will only forward packets if it has the destination network in its routing table. If it receives a packet with a destination network that is not in the routing table, the router will drop it. A default route can be installed on a router to make the router forward packets to another router that can route the packet to its destination.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q10",
+      "checkpointId": "mod-16",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What does the letter C mean next to an entry in the output of the show ip route command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It identifies a network that is learned through EIGRP."
+        },
+        {
+          "id": "opt-1",
+          "text": "It identifies a network that is directly connected to the router."
+        },
+        {
+          "id": "opt-2",
+          "text": "It identifies a network that is learned through OSPF."
+        },
+        {
+          "id": "opt-3",
+          "text": "It identifies a network that is a static route."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.4\n\nIn a routing table, the label C identifies a network that is directly connected to an interface on the device. This entry is added to the routing table when an interface is configured with an IP address and activated.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q11",
+      "checkpointId": "mod-16",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What happens to a static route entry in a routing table when the outgoing interface associated with that route goes into the down state?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The router automatically redirects the static route to use another interface."
+        },
+        {
+          "id": "opt-1",
+          "text": "The router polls neighbors for a replacement route."
+        },
+        {
+          "id": "opt-2",
+          "text": "The static route is removed from the routing table."
+        },
+        {
+          "id": "opt-3",
+          "text": "The static route remains in the table because it was defined as static."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.1\n\nWhen the interface associated with a static route goes down, the router will remove the route because it is no longer valid.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q12",
+      "checkpointId": "mod-16",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What action will a router take to forward a frame if it does not have an entry in the ARP table to resolve a destination MAC address?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Sends a DNS request"
+        },
+        {
+          "id": "opt-1",
+          "text": "Drops the frame"
+        },
+        {
+          "id": "opt-2",
+          "text": "Sends an ARP request"
+        },
+        {
+          "id": "opt-3",
+          "text": "Sends frame to the default gateway"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 16.1.1\n\nA router looks up the ARP table entry for the destination IP address to find the Layer 2 Media Access Control (MAC) address of the host. If no entry exists, the router sends an Address Resolution Protocol (ARP) request out of network interface, and the host responds with an ARP reply, which includes its MAC address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "mod16-q13",
+      "checkpointId": "mod-16",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "You cannot ping a directly connected host. Which IOS command can be used to validate Layer 1 and Layer 2 connectivity?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ping"
+        },
+        {
+          "id": "opt-1",
+          "text": "show cdp neighbors detail"
+        },
+        {
+          "id": "opt-2",
+          "text": "show ip interface brief"
+        },
+        {
+          "id": "opt-3",
+          "text": "show ip route"
+        },
+        {
+          "id": "opt-4",
+          "text": "traceroute"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 16.2.2\n\nThe show cdp neighbors command provides a list of directly connected Cisco devices. This command validates Layer 2 (and therefore Layer 1) connectivity. For example, if a neighbor device is listed in the command output, but it cannot be pinged, Layer 3 addressing should be investigated.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}

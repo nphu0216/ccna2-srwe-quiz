@@ -1,0 +1,3319 @@
+{
+  "id": "cp1-modules-1-4",
+  "slug": "cp1",
+  "category": "checkpoint",
+  "order": 1,
+  "moduleRange": "Modules 1 – 4",
+  "title": "Switching Concepts, VLANs, and InterVLAN Routing",
+  "sourceUrl": "https://itexamanswers.net/ccna-2-v7-modules-1-4-switching-concepts-vlans-and-intervlan-routing-exam-answers.html",
+  "questionCount": 77,
+  "questions": [
+    {
+      "id": "cp1-q1",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 1,
+      "sequenceNumber": 1,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which tasks can be accomplished by using the command history feature? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "View a list of commands entered in a previous session."
+        },
+        {
+          "id": "opt-1",
+          "text": "Recall up to 15 command lines by default."
+        },
+        {
+          "id": "opt-2",
+          "text": "Set the command history buffer size."
+        },
+        {
+          "id": "opt-3",
+          "text": "Recall previously entered commands."
+        },
+        {
+          "id": "opt-4",
+          "text": "Save command lines in a log file for future reference."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.5.7\n\nThe history command allows you to view and reuse previously entered commands stored in the buffer. It is also used to manage the of the buffer.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q2",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 2,
+      "sequenceNumber": 2,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the first action in the boot sequence when a switch is powered on?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "load the default Cisco IOS software"
+        },
+        {
+          "id": "opt-1",
+          "text": "load boot loader software"
+        },
+        {
+          "id": "opt-2",
+          "text": "low-level CPU initialization"
+        },
+        {
+          "id": "opt-3",
+          "text": "load a power-on self-test program"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.1\n\nThe first action to take place when a switch is powered on is the POST or power-on self-test. POST performs tests on the CPU, memory, and flash in preparation for loading the boot loader.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q3",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 3,
+      "sequenceNumber": 3,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What must an administrator have in order to reset a lost password on a router?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a TFTP server"
+        },
+        {
+          "id": "opt-1",
+          "text": "a crossover cable"
+        },
+        {
+          "id": "opt-2",
+          "text": "access to another router"
+        },
+        {
+          "id": "opt-3",
+          "text": "physical access to the router"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.4\n\nConsole access to the device through a terminal or terminal emulator software on a PC is required for password recovery.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q4",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 4,
+      "sequenceNumber": 4,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "When configuring a switch for SSH access, what other command that is associated with the login local command is required to be entered on the switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "enable secret password"
+        },
+        {
+          "id": "opt-1",
+          "text": "password password"
+        },
+        {
+          "id": "opt-2",
+          "text": "username username secret secret"
+        },
+        {
+          "id": "opt-3",
+          "text": "login block-for seconds attempts number within*seconds*"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 1.3.4\n\nThe login local command designates that the local username database is used to authenticate interfaces such as console or vty.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q5",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 5,
+      "sequenceNumber": 5,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command displays information about the auto-MDIX setting for a specific interface?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "show interfaces"
+        },
+        {
+          "id": "opt-1",
+          "text": "show controllers"
+        },
+        {
+          "id": "opt-2",
+          "text": "show processes"
+        },
+        {
+          "id": "opt-3",
+          "text": "show running-config"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.3\n\nTo examine the auto-MDIX setting for a specific interface, the show controllers ethernet-controller command with the phy keyword should be used.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q6",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 6,
+      "sequenceNumber": 6,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "If one end of an Ethernet connection is configured for full duplex and the other end of the connection is configured for half duplex, where would late collisions be observed?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "on both ends of the connection"
+        },
+        {
+          "id": "opt-1",
+          "text": "on the full-duplex end of the connection"
+        },
+        {
+          "id": "opt-2",
+          "text": "only on serial interfaces"
+        },
+        {
+          "id": "opt-3",
+          "text": "on the half-duplex end of the connection"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.7\n\nFull-duplex communications do not produce collisions. However, collisions often occur in half-duplex operations. When a connection has two different duplex configurations, the half-duplex end will experience late collisions. Collisions are found on Ethernet networks. Serial interfaces use technologies other than Ethernet.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q7",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 7,
+      "sequenceNumber": 7,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command is used to set the BOOT environment variable that defines where to find the IOS image file on a switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "config-register"
+        },
+        {
+          "id": "opt-1",
+          "text": "boot system"
+        },
+        {
+          "id": "opt-2",
+          "text": "boot loader"
+        },
+        {
+          "id": "opt-3",
+          "text": "confreg"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.2\n\nThe boot system command is used to set the BOOT environment variable. The config-register and confreg commands are used to set the configuration register. The boot loader command supports commands to format the flash file system, reinstall the operating system software, and recover from a lost or forgotten password.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q8",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 8,
+      "sequenceNumber": 8,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What does a switch use to locate and load the IOS image?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "BOOT environment variable"
+        },
+        {
+          "id": "opt-1",
+          "text": "IOS image file"
+        },
+        {
+          "id": "opt-2",
+          "text": "POST"
+        },
+        {
+          "id": "opt-3",
+          "text": "startup-config"
+        },
+        {
+          "id": "opt-4",
+          "text": "NVRAM"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.2\n\nThe BOOT environment variable contains the information about where to find the IOS image file.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q9",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 9,
+      "sequenceNumber": 9,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which protocol adds security to remote connections?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "FTP"
+        },
+        {
+          "id": "opt-1",
+          "text": "HTTP"
+        },
+        {
+          "id": "opt-2",
+          "text": "NetBEUI"
+        },
+        {
+          "id": "opt-3",
+          "text": "POP"
+        },
+        {
+          "id": "opt-4",
+          "text": "SSH"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 1.3.1\n\nSSH allows a technician to securely connect to a remote network device for monitoring and troubleshooting. HTTP establishes web page requests. FTP manages file transfer. NetBEUI is not routed on the Internet. POP downloads email messages from email servers.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q10",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 10,
+      "sequenceNumber": 10,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a characteristic of an IPv4 loopback interface on a Cisco IOS router?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The no shutdown command is required to place this interface in an UP state.​"
+        },
+        {
+          "id": "opt-1",
+          "text": "It is a logical interface internal to the router."
+        },
+        {
+          "id": "opt-2",
+          "text": "Only one loopback interface can be enabled on a router.​"
+        },
+        {
+          "id": "opt-3",
+          "text": "It is assigned to a physical port and can be connected to other devices."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 1.4.6\n\nThe loopback interface is a logical interface internal to the router and is automatically placed in an UP state, as long as the router is functioning. It is not assigned to a physical port and can therefore never be connected to any other device. Multiple loopback interfaces can be enabled on a router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q11",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 11,
+      "sequenceNumber": 11,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the minimum Ethernet frame size that will not be discarded by the receiver as a runt frame?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "64 bytes"
+        },
+        {
+          "id": "opt-1",
+          "text": "512 bytes"
+        },
+        {
+          "id": "opt-2",
+          "text": "1024 bytes"
+        },
+        {
+          "id": "opt-3",
+          "text": "1500 bytes"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.6\n\nThe minimum Ethernet frame size is 64 bytes. Frames smaller than 64 bytes are considered collision fragments or runt frames and are discarded.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q12",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 12,
+      "sequenceNumber": 12,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "After which step of the switch bootup sequence is the boot loader executed?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "after CPU initialization"
+        },
+        {
+          "id": "opt-1",
+          "text": "after IOS localization"
+        },
+        {
+          "id": "opt-2",
+          "text": "after flash file system initialization"
+        },
+        {
+          "id": "opt-3",
+          "text": "after POST execution"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.1\n\nThe correct bootup sequence order is as follows:\n\n1.- The switch loads and executes the POST.\n\n2.- The switch loads the boot loader software.\n\n3.- The boot loader performs low-level CPU initialization.\n\n4.- The boot loader initializes the flash memory.\n\n5.- The boot loader locates and loads the default IOS image.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q13",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 13,
+      "sequenceNumber": 13,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which impact does adding a Layer 2 switch have on a network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "an increase in the number of dropped frames"
+        },
+        {
+          "id": "opt-1",
+          "text": "an increase in the size of the broadcast domain"
+        },
+        {
+          "id": "opt-2",
+          "text": "an increase in the number of network collisions"
+        },
+        {
+          "id": "opt-3",
+          "text": "an increase in the size of the collision domain"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 2.2.2\n\nAdding a Layer 2 switch to a network increases the number of collision domains and increases the size of the broadcast domain. Layer 2 switches do not decrease the amount of broadcast traffic, do not increase the amount of network collisions and do not increase the number of dropped frames.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q14",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 14,
+      "sequenceNumber": 14,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which characteristic describes cut-through switching?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Error-free fragments are forwarded, so switching occurs with lower latency."
+        },
+        {
+          "id": "opt-1",
+          "text": "Frames are forwarded without any error checking."
+        },
+        {
+          "id": "opt-2",
+          "text": "Only outgoing frames are checked for errors."
+        },
+        {
+          "id": "opt-3",
+          "text": "Buffering is used to support different Ethernet speeds."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 2.1.7\n\nCut-through switching reduces latency by forwarding frames as soon as the destination MAC address and the corresponding switch port are read from the MAC address table. This switching method does not perform any error checking and does not use buffers to support different Ethernet speeds. Error checking and buffers are characteristics of store-and-forward switching.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q15",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 15,
+      "sequenceNumber": 15,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is the significant difference between a hub and a Layer 2 LAN switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A hub extends a collision domain, and a switch divides collision domains."
+        },
+        {
+          "id": "opt-1",
+          "text": "A hub divides collision domains, and a switch divides broadcast domains."
+        },
+        {
+          "id": "opt-2",
+          "text": "Each port of a hub is a collision domain, and each port of a switch is a broadcast domain."
+        },
+        {
+          "id": "opt-3",
+          "text": "A hub forwards frames, and a switch forwards only packets."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 2.2.1\n\nHubs operate only at the physical layer, forwarding bits as wire signals out all ports, and extend the collision domain of a network. Switches forward frames at the data link layer and each switch port is a separate collision domain which creates more, but smaller, collision domains. Switches do not manage broadcast domains because broadcast frames are always forwarded out all active ports.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q16",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 16,
+      "sequenceNumber": 16,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which statement is correct about Ethernet switch frame forwarding decisions?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Frame forwarding decisions are based on MAC address and port mappings in the CAM table."
+        },
+        {
+          "id": "opt-1",
+          "text": "Cut-through frame forwarding ensures that invalid frames are always dropped."
+        },
+        {
+          "id": "opt-2",
+          "text": "Only frames with a broadcast destination address are forwarded out all active switch ports."
+        },
+        {
+          "id": "opt-3",
+          "text": "Unicast frames are always forwarded regardless of the destination MAC address."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 2.1.2\n\nCut-through frame forwarding reads up to only the first 22 bytes of a frame, which excludes the frame check sequence and thus invalid frames may be forwarded. In addition to broadcast frames, frames with a destination MAC address that is not in the CAM are also flooded out all active ports. Unicast frames are not always forwarded. Received frames with a destination MAC address that is associated with the switch port on which it is received are not forwarded because the destination exists on the network segment connected to that port.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q17",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 17,
+      "sequenceNumber": 17,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "How do switch buffers affect network performance?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "They provide error checking on the data received."
+        },
+        {
+          "id": "opt-1",
+          "text": "They store frames received, thus preventing premature frame discarding when network congestion occurs."
+        },
+        {
+          "id": "opt-2",
+          "text": "They provide extra memory for a particular port if autonegotiation of speed or duplex fails."
+        },
+        {
+          "id": "opt-3",
+          "text": "They hold data temporarily when a collision occurs until normal data transmission resumes."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 2.2.3\n\nSwitches have large frame buffers that allow data waiting to be transmitted to be stored so the data will not be dropped. This feature is beneficial especially if the incoming traffic is from a faster port than the egress port used for transmitting.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q18",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 18,
+      "sequenceNumber": 18,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which switch characteristic helps keep traffic local and alleviates network congestion?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "high port density"
+        },
+        {
+          "id": "opt-1",
+          "text": "fast port speed"
+        },
+        {
+          "id": "opt-2",
+          "text": "large frame buffers"
+        },
+        {
+          "id": "opt-3",
+          "text": "fast internal switching"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 2.2.3\n\nSwitches that have a lot of ports (high port density) reduce the number of switches required and keep some of the traffic locally on the switch, thus removing the need to send it between switches.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q19",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 19,
+      "sequenceNumber": 19,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which switch component reduces the amount of packet handling time inside the switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "ASIC"
+        },
+        {
+          "id": "opt-1",
+          "text": "dual processors"
+        },
+        {
+          "id": "opt-2",
+          "text": "large buffer size"
+        },
+        {
+          "id": "opt-3",
+          "text": "store-and-forward RAM"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 2.1.5\n\nApplication-specific integrated circuits (ASICs) are used in Cisco switches to speed up switch operations so that the switch can have an increased number of ports without degrading switch performance.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q20",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 20,
+      "sequenceNumber": 20,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Refer to the exhibit. A switch receives a Layer 2 frame that contains a source MAC address of 000b.a023.c501 and a destination MAC address of 0050.0fae.75aa. Place the switch steps in the order they occur. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q20-1-Modules-1-4-Switching-Concepts-VLANs-and-InterVL-26e95b.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam.png",
+          "alt": "CCNA2 v7 SRWE – Modules 1 – 4: Switching Concepts, VLANs, and InterVLAN Routing Exam Answers",
+          "caption": "CCNA2 v7 SRWE – Modules 1 – 4: Switching Concepts, VLANs, and InterVLAN Routing Exam Answers"
+        },
+        {
+          "localSrc": "/images/checkpoints/cp1/q20-2-2020-01-20_230521-1df523.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-20_230521.jpg",
+          "alt": "CCNA 2 v7 Modules 1 – 4: Switching Concepts, VLANs, and InterVLAN Routing Exam Answers",
+          "caption": "CCNA 2 v7 Modules 1 – 4: Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 20"
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 2.1.3\n\nThe first step a switch does when processing a frame is to see if the source MAC address is in the MAC address table. If the address is not there, the switch adds it. The switch then examines the destination MAC address and compares it to the MAC address table. If the address is in the table, the switch forwards the frame out the corresponding port. If the address is missing from the table, the switch will forward the frame to all ports except the port through which the frame arrived.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q21",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 21,
+      "sequenceNumber": 21,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What information is added to the switch table from incoming frames?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "source MAC address and incoming port number"
+        },
+        {
+          "id": "opt-1",
+          "text": "destination MAC address and incoming port number"
+        },
+        {
+          "id": "opt-2",
+          "text": "source IP address and incoming port number"
+        },
+        {
+          "id": "opt-3",
+          "text": "destination IP address and incoming port number"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 2.1.3\n\nA switch \"learns\" or builds the MAC address table based on the source MAC address as a frame comes into the switch. A switch forwards the frame onward based on the destination MAC address.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q22",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 22,
+      "sequenceNumber": 22,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which switching method ensures that the incoming frame is error-free before forwarding?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "cut-through"
+        },
+        {
+          "id": "opt-1",
+          "text": "FCS"
+        },
+        {
+          "id": "opt-2",
+          "text": "fragment free"
+        },
+        {
+          "id": "opt-3",
+          "text": "store-and-forward"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 2.1.6\n\nTwo methods used by switches to transmit frames are store-and-forward and cut-through switching. The store-and-forward method performs error checking on the frame using the frame check sequence (FCS) value before sending the frame. In contrast, cut-through switching sends the frame as soon as the destination MAC address part of the header has been read and processed.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q23",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 23,
+      "sequenceNumber": 23,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. How many broadcast domains are displayed?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q23-1-CCNA2-v7-SRWE--E2-80-93-Modules-1--E2-80-93-4-Sw-966ade.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-SRWE-%E2%80%93-Modules-1-%E2%80%93-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-23.png",
+          "alt": "CCNA2 v7 SRWE – Modules 1 – 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 23",
+          "caption": "CCNA2 v7 SRWE – Modules 1 – 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 23"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "1"
+        },
+        {
+          "id": "opt-1",
+          "text": "4"
+        },
+        {
+          "id": "opt-2",
+          "text": "8"
+        },
+        {
+          "id": "opt-3",
+          "text": "16"
+        },
+        {
+          "id": "opt-4",
+          "text": "55"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 2.2.2\n\nA router defines a broadcast boundary, so every link between two routers is a broadcast domain. In the exhibit, 4 links between routers make 4 broadcast domains. Also, each LAN that is connected to a router is a broadcast domain. The 4 LANs in the exhibit result in 4 more broadcast domains, so there are 8 broadcast domains in all.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q24",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 24,
+      "sequenceNumber": 24,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Under which two occasions should an administrator disable DTP while managing a local area network? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "when connecting a Cisco switch to a non-Cisco switch"
+        },
+        {
+          "id": "opt-1",
+          "text": "when a neighbor switch uses a DTP mode of dynamic auto"
+        },
+        {
+          "id": "opt-2",
+          "text": "when a neighbor switch uses a DTP mode of dynamic desirable"
+        },
+        {
+          "id": "opt-3",
+          "text": "on links that should not be trunking"
+        },
+        {
+          "id": "opt-4",
+          "text": "on links that should dynamically attempt trunking"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.5.1\n\nCisco best practice recommends disabling DTP on links where trunking is not intended and when a Cisco switch is connected to a non-Cisco switch. DTP is required for dynamic trunk negotiation.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q25",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 25,
+      "sequenceNumber": 25,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two characteristics describe the native VLAN? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Designed to carry traffic that is generated by users, this type of VLAN is also known as the default VLAN."
+        },
+        {
+          "id": "opt-1",
+          "text": "The native VLAN traffic will be untagged across the trunk link."
+        },
+        {
+          "id": "opt-2",
+          "text": "This VLAN is necessary for remote management of a switch."
+        },
+        {
+          "id": "opt-3",
+          "text": "High priority traffic, such as voice traffic, uses the native VLAN."
+        },
+        {
+          "id": "opt-4",
+          "text": "The native VLAN provides a common identifier to both ends of a trunk."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 3.2.5\n\nThe native VLAN is assigned to 802.1Q trunks to provide a common identifier to both ends of the trunk link. Whatever VLAN native number is assigned to a port, or if the port is the default VLAN of 1, the port does not tag any frame in that VLAN as the traffic travels across the trunk. At the other end of the link, the receiving device that sees no tag knows the specific VLAN number because the receiving device must have the exact native VLAN number. The native VLAN should be an unused VLAN that is distinct from VLAN1, the default VLAN, as well as other VLANs. Data VLANs, also known as user VLANs, are configured to carry user-generated traffic, with the exception of high priority traffic, such as VoIP. Voice VLANs are configured for VoIP traffic. The management VLAN is configured to provide access to the management capabilities of a switch.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q26",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 26,
+      "sequenceNumber": 26,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "On a switch that is configured with multiple VLANs, which command will remove only VLAN 100 from the switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Switch# delete flash:vlan.dat"
+        },
+        {
+          "id": "opt-1",
+          "text": "Switch(config-if)# no switchport access vlan 100"
+        },
+        {
+          "id": "opt-2",
+          "text": "Switch(config-if)# no switchport trunk allowed vlan 100"
+        },
+        {
+          "id": "opt-3",
+          "text": "Switch(config)# no vlan 100"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.10\n\nTo remove all VLANs from a switch, the delete flash:vlan.dat command would be used. To change the assigned VLAN for an interface, the no switchport access vlan 100 interface configuration command would be used. To remove VLAN 100 as an allowed VLAN on a trunk, the no switchport trunk allowed vlan 100 would be used, but this would not remove the VLAN from the switch. To delete a single VLAN, such as VLAN 100, the no vlan 100 global configuration command would be used.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q27",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 27,
+      "sequenceNumber": 27,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator is reviewing port and VLAN assignments on switch S2 and notices that interfaces Gi0/1 and Gi0/2 are not included in the output. Why would the interfaces be missing from the output?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q27-1-CCNA-2-v7-Modules-1-4-Switching-Concepts-VLANs-a-48b6d1.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA-2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-27.jpg",
+          "alt": "CCNA 2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam 27",
+          "caption": "CCNA 2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam 27"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "There is a native VLAN mismatch between the switches."
+        },
+        {
+          "id": "opt-1",
+          "text": "There is no media connected to the interfaces."
+        },
+        {
+          "id": "opt-2",
+          "text": "They are administratively shut down."
+        },
+        {
+          "id": "opt-3",
+          "text": "They are configured as trunk interfaces."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.8\n\nInterfaces that are configured as trunks do not belong to a VLAN and therefore will not show in the output of the show vlan brief commands.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q28",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 28,
+      "sequenceNumber": 28,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network contains multiple VLANs spanning multiple switches. What happens when a device in VLAN 20 sends a broadcast Ethernet frame?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "All devices in all VLANs see the frame."
+        },
+        {
+          "id": "opt-1",
+          "text": "Devices in VLAN 20 and the management VLAN see the frame."
+        },
+        {
+          "id": "opt-2",
+          "text": "Only devices in VLAN 20 see the frame."
+        },
+        {
+          "id": "opt-3",
+          "text": "Only devices that are connected to the local switch see the frame."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.1\n\nVLANs create logical broadcast domains that can span multiple VLAN segments. Ethernet frames that are sent by a device on a specific VLAN can only be seen by other devices in the same VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q29",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 29,
+      "sequenceNumber": 29,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. All workstations are configured correctly in VLAN 20. Workstations that are connected to switch SW1 are not able to send traffic to workstations on SW2. What could be done to remedy the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q29-1-CCNA2-v7-SRWE--E2-80-93-Modules-1--E2-80-93-4-Sw-3d69be.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-SRWE-%E2%80%93-Modules-1-%E2%80%93-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-29.png",
+          "alt": "CCNA2 v7 SRWE – Modules 1 – 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 29",
+          "caption": "CCNA2 v7 SRWE – Modules 1 – 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 29"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Allow VLAN 20 on the trunk link."
+        },
+        {
+          "id": "opt-1",
+          "text": "Enable DTP on both ends of the trunk."
+        },
+        {
+          "id": "opt-2",
+          "text": "Configure all workstations on SW1 to be part of the default VLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "Configure all workstations on SW2 to be part of the native VLAN."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.4.1\n\nEnabling DTP on both switches simply allows negotiation of trunking. The \"Negotiation of Trunking\" line in the graphic shows that DTP is already enabled. The graphic also shows how the native VLAN is 1, and the default VLAN for any Cisco switch is 1. The graphic shows the PCs are to be in VLAN 20.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q30",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 30,
+      "sequenceNumber": 30,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What happens to switch ports after the VLAN to which they are assigned is deleted?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The ports are disabled."
+        },
+        {
+          "id": "opt-1",
+          "text": "The ports are placed in trunk mode."
+        },
+        {
+          "id": "opt-2",
+          "text": "The ports are assigned to VLAN1, the default VLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "The ports stop communicating with the attached devices."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.10\n\nAny ports that are not moved to an active VLAN cannot communicate with other hosts after the VLAN is deleted. They must be assigned to an active VLAN or their VLAN must be created.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q31",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 31,
+      "sequenceNumber": 31,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the IEEE 802.1Q standard VLAN tag field with the description. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q31-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-c9a248.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-31.png",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 31",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 31"
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 3.2.4\n\nThe IEEE 802.1Q standard header includes a 4-byte VLAN tag:",
+        "bullets": [
+          "Type - A 2-byte value called the tag protocol ID (TPID) value.",
+          "User priority - A 3-bit value that supports level or service implementation.",
+          "Canonical Format Identifier (CFI) - A 1-bit identifier that enables Token Ring frames to be carried across Ethernet links.",
+          "VLAN ID (VID) - A 12-bit VLAN identification number that supports up to 4096 VLAN IDs."
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q32",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 32,
+      "sequenceNumber": 32,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. In what switch mode should port G0/1 be assigned if Cisco best practices are being used?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q32-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-bd5795.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-32.png",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 32",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 32"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "access"
+        },
+        {
+          "id": "opt-1",
+          "text": "trunk"
+        },
+        {
+          "id": "opt-2",
+          "text": "native"
+        },
+        {
+          "id": "opt-3",
+          "text": "auto"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 3.4.1\n\nThe router is used to route between the two VLANs, thus switch port G0/1 needs to be configured in trunk mode.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q33",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 33,
+      "sequenceNumber": 33,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match the DTP mode with its function. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q33-1-2024-10-08_141221-7bedab.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2024-10-08_141221.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 3.5.2\n\nThe dynamic auto mode makes the interface become a trunk interface if the neighboring interface is set to trunk or desirable mode. The dynamic desirable mode makes the interface actively attempt to convert the link to a trunk link. The trunk mode puts the interface into permanent trunking mode and negotiates to convert the neighboring link into a trunk link. The nonegotiate mode prevents the interface from generating DTP frames.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q34",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 34,
+      "sequenceNumber": 34,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Port Fa0/11 on a switch is assigned to VLAN 30. If the command no switchport access vlan 30 is entered on the Fa0/11 interface, what will happen?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Port Fa0/11 will be shutdown."
+        },
+        {
+          "id": "opt-1",
+          "text": "An error message would be displayed."
+        },
+        {
+          "id": "opt-2",
+          "text": "Port Fa0/11 will be returned to VLAN 1."
+        },
+        {
+          "id": "opt-3",
+          "text": "VLAN 30 will be deleted."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.9\n\nWhen the no switchport access vlan command is entered, the port is returned to the default VLAN 1. The port will remain active as a member of VLAN 1, and VLAN 30 will still be intact, even if no other ports are associated with it.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q35",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 35,
+      "sequenceNumber": 35,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which command displays the encapsulation type, the voice VLAN ID, and the access mode VLAN for the Fa0/1 interface?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "show vlan brief"
+        },
+        {
+          "id": "opt-1",
+          "text": "show interfaces Fa0/1 switchport"
+        },
+        {
+          "id": "opt-2",
+          "text": "show mac address-table interface Fa0/1"
+        },
+        {
+          "id": "opt-3",
+          "text": "show interfaces trunk"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.8\n\nThe show interfaces switchport command displays the following information for a given port:\n\nSwitchport\n\nAdministrative Mode\n\nOperational Mode\n\nAdministrative Trunking Encapsulation\n\nOperational Trunking Encapsulation\n\nNegotiation of Trunking\n\nAccess Mode VLAN\n\nTrunking Native Mode VLAN\n\nAdministrative Native VLAN tagging\n\nVoice VLAN",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q36",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 36,
+      "sequenceNumber": 36,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A technician is programming switch SW3 to manage voice and data traffic through port Fa0/20. What, if anything, is wrong with the configuration?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q36-1-i297770v1n1_297770-8e0892.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/i297770v1n1_297770.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "There is nothing wrong with the configuration."
+        },
+        {
+          "id": "opt-1",
+          "text": "Interface Fa0/20 can only have one VLAN assigned."
+        },
+        {
+          "id": "opt-2",
+          "text": "The mls qos trust cos command should reference VLAN 35."
+        },
+        {
+          "id": "opt-3",
+          "text": "The command used to assign the voice VLAN to the switch port is incorrect."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.6\n\nThe voice VLAN should be configured with the switchport voice vlan 150 command. A switch interface can be configured to support one data VLAN and one voice VLAN. The mls qos trust cos associates with the interface. Voice traffic must be trusted so that fields within the voice packet can be used to classify it for QoS.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q37",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 37,
+      "sequenceNumber": 37,
+      "type": "multiple",
+      "requiredSelections": 4,
+      "prompt": "Which four steps are needed to configure a voice VLAN on a switch port? (Choose four).",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Configure the interface as an IEEE 802.1Q trunk."
+        },
+        {
+          "id": "opt-1",
+          "text": "Assign the voice VLAN to the switch port."
+        },
+        {
+          "id": "opt-2",
+          "text": "Activate spanning-tree PortFast on the interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "Ensure that voice traffic is trusted and tagged with a CoS priority value."
+        },
+        {
+          "id": "opt-4",
+          "text": "Add a voice VLAN."
+        },
+        {
+          "id": "opt-5",
+          "text": "Configure the switch port interface with subinterfaces."
+        },
+        {
+          "id": "opt-6",
+          "text": "Assign a data VLAN to the switch port."
+        },
+        {
+          "id": "opt-7",
+          "text": "Configure the switch port in access mode."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-3",
+        "opt-4",
+        "opt-7"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.11\n\nTo add an IP phone, the following commands should be added to the switch port:\n\nSW3(config-vlan)# vlan 150\n\nSW3(config-vlan)# name voice\n\nSW3(config-vlan)# int fa0/20\n\nSW3(config-if)# switchport mode access\n\nSW3(config-if)# mls qos trust cos\n\nSW3(config-if)# switchport access vlan 150",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q38",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 38,
+      "sequenceNumber": 38,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. PC1 is unable to communicate with server 1. The network administrator issues the show interfaces trunk command to begin troubleshooting. What conclusion can be made based on the output of this command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q38-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-c8d79c.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-38.jpg",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 38",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 38"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Interface G0/2 is not configured as a trunk."
+        },
+        {
+          "id": "opt-1",
+          "text": "VLAN 20 has not been created."
+        },
+        {
+          "id": "opt-2",
+          "text": "The encapsulation on interface G0/1 is incorrect."
+        },
+        {
+          "id": "opt-3",
+          "text": "The DTP mode is incorrectly set to dynamic auto on interface G0/1."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 4.4.4\n\nIn the show interfaces trunk output, the G0/2 interface of DLS1 is not listed. This indicates the interface has probably not been configured as a trunk link. In the show interfaces trunk output, the G0/2 interface of DLS1 is not listed. This indicates the interface has probably not been configured as a trunk link.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q39",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 39,
+      "sequenceNumber": 39,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. What is the cause of the error that is displayed in the configuration of inter-VLAN routing on router CiscoVille?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q39-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-51fce6.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-39.png",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 39",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 39"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The gig0/0 interface does not support inter-VLAN routing."
+        },
+        {
+          "id": "opt-1",
+          "text": "The no shutdown command has not been configured."
+        },
+        {
+          "id": "opt-2",
+          "text": "The IP address on CiscoVille is incorrect."
+        },
+        {
+          "id": "opt-3",
+          "text": "The encapsulation dot1Q 20 command has not been configured.​"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 4.2.4",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q40",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 40,
+      "sequenceNumber": 40,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator has configured router CiscoVille with the above commands to provide inter-VLAN routing. What command will be required on a switch that is connected to the Gi0/0 interface on router CiscoVille to allow inter-VLAN routing?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q40-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-704398.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2020/09/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-40-1.png",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "switchport mode access"
+        },
+        {
+          "id": "opt-1",
+          "text": "no switchport"
+        },
+        {
+          "id": "opt-2",
+          "text": "switchport mode trunk"
+        },
+        {
+          "id": "opt-3",
+          "text": "switchport mode dynamic desirable"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 4.2.2\n\nWhen they are configured for inter-VLAN routing, routers do not support the dynamic trunking protocol that is used by switches. For router-on-a-stick configurations to function, a connected switch must use the command switchport mode trunk.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q41",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 41,
+      "sequenceNumber": 41,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A high school uses VLAN15 for the laboratory network and VLAN30 for the faculty network. What is required to enable communication between these two VLANs while using the router-on-a-stick approach?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "A multilayer switch is needed."
+        },
+        {
+          "id": "opt-1",
+          "text": "A router with at least two LAN interfaces is needed."
+        },
+        {
+          "id": "opt-2",
+          "text": "Two groups of switches are needed, each with ports that are configured for one VLAN."
+        },
+        {
+          "id": "opt-3",
+          "text": "A switch with a port that is configured as a trunk is needed when connecting to the router."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 4.1.3\n\nWith router-on-a-stick, inter-VLAN routing is performed by a router with a single router interface that is connected to a switch port configured with trunk mode. Multiple subinterfaces, each configured for a VLAN, can be configured under the single physical router interface. Switches can have ports that are assigned to different VLANs, but communication between those VLANs requires routing function from the router. A multilayer switch is not used in a router-on-a-stick approach to inter-VLAN routing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q42",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 42,
+      "sequenceNumber": 42,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "When routing a large number of VLANs, what are two disadvantages of using the router-on-a-stick inter-VLAN routing method rather than the multilayer switch inter-VLAN routing method? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Multiple SVIs are needed."
+        },
+        {
+          "id": "opt-1",
+          "text": "A dedicated router is required."
+        },
+        {
+          "id": "opt-2",
+          "text": "Router-on-a-stick requires subinterfaces to be configured on the same subnets."
+        },
+        {
+          "id": "opt-3",
+          "text": "Router-on-a-stick requires multiple physical interfaces on a router."
+        },
+        {
+          "id": "opt-4",
+          "text": "Multiple subinterfaces may impact the traffic flow speed."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1",
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 4.1.3\n\nWith the router-on-a-stick inter-VLAN routing method, a dedicated router is required. It only needs one physical interface on the router to route traffic among multiple VLANs, by using subinterfaces on one physical interface. On the other hand, since traffic of all VLANs will have to go through the same physical interfaces, the throughput will be impacted. Also, a multilayer switch can use multiple SVIs to perform inter-VLAN routing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q43",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 43,
+      "sequenceNumber": 43,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Refer to the exhibit. A network administrator is verifying the configuration of inter-VLAN routing. Users complain that PCs on different VLANs cannot communicate. Based on the output, what are two configuration errors on switch interface Gi1/1? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q43-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-fa5647.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-43.png",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 43",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 43"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Gi1/1 is in the default VLAN."
+        },
+        {
+          "id": "opt-1",
+          "text": "Voice VLAN is not assigned to Gi1/1."
+        },
+        {
+          "id": "opt-2",
+          "text": "Gi1/1 is configured as trunk mode."
+        },
+        {
+          "id": "opt-3",
+          "text": "Negotiation of trunking is turned on on Gi1/1."
+        },
+        {
+          "id": "opt-4",
+          "text": "The trunking encapsulation protocol is configured wrong."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 4.4.4\n\nWith legacy inter-VLAN routing methods, the switch ports that connect to the router should be configured as access mode and be assigned appropriate VLANs. In this scenario, the Gi1/1 interface should be in access mode with VLAN 10 assigned. The other options are default settings on the switch and have no effect on legacy inter-VLAN routing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q44",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 44,
+      "sequenceNumber": 44,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator is verifying the configuration of inter-VLAN routing. Users complain that PC2 cannot communicate with PC1. Based on the output, what is the possible cause of the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q44-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-b4f86c.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-44.png",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 44",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 44"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Gi0/0 is not configured as a trunk port."
+        },
+        {
+          "id": "opt-1",
+          "text": "The command interface GigabitEthernet0/0.5 was entered incorrectly."
+        },
+        {
+          "id": "opt-2",
+          "text": "There is no IP address configured on the interface Gi0/0."
+        },
+        {
+          "id": "opt-3",
+          "text": "The no shutdown command is not entered on subinterfaces."
+        },
+        {
+          "id": "opt-4",
+          "text": "The encapsulation dot1Q 5 command contains the wrong VLAN."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-4"
+      ],
+      "explanation": {
+        "text": "Topic 4.4.6\n\nIn router-on-a-stick, the subinterface configuration should match the VLAN number in the encapsulation command, in this case, the command encapsulation dot1Q 10 should be used for VLAN 10. Since subinterfaces are used, there is no need to configure IP on the physical interface Gi0/0. The trunk mode is configured on the switch port that connects to the router. The subinterfaces are turned on when they are added.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q45",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 45,
+      "sequenceNumber": 45,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator has configured router CiscoVille with the above commands to provide inter-VLAN routing. What type of port will be required on a switch that is connected to Gi0/0 on router CiscoVille to allow inter-VLAN routing?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q45-1-Q45-07cd49.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/Q45.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "routed port"
+        },
+        {
+          "id": "opt-1",
+          "text": "access port"
+        },
+        {
+          "id": "opt-2",
+          "text": "trunk port"
+        },
+        {
+          "id": "opt-3",
+          "text": "SVI"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 4.2.2\n\nTo allow a router-on-a-stick configuration to function, a switch must be connected to the router via a trunk port to carry the VLANs to be routed. An SVI would be used on a multilayer switch where the switch is performing inter-VLAN routing.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q46",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 46,
+      "sequenceNumber": 46,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator is configuring RT1 for inter-VLAN routing. The switch is configured correctly and is functional. Host1, Host2, and Host3 cannot communicate with each other. Based on the router configuration, what is causing the problem?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q46-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-162bf6.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-46.png",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 46",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 46"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Interface Fa0/0 is missing IP address configuration information."
+        },
+        {
+          "id": "opt-1",
+          "text": "IP addresses on the subinterfaces are incorrectly matched to the VLANs."
+        },
+        {
+          "id": "opt-2",
+          "text": "Each subinterface of Fa0/0 needs separate no shutdown commands."
+        },
+        {
+          "id": "opt-3",
+          "text": "Routers do not support 802.1Q encapsulation on subinterfaces."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 4.4.6\n\nSince Host 1 (in VLAN 20) has the IP 172.18.1.10/27, the subinterface Fa0/0.1 should be configured with an IP address in the network 172.168.1.0/27. Similarly, Fa0/0.2 should be with an IP address in the network 172.168.1.64/27 and Fa0/0.3 should be with an IP address in the network 172.168.1.96/27.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q47",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 47,
+      "sequenceNumber": 47,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A router-on-a-stick configuration was implemented for VLANs 15, 30, and 45, according to the show running-config command output. PCs on VLAN 45 that are using the 172.16.45.0 /24 network are having trouble connecting to PCs on VLAN 30 in the 172.16.30.0 /24 network. Which error is most likely causing this problem?​",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q47-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-3efe0b.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-47.png",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 47",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 47"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "The wrong VLAN has been configured on GigabitEthernet 0/0.45."
+        },
+        {
+          "id": "opt-1",
+          "text": "The command no shutdown is missing on GigabitEthernet 0/0.30."
+        },
+        {
+          "id": "opt-2",
+          "text": "The GigabitEthernet 0/0 interface is missing an IP address."
+        },
+        {
+          "id": "opt-3",
+          "text": "There is an incorrect IP address configured on GigabitEthernet 0/0.30."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 4.4.6\n\nThe subinterface GigabitEthernet 0/0.30 has an IP address that does not correspond to the VLAN addressing scheme. The physical interface GigabitEthernet 0/0 does not need an IP address for the subinterfaces to function. Subinterfaces do not require the no shutdown command.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q48",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 48,
+      "sequenceNumber": 48,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What is a characteristic of a routed port on a Layer 3 switch?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It supports trunking."
+        },
+        {
+          "id": "opt-1",
+          "text": "It is not assigned to a VLAN."
+        },
+        {
+          "id": "opt-2",
+          "text": "It is commonly used as a WAN link."
+        },
+        {
+          "id": "opt-3",
+          "text": "It cannot have an IP address assigned to it."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 4.3.1\n\nA routed port on a Layer 3 switch is commonly used for connecting between distribution and core layer switches or between a Layer 3 switch and a router. This port does not get VLAN or trunking commands assigned to it. Instead, the port is programmed with an IP address. This is commonly used when static routing is configured on the switch or when a routing protocol is being run between the Layer 3 switch and the router or another Layer 3 switch.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q49",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 49,
+      "sequenceNumber": 49,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator needs to configure router-on-a-stick for the networks that are shown. How many subinterfaces will have to be created on the router if each VLAN that is shown is to be routed and each VLAN has its own subinterface?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q49-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-f099c2.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-49.png",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 49",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 49"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "1"
+        },
+        {
+          "id": "opt-1",
+          "text": "2"
+        },
+        {
+          "id": "opt-2",
+          "text": "3"
+        },
+        {
+          "id": "opt-3",
+          "text": "4"
+        },
+        {
+          "id": "opt-4",
+          "text": "5"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 4.2.4\n\nBased on the IP addresses and masks given, the PC, printer, IP phone, and switch management VLAN are all on different VLANs. This situation will require four subinterfaces on the router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q50",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 50,
+      "sequenceNumber": 50,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw(config-if)# mdix auto command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It automatically adjusts the port to allow device connections to use either a straight-through or a crossover cable."
+        },
+        {
+          "id": "opt-1",
+          "text": "It applies an IPv4 address to the virtual interface."
+        },
+        {
+          "id": "opt-2",
+          "text": "It applies an IPv6 address to the virtual interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "It permits an IPv6 address to be configured on a switch physical interface."
+        },
+        {
+          "id": "opt-4",
+          "text": "It updates the MAC address table for the associated port."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.3\n\nThe mdix auto (Media Dependent Interface Crossover) command enables the automatic cable detection feature on the switch interface. When enabled, the switch automatically detects the required cable type (straight-through or crossover) for the connection and configures the interface copper pins internally to establish the link. This eliminates the need for physical cable swapping. For this feature to function properly, both the speed and duplex of the interface must be set to auto (speed auto and duplex auto).",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q51",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 51,
+      "sequenceNumber": 51,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw(config-if)# ip address 172.18.33.88 255.255.255.0 command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It applies an IPv4 address to the virtual interface."
+        },
+        {
+          "id": "opt-1",
+          "text": "It applies an IPv6 address to the virtual interface."
+        },
+        {
+          "id": "opt-2",
+          "text": "It activates a virtual or physical switch interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "It permits an IPv6 address to be configured on a switch physical interface."
+        },
+        {
+          "id": "opt-4",
+          "text": "It updates the MAC address table for the associated port."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.6\n\nOn a Layer 2 switch such as the Cisco 2960, physical ports do not support network layer IP addresses directly. In order to enable remote management (such as SSH or Telnet) and allow the switch to communicate over the network, an IP address must be assigned to a Switch Virtual Interface (SVI), which is a logical interface (typically interface vlan 1 by default).\n\nTherefore, when the technician issues this command within the appropriate virtual interface configuration mode, the direct effect is that it applies an IPv4 address to the virtual interface.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q52",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 52,
+      "sequenceNumber": 52,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw# configure terminal command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It enters the global configuration mode."
+        },
+        {
+          "id": "opt-1",
+          "text": "It enters configuration mode for a switch virtual interface."
+        },
+        {
+          "id": "opt-2",
+          "text": "It applies an IPv4 address to the virtual interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "It updates the MAC address table for the associated port."
+        },
+        {
+          "id": "opt-4",
+          "text": "It permits an IPv6 address to be configured on a switch physical interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.6\n\nThe configure terminal command is executed from the privileged EXEC mode (indicated by the # symbol in the prompt BranchSW#) and is used to transition the device into global configuration mode. Once in this mode, the switch prompt changes to BranchSW(config)#, allowing the administrator to implement configuration changes that affect the entire device. Other options, such as saving the configuration (copy running-config startup-config) or disabling an interface (shutdown), require entirely different commands.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q53",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 53,
+      "sequenceNumber": 53,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw# configure terminal command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It enters the global configuration mode."
+        },
+        {
+          "id": "opt-1",
+          "text": "It saves the running configuration to NVRAM."
+        },
+        {
+          "id": "opt-2",
+          "text": "It disables a virtual or physical switch interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "It updates the MAC address table for the associated port."
+        },
+        {
+          "id": "opt-4",
+          "text": "It saves the startup configuration to the running configuration."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.6\n\nThe configure terminal command is executed from the privileged EXEC mode (indicated by the # symbol in the prompt BranchSW#) and is used to transition the device into global configuration mode. Once in this mode, the switch prompt changes to BranchSW(config)#, allowing the administrator to implement configuration changes that affect the entire device. Other options, such as saving the configuration (copy running-config startup-config) or disabling an interface (shutdown), require entirely different commands.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q54",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 54,
+      "sequenceNumber": 54,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw(config-if)# shutdown command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It disables a virtual or physical switch interface."
+        },
+        {
+          "id": "opt-1",
+          "text": "It saves the running configuration to NVRAM."
+        },
+        {
+          "id": "opt-2",
+          "text": "It activates a virtual or physical switch interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "It updates the MAC address table for the associated port."
+        },
+        {
+          "id": "opt-4",
+          "text": "It saves the startup configuration to the running configuration."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.6\n\nThe shutdown command is used in Cisco IOS to administratively disable or turn off a specific interface. This applies to both physical interfaces (such as interface FastEthernet 0/1) and virtual / logical interfaces (such as an SVI like interface VLAN 10).\n\nWhen executed within the interface configuration mode (config-if), the interface immediately transitions to an “Administratively Down” state, completely halting all data traffic through it. To reverse this effect and re-enable the interface, the inverse command no shutdown must be used instead.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q55",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 55,
+      "sequenceNumber": 55,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw(config-if)# shutdown command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It disables a virtual or physical switch interface."
+        },
+        {
+          "id": "opt-1",
+          "text": "It applies an IPv6 address to the virtual interface."
+        },
+        {
+          "id": "opt-2",
+          "text": "It applies an IPv4 address to the virtual interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "It permits an IPv6 address to be configured on a switch physical interface."
+        },
+        {
+          "id": "opt-4",
+          "text": "It updates the MAC address table for the associated port."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.6\n\nThe shutdown command is used in Cisco IOS to administratively disable or turn off a specific interface. This applies to both physical interfaces (such as interface FastEthernet 0/1) and virtual / logical interfaces (such as an SVI like interface VLAN 10).\n\nWhen executed within the interface configuration mode (config-if), the interface immediately transitions to an “Administratively Down” state, completely halting all data traffic through it. To reverse this effect and re-enable the interface, the inverse command no shutdown must be used instead.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q56",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 56,
+      "sequenceNumber": 56,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw(config-if)# ipv6 address 2001:db8:a2b4:88::1/64 command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It applies an IPv6 address to the virtual interface."
+        },
+        {
+          "id": "opt-1",
+          "text": "It activates a virtual or physical switch interface."
+        },
+        {
+          "id": "opt-2",
+          "text": "It applies an IPv4 address to the virtual interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "It permits an IPv6 address to be configured on a switch physical interface."
+        },
+        {
+          "id": "opt-4",
+          "text": "It updates the MAC address table for the associated port."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.6\n\nOn a Layer 2 switch like the Cisco Catalyst 2960, the physical ports (such as FastEthernet or GigabitEthernet) operate strictly at the Data Link Layer (Layer 2). Therefore, you cannot directly assign a Layer 3 IP address (either IPv4 or IPv6) to a physical interface.\n\nIn order for a Layer 2 switch to have IP connectivity — which is required for remote management via SSH, Telnet, or Web UI, as well as communicating with other network devices — the IP address must be assigned to a Switch Virtual Interface (SVI), such as interface vlan 1.\n\nConsequently, when the technician executes this command within the interface configuration mode (config-if), they are configuring a logical/virtual interface, which successfully applies the global unicast IPv6 address to that specific SVI.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q57",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 57,
+      "sequenceNumber": 57,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw(config-if)# exit command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It returns to global configuration mode."
+        },
+        {
+          "id": "opt-1",
+          "text": "It returns to privileged mode."
+        },
+        {
+          "id": "opt-2",
+          "text": "It configures the default gateway for the switch."
+        },
+        {
+          "id": "opt-3",
+          "text": "It enters user mode."
+        },
+        {
+          "id": "opt-4",
+          "text": "It saves the startup configuration to the running configuration."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.4.1\n\nThe Cisco IOS Command Line Interface (CLI) uses a strict hierarchical structure. When the prompt displays (config-if)#, it indicates that the technician is currently inside the interface configuration sub-mode.\n\nIssuing the exit command moves the user back exactly one level in the command hierarchy. As a result, the switch leaves the interface sub-mode and returns to global configuration mode, changing the CLI prompt back to branchSW(config)#.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q58",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 58,
+      "sequenceNumber": 58,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw> enable command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It enters privileged mode."
+        },
+        {
+          "id": "opt-1",
+          "text": "It enters the global configuration mode."
+        },
+        {
+          "id": "opt-2",
+          "text": "It enters configuration mode for a switch virtual interface."
+        },
+        {
+          "id": "opt-3",
+          "text": "It updates the MAC address table for the associated port."
+        },
+        {
+          "id": "opt-4",
+          "text": "It permits an IPv6 address to be configured on a switch physical interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.1.6\n\nThe enable command is executed from the user EXEC mode (identified by the > symbol in the branchSW> prompt) and is used to transition the device into privileged EXEC mode. Once this command is entered, the switch prompt changes to branchSW#, granting the administrator access to higher-level monitoring and verification commands, as well as the ability to navigate into global configuration mode.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q59",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 59,
+      "sequenceNumber": 59,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw(config-if)# duplex full command?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It allows data to flow in both directions at the same time on the interface."
+        },
+        {
+          "id": "opt-1",
+          "text": "It allows data to flow in only one direction at a time on the interface"
+        },
+        {
+          "id": "opt-2",
+          "text": "It automatically adjusts the port to allow device connections to use either a straight-through or a crossover cable."
+        },
+        {
+          "id": "opt-3",
+          "text": "It configures the switch as the default gateway."
+        },
+        {
+          "id": "opt-4",
+          "text": "It encrypts user-mode passwords when users connect remotely."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 1.2.1\n\nThe duplex full command configures the switch interface to operate in full-duplex mode, enabling simultaneous two-way communication. This means that both the switch port and the connected device can transmit and receive data at the exact same time without causing any network collisions.\n\nIn contrast, if the interface were configured with duplex half, data could only flow in one direction at a time, forcing devices to take turns transmitting and introducing the risk of collisions. Implementing Full-Duplex maximizes bandwidth efficiency and significantly improves network performance on the link.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q60",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 60,
+      "sequenceNumber": 60,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of VLAN should not carry voice and network management traffic?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "data VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "voice VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "management VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "security VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.3\n\nA data VLAN, also referred to as a user VLAN, is specifically designed to carry user-generated network traffic such as web browsing, emails, or file transfers. For both security and performance reasons, network design best practices dictate that a data VLAN should not carry high-priority voice traffic (VoIP) or critical network management traffic (such as SSH, Telnet, or SNMP). Separating these distinct types of traffic into dedicated VLANs ensures that regular user data congestion does not negatively impact essential network services or infrastructure management.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q61",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 62,
+      "sequenceNumber": 61,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of VLAN is designed to reserve bandwidth to ensure IP Phone quality?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "voice VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "trunk VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "security VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "management VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.2.6\n\nA voice VLAN is specifically designed and configured to carry Voice over IP (VoIP) traffic from IP phones. Because voice communications are highly sensitive to network delay and jitter, a voice VLAN allows the implementation of Quality of Service (QoS) and traffic prioritization policies. This mechanism reserves the required network bandwidth to ensure crystal-clear and uninterrupted phone conversations by isolating critical voice streams from regular, lower-priority data traffic.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q62",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 63,
+      "sequenceNumber": 62,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of VLAN is initially the management VLAN?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "default VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "native VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "data VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "management VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.3\n\nIn the out-of-the-box factory configuration of a Cisco switch, the default VLAN (VLAN 1) serves multiple foundational roles: it is the default data VLAN, the default native VLAN, and also the initial management VLAN. This means that before any custom configuration is applied, the switch's virtual interface (interface vlan 1) is the active logical interface used to assign an IP address for remote management. However, due to security best practices, it is highly recommended to change the management VLAN to a unique, dedicated VLAN separate from VLAN 1.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q63",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 64,
+      "sequenceNumber": 63,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of VLAN is designed to have a delay of less than 150 ms across the network?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "voice VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "desirable VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "trunk VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "security VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.3\n\nA voice VLAN is explicitly designed to carry Voice over IP (VoIP) traffic. Because real-time voice communications are highly sensitive to network delay and jitter, industry standards (including Cisco guidelines) state that the one-way target delay across the network should not exceed 150 ms. To satisfy this stringent requirement, switches segment voice streams into a dedicated VLAN where Quality of Service (QoS) policies can be enforced to prioritize voice packets over regular data traffic.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q64",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 65,
+      "sequenceNumber": 64,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of VLAN is used to separate the network into groups of users or devices?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "data VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "management VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "voice VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "native VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.3\n\nA data VLAN, also referred to as a user VLAN, is specifically designed and configured to carry user-generated network traffic (such as web browsing, emails, or file transfers). The primary purpose of a data VLAN is to separate the network into logical groups of users or devices based on their roles or functions. This practice ensures that regular user data traffic is isolated from critical network management traffic and high-priority voice (VoIP) traffic.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q65",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 66,
+      "sequenceNumber": 65,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of VLAN is configured specifically for network traffic such as SSH, Telnet, HTTPS, HTTP, and SNMP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "management VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "security VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "trunk VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "voice VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.3\n\nA management VLAN is any VLAN that is configured to provide remote management access to a switch. Network management traffic such as SSH, Telnet, HTTPS, HTTP, and SNMP is specifically assigned to this VLAN to ensure that IT personnel can securely configure, monitor, and troubleshoot network devices. This isolates critical infrastructure management traffic from regular user data traffic. By default, Cisco switches use VLAN 1 as the initial management VLAN, although security best practices dictate changing this to a unique, dedicated VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q66",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 68,
+      "sequenceNumber": 66,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of VLAN supports untagged traffic?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "native VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "voice VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "security VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "management VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.2.5\n\nOn a switched network utilizing the IEEE 802.1Q encapsulation standard for trunk links, all data frames are normally tagged with a specific VLAN ID to identify their network of origin. The only exception to this rule is the native VLAN. Traffic belonging to the native VLAN is transmitted across the trunk link completely untagged. When the switch on the receiving end of the trunk encounters an untagged frame, it automatically associates it with its locally configured native VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q67",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 69,
+      "sequenceNumber": 67,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of VLAN supports untagged traffic?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "native VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "desirable VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "trunk VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "security VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0"
+      ],
+      "explanation": {
+        "text": "Topic 3.2.5\n\nOn a switched network utilizing the IEEE 802.1Q encapsulation standard for trunk links, all data frames are normally tagged with a specific VLAN ID to identify their network of origin. The only exception to this rule is the native VLAN. Traffic belonging to the native VLAN is transmitted across the trunk link completely untagged. When the switch on the receiving end of the trunk encounters an untagged frame, it automatically associates it with its locally configured native VLAN.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q68",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 70,
+      "sequenceNumber": 68,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator has configured R1 as shown. When the administrator checks the status of the serial interface, the interface is shown as being administratively down. What additional command must be entered on the serial interface of R1 to bring the interface up?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q68-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-a09a83.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-70.jpg",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 70",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 70"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "IPv6 enable"
+        },
+        {
+          "id": "opt-1",
+          "text": "clockrate 128000"
+        },
+        {
+          "id": "opt-2",
+          "text": "end"
+        },
+        {
+          "id": "opt-3",
+          "text": "no shutdown"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.4.4\n\nBy default all router interfaces are shut down. To bring the interfaces up, an administrator must issue the no shutdown command in interface mode.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q69",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 71,
+      "sequenceNumber": 69,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. The network administrator wants to configure Switch1 to allow SSH connections and prohibit Telnet connections. How should the network administrator change the displayed configuration to satisfy the requirement?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q69-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-37c4e9.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-71.jpg",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 71",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 71"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Use SSH version 1."
+        },
+        {
+          "id": "opt-1",
+          "text": "Reconfigure the RSA key."
+        },
+        {
+          "id": "opt-2",
+          "text": "Configure SSH on a different line."
+        },
+        {
+          "id": "opt-3",
+          "text": "Modify the transport input command."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ],
+      "explanation": {
+        "text": "Topic 1.3.4\n\nTo restrict remote management access exclusively to SSH and block unencrypted Telnet traffic on the virtual terminal lines (vty), the command transport input ssh must be applied under the line configuration mode.\n\nIn the exhibit, the current configuration shows transport input all, which accepts all incoming connection protocols (including both Telnet and SSH). Therefore, the network administrator needs to modify the transport input command to specify only ssh, forcing the switch to drop any Telnet connection attempts while keeping SSH active.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q70",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 72,
+      "sequenceNumber": 70,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which solution would help a college alleviate network congestion due to collisions?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "a firewall that connects to two Internet providers"
+        },
+        {
+          "id": "opt-1",
+          "text": "a high port density switch"
+        },
+        {
+          "id": "opt-2",
+          "text": "a router with two Ethernet ports"
+        },
+        {
+          "id": "opt-3",
+          "text": "a router with three Ethernet ports"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 2.2.3\n\nSwitches provide microsegmentation so that one device does not compete for the same Ethernet network bandwidth with another network device, thus practically eliminating collisions. A high port density switch provides very fast connectivity for many devices.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q71",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 73,
+      "sequenceNumber": 71,
+      "type": "multiple",
+      "requiredSelections": 2,
+      "prompt": "Which two statements are correct with respect to SVI inter-VLAN routing? (Choose two.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Switching packets is faster with SVI."
+        },
+        {
+          "id": "opt-1",
+          "text": "There is no need for a connection to a router."
+        },
+        {
+          "id": "opt-2",
+          "text": "Virtual interfaces support subinterfaces."
+        },
+        {
+          "id": "opt-3",
+          "text": "SVIs can be bundled into EtherChannels."
+        },
+        {
+          "id": "opt-4",
+          "text": "SVIs eliminate the need for a default gateway in the hosts."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-0",
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 4.1.4\n\nThe SVI inter-VLAN routing method is faster than other methods. The switch can route the existing VLANs without the need for a router.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q72",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 74,
+      "sequenceNumber": 72,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Refer to the exhibit. A network administrator is configuring inter-VLAN routing on a network. For now, only one VLAN is being used, but more will be added soon. What is the missing parameter that is shown as the highlighted question mark in the graphic?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q72-1-CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-an-420eeb.png",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-74.png",
+          "alt": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 74",
+          "caption": "CCNA2 v7 Modules 1 - 4 Switching Concepts, VLANs, and InterVLAN Routing Exam Answers 74"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "It identifies the subinterface."
+        },
+        {
+          "id": "opt-1",
+          "text": "It identifies the VLAN number."
+        },
+        {
+          "id": "opt-2",
+          "text": "It identifies the native VLAN number."
+        },
+        {
+          "id": "opt-3",
+          "text": "It identifies the type of encapsulation that is used."
+        },
+        {
+          "id": "opt-4",
+          "text": "It identifies the number of hosts that are allowed on the interface."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 4.2.4\n\nThe completed command would be encapsulation dot1q 7. The encapsulation dot1q part of the command enables trunking and identifies the type of trunking to use. The 7 identifies the VLAN number.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q73",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 75,
+      "sequenceNumber": 73,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Which type of VLAN is used to designate which traffic is untagged when crossing a trunk port?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "data"
+        },
+        {
+          "id": "opt-1",
+          "text": "default"
+        },
+        {
+          "id": "opt-2",
+          "text": "native"
+        },
+        {
+          "id": "opt-3",
+          "text": "management"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 3.2.5\n\nA native VLAN is the VLAN that does not receive a VLAN tag in the IEEE 802.1Q frame header. Cisco best practices recommend the use of an unused VLAN (not a data VLAN, the default VLAN of VLAN 1, or the management VLAN) as the native VLAN whenever possible.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q74",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 76,
+      "sequenceNumber": 74,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "A network administrator issues the show vlan brief command while troubleshooting a user support ticket. What output will be displayed?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "the VLAN assignment and membership for device MAC addresses"
+        },
+        {
+          "id": "opt-1",
+          "text": "the VLAN assignment and membership for all switch ports"
+        },
+        {
+          "id": "opt-2",
+          "text": "the VLAN assignment and trunking encapsulation"
+        },
+        {
+          "id": "opt-3",
+          "text": "the VLAN assignment and native VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 3.3.8\n\nThe show vlan brief command will provide information displaying the VLAN assignment and membership for all switch ports on a switch.",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q75",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 77,
+      "sequenceNumber": 75,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "Open the PT Activity. Perform the tasks in the activity instructions and then answer the question.\n\nWhich message is displayed when 10.10.10.1 is entered into the PC1 Web Browser address bar?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q75-1-2020-01-20_224244-c2a280.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-20_224244.jpg",
+          "alt": "CCNA Exhibit",
+          "caption": ""
+        }
+      ],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "Local Server"
+        },
+        {
+          "id": "opt-1",
+          "text": "Test Server"
+        },
+        {
+          "id": "opt-2",
+          "text": "File Server"
+        },
+        {
+          "id": "opt-3",
+          "text": "Cisco Server"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ],
+      "explanation": {
+        "text": "Topic 4.2.2 - PC1 (VLAN 5) and Server1 (VLAN 10) are in different VLANs, so their traffic must be routed by R1. R1 uses router-on-a-stick: subinterfaces G0/0/0.5 (10.10.5.254) and G0/0/0.10 (10.10.10.254) carry both VLANs over one physical link. The SW1 interface connected to R1 must therefore be an 802.1Q trunk. The configuration of SW1 shows that GigabitEthernet0/1 has no configuration, so it is an access port in VLAN 1, and show interfaces trunk lists no trunk. Issuing the interface configuration command switchport mode trunk on Gi0/1 enables the trunk, which carries VLANs 5 and 10 to R1. PC1 can then reach Server1, and the web page at 10.10.10.1 displays File Server.\n\nStep 1: Examine the configuration of SW1.\n\nOn PC1, open Desktop > Terminal and click OK to connect to SW1 through the console cable. Fa0/5 and Fa0/10 are assigned to VLANs 5 and 10, but GigabitEthernet0/1 (the link to R1) has no configuration.\n\nThe switch has no trunk port, and Gi0/1 is an access port in VLAN 1:\n\nStep 2: Test access to the web server before the fix.\n\nOn PC1, open Desktop > Web Browser, enter 10.10.10.1 and click Go. The page cannot be reached (Request Timeout).\n\nStep 3: Configure Gi0/1 as a trunk port.\n\nVerify the trunk. Gi0/1 is now trunking and carries VLANs 5 and 10:\n\nOn R1, the subinterfaces for VLAN 5 and VLAN 10 are up:\n\nStep 4: Access the web server again.\n\nOn PC1, enter 10.10.10.1 in the Web Browser again. The page now loads and displays File Server.",
+        "bullets": [],
+        "codeBlocks": [
+          "SW1# show running-config\nBuilding configuration...\n\nCurrent configuration : 1130 bytes\n!\nversion 12.2\nno service timestamps log datetime msec\nno service timestamps debug datetime msec\nno service password-encryption\n!\nhostname SW1\n!\n!\n!\n!\n!\n!\nspanning-tree mode pvst\nspanning-tree extend system-id\n!\ninterface FastEthernet0/1\n!\ninterface FastEthernet0/2\n!\ninterface FastEthernet0/3\n!\ninterface FastEthernet0/4\n!\ninterface FastEthernet0/5\n switchport access vlan 5\n!\ninterface FastEthernet0/6\n!\ninterface FastEthernet0/7\n!\ninterface FastEthernet0/8\n!\ninterface FastEthernet0/9\n!\ninterface FastEthernet0/10\n switchport access vlan 10\n!\ninterface FastEthernet0/11\n!\ninterface FastEthernet0/12\n!\ninterface FastEthernet0/13\n!\ninterface FastEthernet0/14\n!\ninterface FastEthernet0/15\n!\ninterface FastEthernet0/16\n!\ninterface FastEthernet0/17\n!\ninterface FastEthernet0/18\n!\ninterface FastEthernet0/19\n!\ninterface FastEthernet0/20\n!\ninterface FastEthernet0/21\n!\ninterface FastEthernet0/22\n!\ninterface FastEthernet0/23\n!\ninterface FastEthernet0/24\n!\ninterface GigabitEthernet0/1\n!\ninterface GigabitEthernet0/2\n!\ninterface Vlan1\n no ip address\n shutdown\n!\n!\n!\n!\nline con 0\n!\nline vty 0 4\n login\nline vty 5 15\n login\n!\n!\n!\n!\nend",
+          "SW1# show interfaces trunk",
+          "SW1# show vlan brief\n\nVLAN Name                             Status    Ports\n---- -------------------------------- --------- -------------------------------\n1    default                          active    Fa0/1, Fa0/2, Fa0/3, Fa0/4\n                                                Fa0/6, Fa0/7, Fa0/8, Fa0/9\n                                                Fa0/11, Fa0/12, Fa0/13, Fa0/14\n                                                Fa0/15, Fa0/16, Fa0/17, Fa0/18\n                                                Fa0/19, Fa0/20, Fa0/21, Fa0/22\n                                                Fa0/23, Fa0/24, Gig0/1, Gig0/2\n5    VLAN0005                         active    Fa0/5\n10   VLAN0010                         active    Fa0/10\n1002 fddi-default                     active    \n1003 token-ring-default               active    \n1004 fddinet-default                  active    \n1005 trnet-default                    active    ",
+          "SW1(config)# interface gigabitethernet 0/1\nSW1(config-if)# switchport mode trunk\n\n%LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to down\n\n%LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to up",
+          "SW1# show interfaces trunk\nPort        Mode         Encapsulation  Status        Native vlan\nGig0/1      on           802.1q         trunking      1\n\nPort        Vlans allowed on trunk\nGig0/1      1-1005\n\nPort        Vlans allowed and active in management domain\nGig0/1      1,5,10\n\nPort        Vlans in spanning tree forwarding state and not pruned\nGig0/1      none",
+          "R1# show ip interface brief\nInterface              IP-Address      OK? Method Status                Protocol\nGigabitEthernet0/0/0   unassigned      YES unset  up                    up\nGigabitEthernet0/0/0.5 10.10.5.254     YES manual up                    up\nGigabitEthernet0/0/0.10 10.10.10.254   YES manual up                    up\nGigabitEthernet0/0/1   unassigned      YES unset  administratively down down\nVlan1                  unassigned      YES unset  administratively down down"
+        ],
+        "tables": [],
+        "images": [
+          {
+            "localSrc": "/images/checkpoints/cp1/q75-exp1-2026-11-22_085356-d83722.png",
+            "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2026/11/2026-11-22_085356.png",
+            "alt": "PC1 Web Browser - Request Timeout before the fix",
+            "caption": ""
+          },
+          {
+            "localSrc": "/images/checkpoints/cp1/q75-exp2-2026-11-22_085757-01dfaa.png",
+            "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2026/11/2026-11-22_085757.png",
+            "alt": "PC1 Web Browser - File Server after the fix",
+            "caption": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp1-q76",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 78,
+      "sequenceNumber": 76,
+      "type": "matching",
+      "requiredSelections": 0,
+      "prompt": "Match each DHCP message type with its description. (Not all options are used.)",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [
+        {
+          "localSrc": "/images/checkpoints/cp1/q76-1-2020-01-20_225135-515f27.jpg",
+          "remoteSrc": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-20_225135.jpg",
+          "alt": "CCNA 2 v7 Modules 1 – 4: Switching Concepts, VLANs, and InterVLAN Routing Exam Answers",
+          "caption": "CCNA 2 v7 Modules 1 – 4: Switching Concepts, VLANs, and InterVLAN Routing Exam Answers"
+        }
+      ],
+      "options": [],
+      "correctOptionIds": [],
+      "explanation": {
+        "text": "Topic 7.1.2\n\nPlace the options in the following order:",
+        "bullets": [
+          "a client initiating a message to find a DHCP server - DHCPDISCOVER",
+          "a DHCP server responding to the initial request by a client - DHCPOFFER",
+          "the client accepting the IP address provided by the DHCP server - DHCPREQUEST",
+          "the DHCP server confirming that the lease has been accepted - DHCPACK"
+        ],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    },
+    {
+      "id": "cp1-q77",
+      "checkpointId": "cp1-modules-1-4",
+      "originalNumber": 79,
+      "sequenceNumber": 77,
+      "type": "single",
+      "requiredSelections": 1,
+      "prompt": "What type of VLAN is configured specifically for network traffic such as SSH, Telnet, HTTPS, HHTP, and SNMP?",
+      "promptCodeBlocks": [],
+      "promptTables": [],
+      "images": [],
+      "options": [
+        {
+          "id": "opt-0",
+          "text": "voice VLAN"
+        },
+        {
+          "id": "opt-1",
+          "text": "management VLAN"
+        },
+        {
+          "id": "opt-2",
+          "text": "native VLAN"
+        },
+        {
+          "id": "opt-3",
+          "text": "security VLAN"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ],
+      "explanation": {
+        "text": "Topic 3.1.3",
+        "bullets": [],
+        "codeBlocks": [],
+        "tables": [],
+        "images": []
+      }
+    }
+  ]
+}
